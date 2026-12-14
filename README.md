@@ -6,7 +6,7 @@ Quando una pubblica amministrazione compra software, la legge le chiede di prefe
 
 > **Stato (14/12/2026): progetto in avvio. Nessuna richiesta è stata inviata.** Prima servono lo schema giuridico della richiesta e della procura ([#4](https://github.com/hermescenter/preferiamosoftwarelibero/issues/4)), la conferma dell'associazione capofila ([#5](https://github.com/hermescenter/preferiamosoftwarelibero/issues/5)) e le prime adesioni ([#6](https://github.com/hermescenter/preferiamosoftwarelibero/issues/6)).
 
-Sito: <https://hermescenter.github.io/preferiamosoftwarelibero/> · Gruppo Telegram: in arrivo ([#2](https://github.com/hermescenter/preferiamosoftwarelibero/issues/2))
+Sito: <https://preferiamosoftwarelibero.it/> · Bot Telegram: [@PreferiamoSoftwareLiberoBot](https://t.me/PreferiamoSoftwareLiberoBot) · Gruppo Telegram: in arrivo ([#2](https://github.com/hermescenter/preferiamosoftwarelibero/issues/2))
 
 ## Versioni
 
@@ -23,7 +23,7 @@ Sito: <https://hermescenter.github.io/preferiamosoftwarelibero/> · Gruppo Teleg
 | gare aperte, CIG, enti | [Osservatorio nazionale sulla sovranità digitale](https://osservatorio.mxmap.it/) |
 | categorie di software | [Valutazione Comparativa](https://github.com/hermescenter/valutazionecomparativa) e [EU Reuse Software Catalogue](https://github.com/hermescenter/eu-reuse-software-catalogue) |
 | invio PEC in campagne, ricevute, termini, analisi LLM delle risposte | [Accesso Civico Online](https://github.com/hermescenter/accessociviconline) |
-| registro delle attività e Telegram | registro dell'Osservatorio |
+| registro delle attività e rendiconto su Telegram | registro dell'Osservatorio (contesto `preferiamo-software-libero`); qui solo `strumenti/telegram.py`, che pubblica le sue sintesi |
 
 ## Documenti
 

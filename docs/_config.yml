@@ -1,14 +1,14 @@
 title: Preferiamo Software Libero
 description: "Operatori economici del software libero, rappresentati da un'associazione, chiedono alle pubbliche amministrazioni che comprano software di poter offrire soluzioni equivalenti libere e in riuso: la preferenza prevista dall'art. 68 del CAD, salvo eccezioni motivate."
-url: https://hermescenter.github.io
-baseurl: /preferiamosoftwarelibero
+url: https://preferiamosoftwarelibero.it
+baseurl: ""
 lang: it_IT
 # Gruppo Telegram della comunità: lo crea Fabio (#2); finché è vuoto i bottoni portano alla pagina Comunità
 telegram: ""
 repo: https://github.com/hermescenter/preferiamosoftwarelibero
 goatcounter: ""
-# Indirizzo canonico: vuoto finché non c'è il dominio (#3)
-canonical: ""
+# Indirizzo canonico: il dominio del progetto (#3)
+canonical: https://preferiamosoftwarelibero.it
 plugins:
   - jekyll-sitemap
 exclude: [brand/genera.py, README.md]

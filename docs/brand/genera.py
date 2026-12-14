@@ -25,7 +25,7 @@ FONTS = DOCS / "assets/vendor/bootstrap-italia/fonts"
 BLU, BLU_SCURO, NOTTE, AZZURRO, VERDE = "#007A52", "#005C3D", "#17324D", "#E3F4EC", "#0066CC"
 FONT = "Titillium Web, DejaVu Sans, sans-serif"
 NOME, MOTTO = "Preferiamo Software Libero", "Software libero e riuso negli acquisti delle PA (art. 68 CAD)"
-SITO = "hermescenter.github.io/preferiamosoftwarelibero"  # da cambiare con il dominio (#3)
+SITO = "preferiamosoftwarelibero.it"  # dominio del progetto (#3)
 CHROME = shutil.which("google-chrome") or shutil.which("chromium") or "chromium"
 COPERTINE = (("copertina-x-mastodon", 1500, 500), ("copertina-linkedin", 1584, 396),
              ("copertina-facebook", 1640, 624), ("copertina-youtube", 2560, 1440),
