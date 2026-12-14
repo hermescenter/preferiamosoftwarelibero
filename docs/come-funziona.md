@@ -14,7 +14,7 @@ faq:
   - d: "Quante richieste partirebbero?"
     r: "Secondo il [backtesting](backtest.html) sui dati della Pubblicità a valore legale di ANAC, dal 1° gennaio al 13 dicembre 2026 ci sono state 1.518 gare di software: con le regole di oggi sarebbero partite circa 1.080 richieste a 544 enti, con un termine dei chiarimenti stimato a 10 giorni dalla scadenza delle offerte."
   - d: "Chi può aderire?"
-    r: "Le imprese la cui attività principale, verificabile, è il software libero, e le associazioni che sostengono l'iniziativa. I criteri di adesione sono in discussione ([#6](https://github.com/hermescenter/preferiamosoftwarelibero/issues/6)); intanto si può scrivere dalla pagina [Aderisci](aderisci.html) o nel gruppo Telegram."
+    r: "Le imprese la cui attività è in prevalenza orientata al software libero, in modo verificabile, e le associazioni che sostengono l'iniziativa. I criteri di adesione sono in discussione ([#6](https://github.com/hermescenter/preferiamosoftwarelibero/issues/6)); intanto si può scrivere dalla pagina [Aderisci](aderisci.html) o nel gruppo Telegram."
   - d: "Da dove vengono i dati e con che licenza?"
     r: "Le gare vengono dalla Pubblicità a valore legale di ANAC tramite l'[Osservatorio nazionale sulla sovranità digitale](https://osservatorio.mxmap.it/); pagine e documenti di gara dalle piattaforme delle stazioni appaltanti. Codice AGPL-3.0, testi e dati del progetto CC BY-SA 4.0, tutto su [GitHub](https://github.com/hermescenter/preferiamosoftwarelibero)."
 ---

@@ -22,12 +22,14 @@ Altre associazioni, comunità del software libero, università e ordini professi
 
 ## Imprese aderenti
 
-{% if p.imprese.size > 0 %}| impresa | categorie di software | dal |
-|---|---|---|
-{% for i in p.imprese %}| [{{ i.nome }}]({{ i.sito }}) | {{ i.categorie | join: ", " }} | {{ i.dal | date: "%d/%m/%Y" }} |
-{% endfor %}{% else %}Nessuna impresa ancora aderente al {{ p.aggiornato | date: "%d/%m/%Y" }}: raccogliamo le manifestazioni di interesse, e le adesioni diventano operative con il modello di procura ([#4]({{ site.repo }}/issues/4), [#6]({{ site.repo }}/issues/6)).
+{% if p.imprese.size > 0 %}| impresa | soluzioni libere | categorie di software | stato |
+|---|---|---|---|
+{% for i in p.imprese %}| [{{ i.nome }}]({{ i.sito }}) | {{ i.soluzioni | join: ", " }} | {{ i.categorie | join: ", " }} | {{ i.stato }}, dal {{ i.dal | date: "%d/%m/%Y" }} |
+{% endfor %}
+Le adesioni diventano operative con il modello di procura ([#4]({{ site.repo }}/issues/4), [#6]({{ site.repo }}/issues/6)).
+{% else %}Nessuna impresa ancora aderente al {{ p.aggiornato | date: "%d/%m/%Y" }}: raccogliamo le manifestazioni di interesse, e le adesioni diventano operative con il modello di procura ([#4]({{ site.repo }}/issues/4), [#6]({{ site.repo }}/issues/6)).
 {% endif %}
-Possono aderire le imprese la cui **attività principale è il software libero**, in modo verificabile. Ogni impresa compare qui solo dopo la verifica dei criteri e la sua conferma scritta. [Come aderire](aderisci.html#imprese).
+Possono aderire le imprese la cui attività è **in prevalenza orientata al software libero**, in modo verificabile. Ogni impresa compare qui solo dopo la verifica dei criteri e la sua conferma scritta. [Come aderire](aderisci.html#imprese).
 
 ## Unisciti alla comunità
 

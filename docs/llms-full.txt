@@ -143,11 +143,15 @@ Stato al ****: raccogliamo le manifestazioni di interesse. Le adesioni delle imp
 
 ## Imprese del software libero {#imprese}
 
-Può aderire ogni operatore economico la cui **offerta principale** è il software libero: sviluppo, personalizzazione, supporto, formazione, servizi gestiti su software libero. Lo verifichiamo con criteri pubblici, in preparazione ([#6](https://github.com/hermescenter/preferiamosoftwarelibero/issues/6)), per esempio:
+Può aderire ogni operatore economico la cui attività è **in prevalenza orientata al software libero**: sviluppo, personalizzazione, supporto, formazione, servizi gestiti su software libero.
+
+> **Regola della prevalenza.** Non basta usare o rivendere anche software libero: la parte **prevalente** di ciò che l'impresa fa (offerta, fatturato, progetti) deve riguardare il software libero. È il requisito di base per aderire (decisione D-12 del 14/12/2026).
+
+Lo verifichiamo con criteri pubblici, in preparazione ([#6](https://github.com/hermescenter/preferiamosoftwarelibero/issues/6)), per esempio:
 
 - codice pubblicato con una licenza libera riconosciuta (OSI o FSF);
 - soluzioni presenti nel [catalogo di Developers Italia](https://developers.italia.it/it/software) o in cataloghi europei di riuso;
-- quota rilevante dell'attività legata al software libero, dichiarata e verificabile.
+- quota **prevalente** dell'attività (offerta, fatturato o progetti) legata al software libero, dichiarata e verificabile.
 
 Partiamo dalle imprese che hanno partecipato agli Stati generali dell'open source di Bolzano e al progetto Fork the Future, ma **l'iniziativa è aperta a tutte** quelle che rispettano i criteri.
 
@@ -765,12 +769,14 @@ Altre associazioni, comunità del software libero, università e ordini professi
 
 ## Imprese aderenti
 
-| impresa | categorie di software | dal |
-|---|---|---|
-| []() |  |  |
+| impresa | soluzioni libere | categorie di software | stato |
+|---|---|---|---|
+| []() |  |  | , dal  |
+
+Le adesioni diventano operative con il modello di procura ([#4](https://github.com/hermescenter/preferiamosoftwarelibero/issues/4), [#6](https://github.com/hermescenter/preferiamosoftwarelibero/issues/6)).
 Nessuna impresa ancora aderente al : raccogliamo le manifestazioni di interesse, e le adesioni diventano operative con il modello di procura ([#4](https://github.com/hermescenter/preferiamosoftwarelibero/issues/4), [#6](https://github.com/hermescenter/preferiamosoftwarelibero/issues/6)).
 
-Possono aderire le imprese la cui **attività principale è il software libero**, in modo verificabile. Ogni impresa compare qui solo dopo la verifica dei criteri e la sua conferma scritta. [Come aderire](aderisci.html#imprese).
+Possono aderire le imprese la cui attività è **in prevalenza orientata al software libero**, in modo verificabile. Ogni impresa compare qui solo dopo la verifica dei criteri e la sua conferma scritta. [Come aderire](aderisci.html#imprese).
 
 ## Unisciti alla comunità
 

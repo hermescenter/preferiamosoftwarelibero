@@ -12,11 +12,15 @@ Stato al **{{ p.aggiornato | date: "%d/%m/%Y" }}**: raccogliamo le manifestazion
 
 ## Imprese del software libero {#imprese}
 
-Può aderire ogni operatore economico la cui **offerta principale** è il software libero: sviluppo, personalizzazione, supporto, formazione, servizi gestiti su software libero. Lo verifichiamo con criteri pubblici, in preparazione ([#6]({{ site.repo }}/issues/6)), per esempio:
+Può aderire ogni operatore economico la cui attività è **in prevalenza orientata al software libero**: sviluppo, personalizzazione, supporto, formazione, servizi gestiti su software libero.
+
+> **Regola della prevalenza.** Non basta usare o rivendere anche software libero: la parte **prevalente** di ciò che l'impresa fa (offerta, fatturato, progetti) deve riguardare il software libero. È il requisito di base per aderire (decisione D-12 del 14/12/2026).
+
+Lo verifichiamo con criteri pubblici, in preparazione ([#6]({{ site.repo }}/issues/6)), per esempio:
 
 - codice pubblicato con una licenza libera riconosciuta (OSI o FSF);
 - soluzioni presenti nel [catalogo di Developers Italia](https://developers.italia.it/it/software) o in cataloghi europei di riuso;
-- quota rilevante dell'attività legata al software libero, dichiarata e verificabile.
+- quota **prevalente** dell'attività (offerta, fatturato o progetti) legata al software libero, dichiarata e verificabile.
 
 Partiamo dalle imprese che hanno partecipato agli Stati generali dell'open source di Bolzano e al progetto Fork the Future, ma **l'iniziativa è aperta a tutte** quelle che rispettano i criteri.
 

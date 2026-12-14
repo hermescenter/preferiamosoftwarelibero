@@ -17,7 +17,7 @@ body:
     validations: {required: true}
   - type: textarea
     id: attivita
-    attributes: {label: Attività principale sul software libero, description: "Che cosa fate: sviluppo, supporto, servizi gestiti, formazione… e quale parte dell'attività riguarda il software libero."}
+    attributes: {label: Prevalenza del software libero nell'attività, description: "Che cosa fate (sviluppo, supporto, servizi gestiti, formazione…) e perché la parte prevalente dell'attività (offerta, fatturato, progetti) riguarda il software libero."}
     validations: {required: true}
   - type: textarea
     id: soluzioni
@@ -35,7 +35,7 @@ body:
     attributes:
       label: Conferme
       options:
-        - label: L'attività principale dell'impresa è il software libero, in modo verificabile.
+        - label: L'attività dell'impresa è in prevalenza orientata al software libero, in modo verificabile.
           required: true
         - label: Sappiamo che questo ticket è pubblico.
           required: true

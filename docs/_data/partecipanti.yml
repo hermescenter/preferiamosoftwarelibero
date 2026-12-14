@@ -1,5 +1,5 @@
 # Partecipanti a Preferiamo Software Libero (#20). Unica fonte per «Chi siamo», «Aderisci» e homepage.
-# Associazioni: decisione di Fabio del 14/12/2026 (D-11). Imprese: solo dopo l'adesione verificata (#6) e la loro conferma scritta (D-03).
+# Associazioni: decisione di Fabio del 14/12/2026 (D-11). Imprese: attività in prevalenza orientata al software libero (D-12); pubblicate dopo la verifica (#6) e la loro conferma scritta (D-03), o su decisione di Fabio (D-12).
 aggiornato: 2026-12-14
 associazioni:
   - nome: "ASSOLI – Associazione per il Software Libero"
@@ -17,7 +17,13 @@ associazioni:
     sito: https://www.copernicani.it/
     ruolo: sostenitore
     descrizione: "Associazione che promuove l'innovazione e la cultura digitale nelle politiche pubbliche: sostiene l'iniziativa."
-imprese: []
+imprese:
+  - nome: Continuity Srl
+    sito: https://continuity.space/
+    categorie: ["infrastruttura e cloud", "sicurezza informatica", "posta e collaborazione", "contabilità ed ERP"]
+    soluzioni: ["Proxmox VE", "Ceph", "OpenZFS", "OPNsense", "FreeIPA", "Vaultwarden", "Wazuh", "Zabbix", "Odoo", "Nextcloud", "RustDesk"]
+    dal: 2026-12-14
+    stato: "adesione annunciata da Fabio (D-12); procura dopo lo schema giuridico (#4)"
 # Esempio di voce per un'impresa aderente:
 #  - nome: "Nome dell'impresa"
 #    sito: https://…

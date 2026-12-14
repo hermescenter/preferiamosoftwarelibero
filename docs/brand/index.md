@@ -58,7 +58,7 @@ Carattere: **Titillium Web** (quello di Designers Italia, licenza SIL OFL), in c
 **Nome del gruppo:** Preferiamo Software Libero
 
 **Descrizione del gruppo (max 255 caratteri):**
-> Imprese e associazioni del software libero chiedono alle PA, gara per gara, di poter offrire soluzioni equivalenti libere e in riuso (art. 68 CAD). Aggiornamenti, richieste, risposte e dati aperti.
+> Imprese e associazioni del software libero chiedono alle PA, gara per gara, di poter offrire soluzioni equivalenti libere e in riuso (art. 68 CAD). Aggiornamenti, richieste, risposte e dati aperti. Sito: https://preferiamosoftwarelibero.it
 
 **Nome del bot:** Preferiamo Software Libero Bot · [@PreferiamoSoftwareLiberoBot](https://t.me/PreferiamoSoftwareLiberoBot). Nome, descrizioni e foto si impostano con `python3 strumenti/telegram.py bot`; titolo, descrizione e foto del gruppo con `telegram.py setup`. L'immagine della descrizione del bot si carica solo da BotFather (Edit Description Picture)
 
@@ -66,4 +66,4 @@ Carattere: **Titillium Web** (quello di Designers Italia, licenza SIL OFL), in c
 > Sono il bot di Preferiamo Software Libero. Pubblico il registro delle attività del progetto: gare di software seguite, richieste di chiarimento inviate, risposte degli enti, aggiornamenti del cruscotto. Tutto il lavoro è aperto su GitHub.
 
 **Informazioni brevi (About, max 120 caratteri):**
-> Registro pubblico di Preferiamo Software Libero: richieste alle PA per il software libero e il riuso (art. 68 CAD).
+> Richieste alle PA per il software libero e il riuso (art. 68 CAD). Sito: https://preferiamosoftwarelibero.it
