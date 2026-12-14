@@ -5,7 +5,7 @@ Aggiornato al **14/12/2026** (pomeriggio).
 ## Fatto
 
 - Repository pubblico `hermescenter/preferiamosoftwarelibero`, milestone 0.1, 0.2, 0.3 e ticket #1-#15; argomenti e anteprima social impostati.
-- Dominio **preferiamosoftwarelibero.it** (Associazione Hermes, Internet.bs, scade il 14/12/2027): DNS verso GitHub Pages, `docs/CNAME` (D-06, #3).
+- Dominio **preferiamosoftwarelibero.it** (Associazione Hermes, Internet.bs, scade il 14/12/2027): DNS verso GitHub Pages, `docs/CNAME`, HTTPS forzato (certificato di GitHub, rinnovo automatico) (D-06, #3 chiuso).
 - Bot **@PreferiamoSoftwareLiberoBot**: nome, descrizioni e foto impostati (`strumenti/telegram.py bot`); token in `~/.config/preferiamosoftwarelibero-bot/token` (600). Rendiconto quotidiano e settimanale con il cron delle 8:45 (`telegram.py rendiconto`), che pubblica le sintesi del registro dell'Osservatorio (D-07).
 - Gruppo Telegram **Preferiamo Software Libero** (creato da Fabio, gruppo semplice `-5373778355`, in `env`): titolo, descrizione, foto, link d'invito <https://t.me/+SdcTp7CGa_FmOGY0> (nel sito) e messaggio fissato impostati dal bot (#2). Se il gruppo diventa supergruppo l'id cambia: rifare `telegram.py chats`.
 - **Dashboard delle gare aperte** (#16, `docs/gare/`): `strumenti/arricchisci.py` (pagina del bando, piattaforma, chiarimenti, documenti; pagine e documenti in `lavoro/gare/`), `prompt/estrazione-gara.md` 0.1 + `strumenti/estrai_llm.py` (Claude Code headless, citazioni controllate), `strumenti/dashboard.py`. Al 14/12/2026 su 100 gare: 51 con pagina e documenti, 17 con login, 21 con link generico o senza documenti, 11 errori; termine dei chiarimenti trovato in 38 su 96 analizzate; canale: piattaforma 32, PEC 0, non indicato 64. Costo LLM 13,05 $.
