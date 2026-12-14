@@ -26,7 +26,7 @@ faq:
 {% assign p = site.data.processo %}
 <h1>Il processo, passo per passo</h1>
 
-<div class="vc-avviso"><p><strong>Proposta {{ p.versione }} del {{ p.data | date: "%d/%m/%Y" }}.</strong> Nessuna richiesta è stata ancora inviata. Le regole segnate come proposta (sollecito, canale della piattaforma, seguiti, segnalazioni) si decidono con Fabio e con i legali ([#4](https://github.com/hermescenter/preferiamosoftwarelibero/issues/4), A-07). Ticket <a href="{{ site.repo }}/issues/21">#21</a>.</p>
+<div class="vc-avviso"><p><strong>Proposta {{ p.versione }} del {{ p.data | date: "%d/%m/%Y" }}.</strong> Nessuna richiesta è stata ancora inviata. Le regole segnate come proposta (sollecito, canale della piattaforma, seguiti, segnalazioni) si decidono con Fabio e con i legali (<a href="{{ site.repo }}/issues/4">#4</a>, A-07). Ticket <a href="{{ site.repo }}/issues/21">#21</a>.</p>
 <p><strong>Per i legali:</strong> ogni passaggio che produce un atto verso terzi, un termine o un rischio è un punto da giudicare ({{ p.punti_legali.size }} punti, L-01…L-{{ p.punti_legali.size }}), con la proposta, la base giuridica ipotizzata, i rischi, la domanda e le alternative: <a href="legale/processo.html">Il processo, per i legali</a>.</p></div>
 
 <p class="lead">Una richiesta di chiarimenti nasce da una gara di software aperta e finisce con un esito misurato nel <a href="cruscotto.html">cruscotto</a>. In mezzo ci sono un controllo umano, un invio (PEC o piattaforma), l'attesa, la lettura della risposta e, se serve, una decisione sul seguito. Gli invii, le ricevute, i termini e la lettura delle risposte li fa <a href="https://accessociviconline.it/">Accesso Civico Online</a> (ACO).</p>

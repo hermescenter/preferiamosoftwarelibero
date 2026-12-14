@@ -141,3 +141,4 @@ td.q.umano{outline:2px solid var(--vc);outline-offset:-2px}
 .vc-punto h3{margin-top:0}.vc-punto-meta{font-size:.85rem;color:#5c6f82}.vc-punto dt{font-size:.85rem;color:#33475b;margin-top:.5rem}.vc-punto dd{margin:0 0 .2rem}
 .vc-punto-azione{margin:.6rem 0 0;font-size:.9rem}
 @media print{.vc-slim,.vc-nav,.vc-foot,.btn,.vc-salta,.vc-punto-azione{display:none!important}.vc-diagramma{break-inside:avoid}a{color:inherit}}
+@media (max-width:767.98px){.vc-diagramma svg{max-width:none!important;width:720px}.vc-diagramma.vc-stretto svg{width:100%;max-width:100%!important}.vc-diagramma::before{content:"Scorri di lato per vedere tutto lo schema";display:block;font-size:.8rem;color:#5c6f82;margin-bottom:.4rem}.vc-diagramma.vc-stretto::before{content:none}}
