@@ -23,7 +23,7 @@ imprese:
     categorie: ["infrastruttura e cloud", "sicurezza informatica", "posta e collaborazione", "contabilità ed ERP"]
     soluzioni: ["Proxmox VE", "Ceph", "OpenZFS", "OPNsense", "FreeIPA", "Vaultwarden", "Wazuh", "Zabbix", "Odoo", "Nextcloud", "RustDesk"]
     dal: 2026-12-14
-    stato: "adesione annunciata da Fabio (D-12); procura dopo lo schema giuridico (#4)"
+    stato: "adesione annunciata, procura dopo lo schema giuridico (#4)"
 # Esempio di voce per un'impresa aderente:
 #  - nome: "Nome dell'impresa"
 #    sito: https://…
