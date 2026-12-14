@@ -23,4 +23,4 @@ Aggiornato al **14/12/2026** (pomeriggio).
 
 ## Prossimo passo
 
-#7: in attesa di mxmap-it/analisi-spesa-ict#97 (estratto giornaliero dei bandi di software dalla PVL, con scadenza e link; serve l'ok di Fabio per il cron di quel progetto). Collegati: ACO#25 (#8), EU Reuse#20 (#9). Poi qui: lettura dell'estratto, termine utile per i chiarimenti, `dati/gare/`.
+#7: l'estratto giornaliero dei bandi PVL c'è (mxmap-it/analisi-spesa-ict#97, cron mxmap.it 5:20, commit f9a1b029). Qui `strumenti/gare.py` → `dati/gare/gare-aperte.csv` (14/12/2026: 122 lotti di software con termine aperto, 100 per CPV e 22 per testo). Mancano: controllo a mano di 20 gare, aggiornamento automatico di `dati/gare/` (cron + commit: serve l'ok di Fabio), pagina di prova, termine per i chiarimenti (#4). Collegati: ACO#25 (#8), EU Reuse#20 (#9).
