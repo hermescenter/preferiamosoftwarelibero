@@ -110,3 +110,7 @@ td.q.umano{outline:2px solid var(--vc);outline-offset:-2px}
 [data-tip]{cursor:help}.vc-th{border-bottom:1px dotted currentColor}.vc-th:focus-visible,.vc-tile:focus-visible{outline:2px solid var(--vc);outline-offset:2px}
 .vc-tip{position:absolute;z-index:1000;max-width:min(26rem,calc(100vw - 16px));background:#17324d;color:#fff;padding:.55rem .75rem;border-radius:6px;font-size:.85rem;line-height:1.4;white-space:pre-line;box-shadow:0 4px 14px rgba(0,0,0,.25);pointer-events:none}
 .vc-muto .vc-sf{background:#f2f4f6;color:#5c6f82;font-weight:400}
+
+/* gare aperte e backtesting (#16, #17) */
+.vc-barra{display:inline-block;height:.8rem;background:var(--vc);border-radius:2px;min-width:2px}
+#gare details summary{cursor:pointer;color:var(--vc-notte)}#gare details[open] summary{font-weight:600}#gare td{vertical-align:top}#gare blockquote{margin:.2rem 0 .4rem;padding:.3rem .6rem}

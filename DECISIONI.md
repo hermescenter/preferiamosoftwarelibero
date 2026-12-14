@@ -16,6 +16,7 @@
 
 | n. | domanda | ticket |
 |---|---|---|
+| A-06 | **Ambito di D-03.** La dashboard delle gare e il backtesting mostrano i nomi delle stazioni appaltanti (anche società pubbliche) e dei prodotti e fornitori citati nei documenti di gara, che sono atti pubblici. Proposta di Claude: D-03 vale per chi partecipa all'iniziativa (associazioni, imprese aderenti, persone), non per i nomi presenti negli atti di gara; i nomi di persone fisiche (RUP, firmatari) restano fuori dai dati pubblicati. | [#16](https://github.com/hermescenter/preferiamosoftwarelibero/issues/16) |
 | A-03 | Conferma dell'associazione capofila e delle associazioni a sostegno; quando citarle sul sito | [#5](https://github.com/hermescenter/preferiamosoftwarelibero/issues/5) |
 | A-04 | Avvio del lavoro con i legali sullo schema della richiesta e della procura | [#4](https://github.com/hermescenter/preferiamosoftwarelibero/issues/4) |
 | A-05 | Criteri di adesione delle imprese: quali prove chiedere | [#6](https://github.com/hermescenter/preferiamosoftwarelibero/issues/6) |

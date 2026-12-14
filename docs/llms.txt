@@ -11,6 +11,8 @@ permalink: /llms.txt
 - [Home]({{ '/' | absolute_url }}): missione, processo, versioni, progetti collegati
 - [Come funziona]({{ '/come-funziona.html' | absolute_url }}): processo della versione 0.1, regole, componenti riusati
 - [Aderisci]({{ '/aderisci.html' | absolute_url }}): imprese del software libero, associazioni, segnalazioni di gare
+- [Gare aperte]({{ '/gare/index.html' | absolute_url }}): gare di software aperte oggi, pagina del bando, documenti, termine e canale dei chiarimenti (estrazione LLM con citazioni)
+- [Backtesting 2026]({{ '/backtest.html' | absolute_url }}): simulazione dal 1/1/2026, quante richieste avremmo mandato e quali problemi di analisi
 - [Cruscotto delle richieste]({{ '/cruscotto.html' | absolute_url }}): richieste inviate, risposte, esiti
 - [Roadmap]({{ '/roadmap.html' | absolute_url }}): versioni 0.1, 0.2, 0.3 e ticket
 - [Schema giuridico]({{ '/legale/' | absolute_url }}): richiesta di chiarimenti, procura, domande aperte

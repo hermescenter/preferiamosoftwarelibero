@@ -1,0 +1,684 @@
+{
+ "versione": "backtest-0.1 (2026-12-14)",
+ "generato": "2026-12-14T14:05:38",
+ "fonte": "bandi-2026-12-14.csv",
+ "periodo": [
+  "2026-01-01",
+  "2026-12-13"
+ ],
+ "parametri": {
+  "approvazione_giorni_lavorativi": 1,
+  "scenari": {
+   "principale": [
+    10,
+    [
+     "cpv",
+     "testo"
+    ],
+    "tutte"
+   ],
+   "margine 6 giorni": [
+    6,
+    [
+     "cpv",
+     "testo"
+    ],
+    "tutte"
+   ],
+   "margine 15 giorni": [
+    15,
+    [
+     "cpv",
+     "testo"
+    ],
+    "tutte"
+   ],
+   "solo CPV 48/72": [
+    10,
+    [
+     "cpv"
+    ],
+    "tutte"
+   ],
+   "solo bandi (senza indagini di mercato)": [
+    10,
+    [
+     "cpv",
+     "testo"
+    ],
+    [
+     "BANDI"
+    ]
+   ]
+  }
+ },
+ "gare_software": 1518,
+ "lotti_software": 1728,
+ "scenari": {
+  "principale": {
+   "richieste": 1080,
+   "perse": {
+    "termine offerte mancante": 3,
+    "date incoerenti (termine prima della pubblicazione o oltre 400 giorni)": 105,
+    "finestra più corta del margine già alla pubblicazione": 249,
+    "finestra troppo corta": 81
+   },
+   "enti": 544
+  },
+  "margine 6 giorni": {
+   "richieste": 1200,
+   "perse": {
+    "termine offerte mancante": 3,
+    "date incoerenti (termine prima della pubblicazione o oltre 400 giorni)": 105,
+    "finestra più corta del margine già alla pubblicazione": 168,
+    "finestra troppo corta": 42
+   },
+   "enti": 575
+  },
+  "margine 15 giorni": {
+   "richieste": 845,
+   "perse": {
+    "termine offerte mancante": 3,
+    "date incoerenti (termine prima della pubblicazione o oltre 400 giorni)": 105,
+    "finestra più corta del margine già alla pubblicazione": 498,
+    "finestra troppo corta": 67
+   },
+   "enti": 463
+  },
+  "solo CPV 48/72": {
+   "richieste": 897,
+   "perse": {
+    "termine offerte mancante": 2,
+    "date incoerenti (termine prima della pubblicazione o oltre 400 giorni)": 96,
+    "finestra più corta del margine già alla pubblicazione": 221,
+    "finestra troppo corta": 72
+   },
+   "enti": 462
+  },
+  "solo bandi (senza indagini di mercato)": {
+   "richieste": 794,
+   "perse": {
+    "finestra più corta del margine già alla pubblicazione": 17,
+    "finestra troppo corta": 15,
+    "date incoerenti (termine prima della pubblicazione o oltre 400 giorni)": 7
+   },
+   "enti": 445
+  }
+ },
+ "principale": {
+  "per_mese": {
+   "2026-01": 70,
+   "2026-02": 103,
+   "2026-03": 140,
+   "2026-04": 108,
+   "2026-05": 71,
+   "2026-06": 90,
+   "2026-07": 91,
+   "2026-08": 80,
+   "2026-09": 84,
+   "2026-10": 116,
+   "2026-11": 81,
+   "2026-12": 46
+  },
+  "giorni_con_invii": 236,
+  "richieste_al_giorno": {
+   "media": 4.6,
+   "massimo": 16
+  },
+  "enti": 544,
+  "enti_con_piu_richieste": [
+   [
+    "LIGURIA DIGITALE",
+    45
+   ],
+   [
+    "CONSIP S.P.A.",
+    29
+   ],
+   [
+    "RAI RADIOTELEVISIONE ITALIANA S.P.A.",
+    21
+   ],
+   [
+    "ARETI S.P.A.",
+    21
+   ],
+   [
+    "CASSA DEPOSITI E PRESTITI SOCIETA' PER AZIONI",
+    16
+   ],
+   [
+    "INFOCAMERE SCPA",
+    16
+   ],
+   [
+    "ANAS - SOCIETA' PER AZIONI",
+    16
+   ],
+   [
+    "INSIEL INFORMATICA PER IL SISTEMA DEGLI ENTI LOCALI SPA",
+    14
+   ],
+   [
+    "S.A.C. SOCIETA' AEROPORTO CATANIA S.P.A.",
+    12
+   ],
+   [
+    "TERNA-RETE ELETTRICA NAZIONALE SOCIETA' PER AZIONI",
+    9
+   ]
+  ],
+  "per_tipo_ente": {
+   "società pubblica o partecipata": 353,
+   "comune o unione": 166,
+   "altro": 132,
+   "sanità": 107,
+   "università e ricerca": 79,
+   "regione o provincia": 77,
+   "centrale di committenza": 58,
+   "ordine o altro ente": 53,
+   "amministrazione centrale": 49,
+   "scuola": 6
+  },
+  "per_piattaforma": {
+   "sito dell'ente o altra piattaforma": 251,
+   "PortaleAppalti (Maggioli)": 202,
+   "Traspare": 132,
+   "Sintel / ARIA (Lombardia)": 132,
+   "TuttoGare / Asmecomm": 72,
+   "MEPA / Acquisti in rete (Consip)": 72,
+   "DigitalPA acquistitelematici": 71,
+   "Jaggaer / BravoSolution": 54,
+   "Albofornitori.it": 25,
+   "START (Toscana)": 24,
+   "Consip": 17,
+   "SATER / Intercent-ER": 15,
+   "nessun link": 12,
+   "Insiel / eAppalti FVG": 1
+  },
+  "per_tipologia": {
+   "BANDI": 794,
+   "INDAGINI_DI_MERCATO_SOTTO_SOGLIA": 209,
+   "INDAGINI_DI_MERCATO_PARI_O_SOPRA_SOGLIA": 77
+  },
+  "per_segnale": {
+   "cpv": 897,
+   "testo": 183
+  },
+  "importo_totale": 13636089403,
+  "importo": {
+   "p10": 73000.0,
+   "mediana": 579872.0,
+   "p90": 7024800.0
+  },
+  "finestra_giorni": {
+   "p10": 14,
+   "mediana": 32.0,
+   "p90": 56
+  },
+  "margine_giorni": {
+   "p10": 2,
+   "mediana": 19.0,
+   "p90": 42
+  }
+ },
+ "problemi": {
+  "finestra_tutte_le_gare": {
+   "p10": 1,
+   "mediana": 27,
+   "p90": 49
+  },
+  "segnale_testo": 230,
+  "rettificate": 213,
+  "multi_lotto": 83,
+  "termini_diversi_fra_lotti": 0,
+  "senza_link": 13,
+  "link_generico": 455,
+  "link_generico_piattaforme": {
+   "sintel.regione.lombardia.it": 120,
+   "procurement-gruppoacea.app.jaggaer.com": 33,
+   "ariaspa.it": 21,
+   "trenord.it": 19,
+   "acquistinretepa.it": 17
+  },
+  "cpv_non_mappato": 1,
+  "date_incoerenti": 105,
+  "centrali_di_committenza": 73,
+  "esempi_segnale_testo": [
+   "Fornitura di 23.250 cartucce operative, 5.000 pacchi batterie, 3.500 fondine (2.000 dx e 1.500 sx), 200 cavi esportazion",
+   "ATTIVITÀ DI RICERCA VOLTA ALLA PROGETTAZIONE E ALLO SVILUPPO DI ‘THEION’, UN SOFTWARE BASATO SULL’APPLICAZIONE DI MODELL",
+   "Laboratori professionalizzanti progetto RSO4.2.A3-B-FESRPNCA-2025-24",
+   "EMISSIONE CONTRATTI APPLICATIVI SOTTOSOGLIA PER PROG/EM - ADESIONE AD ACCORDO PER SERVIZI DI VERIFICA CALCOLI E CERTIFIC",
+   "PROCEDURA APERTA, AI SENSI DELL’ART. 71 DEL D. LGS. 36/2023, PER L’AFFIDAMENTO DEI SERVIZI DI ASSISTENZA E MANUTENZIONE ",
+   "PROCEDURA APERTA TELEMATICA PER L’AFFIDAMENTO DEL SERVIZIO DI WELFARE A FAVORE DEL PERSONALE DELLE AZIENDE ED ENTI DEL S",
+   "INTERVENTO DI MANUTENZIONE STRAORDINARIA E ADEGUAMENTO DEL SISTEMA DI MISURAZIONE DELLA RISORSA IRRIGUA ALLA DISTRIBUZIO",
+   "Laboratori professionalizzanti progetto RSO4.2.A3-B-FESRPNCA-2025-54",
+   "Avviso pubblico per la manifestazione di interesse RDO - progetto FESR: “OTHOCA Future Skills: Software, Digital & Hydro",
+   "Comune di Gerano Procedura aperta per il servizio di fornitura, comprensiva di trasporto, installazione, collaudo e mess",
+   "servizio triennale di accoglienza, accompagnamento guidato ed assistenza al pubblico presso le sedi della Fondazione",
+   "Procedura aperta per l’affidamento della its tirreno academy - fuscaldo - calabria - acquisto software n. 5 laboratori d"
+  ],
+  "campione_link_gare_chiuse": [
+   {
+    "id_avviso": "4acac73f-e7c9-4904-bff3-95b5387f608d",
+    "piattaforma": "sito dell'ente o altra piattaforma",
+    "esito": "ok",
+    "documenti": 19,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "79eaa4d6-9f20-4eea-b08a-3ce0606e178d",
+    "piattaforma": "Sintel / ARIA (Lombardia)",
+    "esito": "pagina generica",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "296a474e-d5b0-46fd-a067-819b4fccbd95",
+    "piattaforma": "sito dell'ente o altra piattaforma",
+    "esito": "ok",
+    "documenti": 6,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "7025cc2c-fef8-41dc-87f6-b537815a3106",
+    "piattaforma": "sito dell'ente o altra piattaforma",
+    "esito": "ok",
+    "documenti": 3,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "cb6c8fcb-5b72-455e-a020-93ad1cedfd25",
+    "piattaforma": "START (Toscana)",
+    "esito": "ok",
+    "documenti": 2,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "8d37ae8c-cd87-4f9b-80f9-baefc953e3c1",
+    "piattaforma": "sito dell'ente o altra piattaforma",
+    "esito": "pagina generica",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "0e57f403-072e-4473-ba14-a1efa614646e",
+    "piattaforma": "sito dell'ente o altra piattaforma",
+    "esito": "pagina generica",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "3b165820-8e8b-4edd-8a17-23b3359b49f3",
+    "piattaforma": "Traspare",
+    "esito": "pagina generica",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "8958e6b5-a656-4a90-a0f7-0b5a60f89987",
+    "piattaforma": "sito dell'ente o altra piattaforma",
+    "esito": "pagina generica",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "e61cc142-0d2a-439d-8afb-b1475680861e",
+    "piattaforma": "Sintel / ARIA (Lombardia)",
+    "esito": "pagina senza documenti",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "1fad6bff-e4f2-4e83-a499-7cd1e81934a3",
+    "piattaforma": "DigitalPA acquistitelematici",
+    "esito": "ok",
+    "documenti": 3,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "2cd3b8e6-200e-4204-8f52-bbfd5581ae74",
+    "piattaforma": "DigitalPA acquistitelematici",
+    "esito": "ok",
+    "documenti": 5,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "da8ec551-6137-4465-b672-024c38f4d04b",
+    "piattaforma": "Traspare",
+    "esito": "ok",
+    "documenti": 2,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "3f0c57fa-0412-4809-8108-87ce0f2e3584",
+    "piattaforma": "sito dell'ente o altra piattaforma",
+    "esito": "ok",
+    "documenti": 6,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "3a8fbdce-6658-4dee-924b-00be7628038a",
+    "piattaforma": "DigitalPA acquistitelematici",
+    "esito": "login richiesto",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "fb8c8432-a944-406c-bda1-7cf59ba6536d",
+    "piattaforma": "PortaleAppalti (Maggioli)",
+    "esito": "ok",
+    "documenti": 1,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "d97cfd13-8b05-4d42-b1ce-8e7fe2220d11",
+    "piattaforma": "sito dell'ente o altra piattaforma",
+    "esito": "ok",
+    "documenti": 1,
+    "chiarimenti_pubblicati": true
+   },
+   {
+    "id_avviso": "d456e1af-afa2-4d0a-b623-04b977c9621a",
+    "piattaforma": "sito dell'ente o altra piattaforma",
+    "esito": "pagina senza documenti",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "4a18dc35-df35-4ea4-a586-1f265fc1e0f3",
+    "piattaforma": "Sintel / ARIA (Lombardia)",
+    "esito": "pagina senza documenti",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "611c06ec-801b-405b-ad0b-458d1011ffee",
+    "piattaforma": "sito dell'ente o altra piattaforma",
+    "esito": "non raggiungibile (SSLError)",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "2201550a-a469-4680-872a-3706e4439252",
+    "piattaforma": "Traspare",
+    "esito": "errore HTTP",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "005cbce8-7dc4-408d-9db7-30f799852320",
+    "piattaforma": "sito dell'ente o altra piattaforma",
+    "esito": "pagina generica",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "892758e2-08a3-44d6-8689-8e2ec02c4f3b",
+    "piattaforma": "Traspare",
+    "esito": "pagina generica",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "1445391e-74bf-49e0-b0ed-54b6515f009d",
+    "piattaforma": "sito dell'ente o altra piattaforma",
+    "esito": "ok",
+    "documenti": 1,
+    "chiarimenti_pubblicati": true
+   },
+   {
+    "id_avviso": "9ff79f4e-6826-4e54-af64-09bfe8d9a466",
+    "piattaforma": "PortaleAppalti (Maggioli)",
+    "esito": "ok",
+    "documenti": 12,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "e0e06341-7461-44c5-bc2d-0903e74a1b3f",
+    "piattaforma": "TuttoGare / Asmecomm",
+    "esito": "ok",
+    "documenti": 16,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "db5525a1-fef7-4b01-a0f7-4505e22a0b8d",
+    "piattaforma": "DigitalPA acquistitelematici",
+    "esito": "ok",
+    "documenti": 4,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "216be00f-a7e2-4509-bed4-b05d0f26b0ff",
+    "piattaforma": "DigitalPA acquistitelematici",
+    "esito": "pagina senza documenti",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "4ad2925d-5f76-4c53-a0ab-034e987ae1ce",
+    "piattaforma": "Sintel / ARIA (Lombardia)",
+    "esito": "pagina generica",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "5546ea3e-0f8c-4366-8f09-48c2900d7a22",
+    "piattaforma": "sito dell'ente o altra piattaforma",
+    "esito": "errore HTTP",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "ebb4a3e8-8253-468e-a75f-a354caf64ae7",
+    "piattaforma": "PortaleAppalti (Maggioli)",
+    "esito": "pagina senza documenti",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "535bcc08-4067-4e0e-a9ec-14b4eca78d30",
+    "piattaforma": "Sintel / ARIA (Lombardia)",
+    "esito": "pagina senza documenti",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "99161610-c38c-4596-b430-efb50164c163",
+    "piattaforma": "sito dell'ente o altra piattaforma",
+    "esito": "pagina senza documenti",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "15b5f0c9-c05a-4702-97fd-c64bbb908829",
+    "piattaforma": "MEPA / Acquisti in rete (Consip)",
+    "esito": "pagina senza documenti",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "7f2c63fe-eee7-4423-ba2a-557a85e58568",
+    "piattaforma": "Jaggaer / BravoSolution",
+    "esito": "login richiesto",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "3a518296-0b60-4e65-be29-26ac4da207d1",
+    "piattaforma": "PortaleAppalti (Maggioli)",
+    "esito": "ok",
+    "documenti": 31,
+    "chiarimenti_pubblicati": true
+   },
+   {
+    "id_avviso": "11156f86-5cdc-4b45-867e-8b1ae6e04c35",
+    "piattaforma": "Sintel / ARIA (Lombardia)",
+    "esito": "pagina senza documenti",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "d436433c-9a9c-4bf3-924d-dc990472bd91",
+    "piattaforma": "TuttoGare / Asmecomm",
+    "esito": "ok",
+    "documenti": 19,
+    "chiarimenti_pubblicati": true
+   },
+   {
+    "id_avviso": "460c70db-5702-4427-b68d-2823869cb984",
+    "piattaforma": "sito dell'ente o altra piattaforma",
+    "esito": "pagina senza documenti",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "d24f90a4-d646-4dda-9c81-6acb820dffed",
+    "piattaforma": "sito dell'ente o altra piattaforma",
+    "esito": "login richiesto",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "74b1192c-3d4e-4b3a-a386-a09669b5ed99",
+    "piattaforma": "sito dell'ente o altra piattaforma",
+    "esito": "non raggiungibile (ConnectTimeout)",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "0d201a91-ff3a-4836-8556-552d743c6da8",
+    "piattaforma": "Jaggaer / BravoSolution",
+    "esito": "login richiesto",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "ada568ee-b272-44ae-a5a4-6f4a21ef21f3",
+    "piattaforma": "sito dell'ente o altra piattaforma",
+    "esito": "login richiesto",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "656e291b-7545-4ff1-9c87-a46a38a5854c",
+    "piattaforma": "sito dell'ente o altra piattaforma",
+    "esito": "ok",
+    "documenti": 7,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "96c6dd3c-38a4-4bd1-8d76-48a347b05fbb",
+    "piattaforma": "sito dell'ente o altra piattaforma",
+    "esito": "pagina generica",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "24c2c707-97b0-457b-9a29-06737d8584d8",
+    "piattaforma": "Albofornitori.it",
+    "esito": "login richiesto",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "21300d32-5070-40a7-90cf-8c0e684497a6",
+    "piattaforma": "START (Toscana)",
+    "esito": "non raggiungibile (ReadTimeout)",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "37b30543-114b-47d6-b4ef-c38189780345",
+    "piattaforma": "MEPA / Acquisti in rete (Consip)",
+    "esito": "pagina senza documenti",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "224f3ae5-f8cf-4463-8d22-a0879e4f02d1",
+    "piattaforma": "TuttoGare / Asmecomm",
+    "esito": "ok",
+    "documenti": 24,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "6dc702b5-a87b-4f74-ad8a-67f00acb087e",
+    "piattaforma": "Sintel / ARIA (Lombardia)",
+    "esito": "pagina generica",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "fcb9a80c-e312-489c-8341-d1210453cf70",
+    "piattaforma": "TuttoGare / Asmecomm",
+    "esito": "ok",
+    "documenti": 12,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "3f971016-83a0-4138-9eca-e315865226b8",
+    "piattaforma": "Consip",
+    "esito": "errore HTTP",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "7dce4b1f-38fb-4ee5-9fc7-3e221327c430",
+    "piattaforma": "sito dell'ente o altra piattaforma",
+    "esito": "pagina generica",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "2e1b6c9b-7385-40a8-a9d0-d231ddac5fad",
+    "piattaforma": "sito dell'ente o altra piattaforma",
+    "esito": "ok",
+    "documenti": 14,
+    "chiarimenti_pubblicati": true
+   },
+   {
+    "id_avviso": "0dee7598-d11e-4767-9774-8a3e9b20448f",
+    "piattaforma": "sito dell'ente o altra piattaforma",
+    "esito": "ok",
+    "documenti": 3,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "04adced2-b42b-40f1-be79-4ce2a051c3d7",
+    "piattaforma": "sito dell'ente o altra piattaforma",
+    "esito": "ok",
+    "documenti": 1,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "1715dcab-e9d0-47b8-bea0-2e40717528fb",
+    "piattaforma": "PortaleAppalti (Maggioli)",
+    "esito": "ok",
+    "documenti": 19,
+    "chiarimenti_pubblicati": true
+   },
+   {
+    "id_avviso": "3409c4a3-b50d-4f7e-b919-933cf788ffd6",
+    "piattaforma": "TuttoGare / Asmecomm",
+    "esito": "ok",
+    "documenti": 5,
+    "chiarimenti_pubblicati": false
+   },
+   {
+    "id_avviso": "99aee02f-4bdb-4ce6-a26c-1cfd86e94130",
+    "piattaforma": "sito dell'ente o altra piattaforma",
+    "esito": "ok",
+    "documenti": 9,
+    "chiarimenti_pubblicati": true
+   },
+   {
+    "id_avviso": "573a0d85-0f1b-4742-9ce5-c9bc3e35aa9e",
+    "piattaforma": "Traspare",
+    "esito": "errore HTTP",
+    "documenti": 0,
+    "chiarimenti_pubblicati": false
+   }
+  ]
+ }
+}
