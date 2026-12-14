@@ -21,8 +21,8 @@ LAV = ROOT / "lavoro" / "gare"
 MAX_PAGINA, MAX_DOC, MAX_TOT = 25_000, 60_000, 160_000
 
 
-def carica_prompt():
-    t = PROMPT.read_text(encoding="utf-8")
+def carica_prompt(percorso=PROMPT):
+    t = Path(percorso).read_text(encoding="utf-8")
     meta = dict(re.findall(r"^(\w+):\s*\"?([^\"\n]*)\"?$", t.split("---")[1], re.M))
     prompt = re.search(r"<!-- prompt -->\n(.*?)<!-- /prompt -->", t, re.S).group(1).strip()
     schema = json.loads(re.search(r"```json\n(.*?)```", t, re.S).group(1))

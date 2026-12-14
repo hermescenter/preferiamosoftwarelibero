@@ -1,0 +1,263 @@
+{
+ "data": "2026-12-14",
+ "insiemi": {
+  "aperte": {
+   "gare": 100,
+   "con_documenti": 48,
+   "analizzate": 47,
+   "con_regole": 34
+  },
+  "campione_2026": {
+   "gare": 400,
+   "con_documenti": 139,
+   "analizzate": 124,
+   "con_regole": 65
+  }
+ },
+ "gare": 500,
+ "con_documenti": 187,
+ "con_disciplinare": 101,
+ "analizzate": 171,
+ "con_regole": 99,
+ "senza_regole": 72,
+ "costo_usd": 10.24,
+ "senza_documenti": {
+  "link generico": 123,
+  "pagina senza documenti": 109,
+  "login": 42,
+  "errore HTTP": 14,
+  "non raggiungibile (ConnectTimeout)": 9,
+  "ok": 8,
+  "non raggiungibile (SSLError)": 5,
+  "non raggiungibile (ConnectionError)": 2,
+  "non raggiungibile (ReadTimeout)": 1
+ },
+ "giudizio": {
+  "no": 65,
+  "non_determinabile": 17,
+  "improbabile": 14,
+  "si": 3
+ },
+ "giudizio_per_insieme": {
+  "aperte": {
+   "no": 24,
+   "non_determinabile": 6,
+   "improbabile": 3,
+   "si": 1
+  },
+  "campione_2026": {
+   "no": 41,
+   "improbabile": 11,
+   "non_determinabile": 11,
+   "si": 2
+  }
+ },
+ "canale_quesiti": {
+  "solo_piattaforma": 78,
+  "non_detto": 18,
+  "piattaforma_o_pec": 2,
+  "solo_pec": 1
+ },
+ "pec_quesiti": {
+  "esclusa": 63,
+  "non_detto": 31,
+  "ammessa": 3,
+  "solo_malfunzionamento": 2
+ },
+ "pec_comunicazioni": {
+  "si": 51,
+  "solo_piattaforma": 25,
+  "non_detto": 23
+ },
+ "registrazione_quesiti": {
+  "non_detto": 57,
+  "si": 41,
+  "no": 1
+ },
+ "pubblicazione_risposte": {
+  "piattaforma": 60,
+  "entrambi": 18,
+  "non_detto": 16,
+  "profilo_committente": 3,
+  "solo_al_richiedente": 2
+ },
+ "pec_stazione_indicata": 43,
+ "piattaforme": [
+  {
+   "piattaforma": "PortaleAppalti (Maggioli)",
+   "gare": 29,
+   "enti": 15,
+   "si": 1,
+   "non_determinabile": 1,
+   "improbabile": 3,
+   "no": 24
+  },
+  {
+   "piattaforma": "Traspare",
+   "gare": 20,
+   "enti": 15,
+   "si": 1,
+   "non_determinabile": 12,
+   "improbabile": 3,
+   "no": 4
+  },
+  {
+   "piattaforma": "TuttoGare",
+   "gare": 16,
+   "enti": 14,
+   "si": 0,
+   "non_determinabile": 0,
+   "improbabile": 1,
+   "no": 15
+  },
+  {
+   "piattaforma": "MEPA / Acquisti in rete (Consip)",
+   "gare": 8,
+   "enti": 2,
+   "si": 1,
+   "non_determinabile": 3,
+   "improbabile": 2,
+   "no": 2
+  },
+  {
+   "piattaforma": "Asmecomm / Asmel",
+   "gare": 6,
+   "enti": 6,
+   "si": 0,
+   "non_determinabile": 0,
+   "improbabile": 1,
+   "no": 5
+  },
+  {
+   "piattaforma": "Jaggaer / BravoSolution",
+   "gare": 5,
+   "enti": 4,
+   "si": 0,
+   "non_determinabile": 0,
+   "improbabile": 2,
+   "no": 3
+  },
+  {
+   "piattaforma": "SATER / Intercent-ER",
+   "gare": 3,
+   "enti": 3,
+   "si": 0,
+   "non_determinabile": 0,
+   "improbabile": 1,
+   "no": 2
+  },
+  {
+   "piattaforma": "Piattaforma di un ente (PAD o portale proprio)",
+   "gare": 3,
+   "enti": 3,
+   "si": 0,
+   "non_determinabile": 0,
+   "improbabile": 0,
+   "no": 3
+  },
+  {
+   "piattaforma": "DigitalPA acquistitelematici",
+   "gare": 2,
+   "enti": 1,
+   "si": 0,
+   "non_determinabile": 0,
+   "improbabile": 0,
+   "no": 2
+  },
+  {
+   "piattaforma": "SIAPS / So.Re.Sa. (Campania)",
+   "gare": 2,
+   "enti": 2,
+   "si": 0,
+   "non_determinabile": 0,
+   "improbabile": 0,
+   "no": 2
+  },
+  {
+   "piattaforma": "Appalti&Contratti e-procurement",
+   "gare": 1,
+   "enti": 1,
+   "si": 0,
+   "non_determinabile": 1,
+   "improbabile": 0,
+   "no": 0
+  },
+  {
+   "piattaforma": "Sintel / ARIA (Lombardia)",
+   "gare": 1,
+   "enti": 1,
+   "si": 0,
+   "non_determinabile": 0,
+   "improbabile": 0,
+   "no": 1
+  },
+  {
+   "piattaforma": "Portale gare della Banca d'Italia",
+   "gare": 1,
+   "enti": 1,
+   "si": 0,
+   "non_determinabile": 0,
+   "improbabile": 1,
+   "no": 0
+  },
+  {
+   "piattaforma": "Sistema (piattaforma di approvvigionamento digitale / Sistema telematico di negoziazione); nome commerciale non indicato negli estratti",
+   "gare": 1,
+   "enti": 1,
+   "si": 0,
+   "non_determinabile": 0,
+   "improbabile": 0,
+   "no": 1
+  },
+  {
+   "piattaforma": "SardegnaCAT",
+   "gare": 1,
+   "enti": 1,
+   "si": 0,
+   "non_determinabile": 0,
+   "improbabile": 0,
+   "no": 1
+  }
+ ],
+ "piattaforme_url_tutte": {
+  "sito dell'ente o altra piattaforma": 124,
+  "Sintel / ARIA (Lombardia)": 81,
+  "PortaleAppalti (Maggioli)": 69,
+  "Traspare": 69,
+  "MEPA / Acquisti in rete (Consip)": 34,
+  "DigitalPA acquistitelematici": 30,
+  "Jaggaer / BravoSolution": 30,
+  "TuttoGare / Asmecomm": 29,
+  "Consip": 12,
+  "Albofornitori.it": 10,
+  "START (Toscana)": 6,
+  "SATER / Intercent-ER": 4,
+  "Insiel / eAppalti FVG": 2
+ },
+ "giudizio_per_tipologia": {
+  "BANDI": {
+   "no": 59,
+   "improbabile": 11,
+   "non_determinabile": 7,
+   "si": 2
+  },
+  "INDAGINI_DI_MERCATO_PARI_O_SOPRA_SOGLIA": {
+   "non_determinabile": 8,
+   "improbabile": 1
+  },
+  "INDAGINI_DI_MERCATO_SOTTO_SOGLIA": {
+   "no": 6,
+   "improbabile": 2,
+   "non_determinabile": 2,
+   "si": 1
+  }
+ },
+ "regole": {
+  "pec_vicino_quesiti": 24,
+  "esclusivamente_piattaforma": 19,
+  "malfunzionamento_pec": 9,
+  "formula_modalita_diverse": 45
+ },
+ "formula_nei_no": 45,
+ "citazioni_non_trovate": 13
+}

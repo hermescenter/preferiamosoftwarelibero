@@ -11,7 +11,7 @@ documenti, solo quel link) e registra:
 Pagine e documenti stanno in lavoro/gare/ (non in git), indirizzati per sha256; in dati/gare/arricchimento.json
 solo i metadati. Solo lettura di pagine pubbliche, una richiesta alla volta con pausa: nessun contatto con gli enti.
 
-    python3 strumenti/arricchisci.py [--nuovi] [--solo ID_AVVISO] [--senza-documenti] [--max N]
+    python3 strumenti/arricchisci.py [--nuovi] [--solo ID_AVVISO] [--senza-documenti] [--max N] [--ingresso CSV] [--uscita JSON] [--prima-disciplinare]
 """
 import collections, concurrent.futures, csv, datetime as dt, threading, gzip, hashlib, io, json, os, re, subprocess, sys, time, urllib.parse, zipfile
 from pathlib import Path
@@ -27,6 +27,7 @@ LAV = ROOT / "lavoro" / "gare"
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36",
       "Accept-Language": "it-IT,it;q=0.9"}
 PAUSA, TIMEOUT, MAX_DOC_BYTES, MAX_DOC = 1.0, 40, 40_000_000, 8
+PRIMA_DISCIPLINARE = "--prima-disciplinare" in sys.argv
 RICONTROLLO_GG = 3  # una gara già vista si riapre ogni 3 giorni: nuove risposte ai quesiti, rettifiche
 
 PIATTAFORME = [  # (nome, espressione sull'URL): la prima che corrisponde
@@ -203,7 +204,10 @@ def analizza(avviso, sess, con_documenti):
     rec["documenti_trovati"] = len(docs)
     rec["documenti"] = []
     if con_documenti:
-        scelti = sorted(docs, key=lambda d: (not d["chiarimento"], priorita(d["testo"] + " " + d["url"])))[:MAX_DOC]
+        if PRIMA_DISCIPLINARE:  # analisi delle regole di gara (#22): prima disciplinare, bando, lettera di invito; risposte ai quesiti per ultime
+            scelti = sorted(docs, key=lambda d: (priorita(d["testo"] + " " + d["url"]) or 8))[:MAX_DOC]
+        else:
+            scelti = sorted(docs, key=lambda d: (not d["chiarimento"], priorita(d["testo"] + " " + d["url"])))[:MAX_DOC]
         for d in scelti:
             time.sleep(PAUSA)
             x = {"testo": d["testo"], "url": d["url"], "chiarimento": d["chiarimento"]}
@@ -217,6 +221,12 @@ def analizza(avviso, sess, con_documenti):
 
 
 def main():
+    global GARE, OUT
+    # altri insiemi di gare (es. campione 2026 per l'analisi delle piattaforme, #22): stesso codice, ingresso e uscita diversi
+    if "--ingresso" in sys.argv:
+        GARE = Path(sys.argv[sys.argv.index("--ingresso") + 1]).resolve()
+    if "--uscita" in sys.argv:
+        OUT = Path(sys.argv[sys.argv.index("--uscita") + 1]).resolve()
     solo = sys.argv[sys.argv.index("--solo") + 1] if "--solo" in sys.argv else None
     mx = int(sys.argv[sys.argv.index("--max") + 1]) if "--max" in sys.argv else None
     con_doc = "--senza-documenti" not in sys.argv

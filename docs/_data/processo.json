@@ -736,9 +736,9 @@
     "P17"
    ],
    "facciamo": "Le richieste partono solo per PEC all'indirizzo della stazione appaltante (bando, disciplinare o IndicePA), anche quando il bando dice di porre i quesiti dalla piattaforma. Non usiamo le piattaforme (D-14). Se l'ente risponde «solo dalla piattaforma», la richiesta si chiude come «canale non accessibile» e si misura (#22).",
-   "base": "Digitalizzazione del ciclo di vita dei contratti e uso delle piattaforme di approvvigionamento nel d.lgs. 36/2023 [da verificare, articoli da individuare].",
+   "base": "Digitalizzazione del ciclo di vita dei contratti e uso delle piattaforme di approvvigionamento nel d.lgs. 36/2023 [da verificare, articoli da individuare]. Dati: https://preferiamosoftwarelibero.it/piattaforme.html",
    "base_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2023-03-31;36",
-   "rischi": "La PEC può essere considerata un canale non ammesso e la richiesta ignorata o dichiarata irricevibile.",
+   "rischi": "Nelle 99 gare di software con regole sui quesiti analizzate (#22) il disciplinare esclude la PEC o la ammette solo di riserva nel 66% dei casi, spesso con la frase «Non viene fornita risposta alle richieste presentate con modalità diverse da quelle sopra indicate» (45 gare). La PEC rischia di essere ignorata o dichiarata irricevibile.",
    "domanda": "Un quesito per PEC è valido o almeno ricevibile quando il disciplinare indica la piattaforma per i quesiti? L'ente è tenuto a rispondere, a girarlo sulla piattaforma o a indicare il canale corretto? Il quadro cambia se la PEC non è una richiesta di chiarimenti del concorrente ma una segnalazione della capofila?",
    "alternative": "Inviare comunque, con una formula che chieda all'ente di pubblicare il chiarimento per tutti; oppure non inviare quando il disciplinare esclude la PEC (scarto con motivo).",
    "parere": {
