@@ -23,4 +23,4 @@ Aggiornato al **14/12/2026** (pomeriggio).
 
 ## Prossimo passo
 
-#7: capire quali dati dell'Osservatorio danno le gare **aperte** con la scadenza delle offerte (i dati di spesa ICT oggi sono soprattutto aggiudicazioni). In parallelo #9 e #8 (ticket nei progetti collegati).
+#7: in attesa di mxmap-it/analisi-spesa-ict#97 (estratto giornaliero dei bandi di software dalla PVL, con scadenza e link; serve l'ok di Fabio per il cron di quel progetto). Collegati: ACO#25 (#8), EU Reuse#20 (#9). Poi qui: lettura dell'estratto, termine utile per i chiarimenti, `dati/gare/`.
