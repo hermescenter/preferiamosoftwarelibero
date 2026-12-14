@@ -14,7 +14,7 @@ Stato al **14/12/2026**. Ogni voce ha un ticket su GitHub; ogni versione è una 
 ## 0.1 · Richieste di chiarimento nelle gare aperte
 
 - Repository, regole, sito, kit di identità e sessione di lavoro ([#1]({{ site.repo }}/issues/1)) {:.fatto}
-- Gruppo Telegram, bot e messaggio fissato ([#2]({{ site.repo }}/issues/2)) {:.corso}
+- Gruppo Telegram, bot e messaggio fissato ([#2]({{ site.repo }}/issues/2)) {:.fatto}
 - Dominio preferiamosoftwarelibero.it ([#3]({{ site.repo }}/issues/3)) {:.fatto}
 - Schema giuridico della richiesta e della procura, con i legali ([#4]({{ site.repo }}/issues/4)) {:.da}
 - Associazione capofila e associazioni a sostegno ([#5]({{ site.repo }}/issues/5)) {:.da}

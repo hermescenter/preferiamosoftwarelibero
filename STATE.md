@@ -7,6 +7,7 @@ Aggiornato al **14/12/2026** (pomeriggio).
 - Repository pubblico `hermescenter/preferiamosoftwarelibero`, milestone 0.1, 0.2, 0.3 e ticket #1-#15; argomenti e anteprima social impostati.
 - Dominio **preferiamosoftwarelibero.it** (Associazione Hermes, Internet.bs, scade il 14/12/2027): DNS verso GitHub Pages, `docs/CNAME` (D-06, #3).
 - Bot **@PreferiamoSoftwareLiberoBot**: nome, descrizioni e foto impostati (`strumenti/telegram.py bot`); token in `~/.config/preferiamosoftwarelibero-bot/token` (600). Rendiconto quotidiano e settimanale con il cron delle 8:45 (`telegram.py rendiconto`), che pubblica le sintesi del registro dell'Osservatorio (D-07).
+- Gruppo Telegram **Preferiamo Software Libero** (creato da Fabio, gruppo semplice `-5373778355`, in `env`): titolo, descrizione, foto, link d'invito <https://t.me/+SdcTp7CGa_FmOGY0> (nel sito) e messaggio fissato impostati dal bot (#2). Se il gruppo diventa supergruppo l'id cambia: rifare `telegram.py chats`.
 - Contesto `preferiamo-software-libero` nel registro dell'Osservatorio (`data/registro/contesti.json`, commit 982edab di quel repository): voci nel registro e in @osservatoriops.
 - Regole (`AGENTS.md`), decisioni (`DECISIONI.md`), brief privato (`BRIEF.md`, escluso da git).
 - Sito Jekyll in `docs/` su GitHub Pages: home, Come funziona, Aderisci, Cruscotto (vuoto), Roadmap, Schema giuridico, Fonti e norme, Chi siamo, Comunità, Kit di identità, `llms.txt`. Struttura, stile e controllo `strumenti/controlla_sito.py` presi da Valutazione Comparativa.
@@ -16,7 +17,6 @@ Aggiornato al **14/12/2026** (pomeriggio).
 
 ## Manca (0.1)
 
-- Gruppo o canale Telegram (#2, Fabio): crearlo, aggiungere il bot come amministratore e scrivere un messaggio; poi `telegram.py chats` → `CHAT_ID=` in `~/.config/preferiamosoftwarelibero-bot/env`, `telegram.py setup` (titolo, descrizione, foto, link d'invito → `telegram:` in `docs/_config.yml`) e `telegram.py pin`.
 - Immagine della descrizione del bot: solo da BotFather (`docs/brand/png/telegram-bot-descrizione.png`).
 - Schema giuridico e procura (#4, legali), capofila e associazioni (#5), criteri di adesione (#6).
 - Pipeline: gare aperte dall'Osservatorio (#7), tipo di pratica «richiesta di chiarimenti» in Accesso Civico Online (#8), categorie comuni (#9), equivalenti (#10), seguito (#11), cruscotto (#12).

@@ -6,7 +6,7 @@ Quando una pubblica amministrazione compra software, la legge le chiede di prefe
 
 > **Stato (14/12/2026): progetto in avvio. Nessuna richiesta è stata inviata.** Prima servono lo schema giuridico della richiesta e della procura ([#4](https://github.com/hermescenter/preferiamosoftwarelibero/issues/4)), la conferma dell'associazione capofila ([#5](https://github.com/hermescenter/preferiamosoftwarelibero/issues/5)) e le prime adesioni ([#6](https://github.com/hermescenter/preferiamosoftwarelibero/issues/6)).
 
-Sito: <https://preferiamosoftwarelibero.it/> · Bot Telegram: [@PreferiamoSoftwareLiberoBot](https://t.me/PreferiamoSoftwareLiberoBot) · Gruppo Telegram: in arrivo ([#2](https://github.com/hermescenter/preferiamosoftwarelibero/issues/2))
+Sito: <https://preferiamosoftwarelibero.it/> · Bot Telegram: [@PreferiamoSoftwareLiberoBot](https://t.me/PreferiamoSoftwareLiberoBot) · Gruppo Telegram: <https://t.me/+SdcTp7CGa_FmOGY0>
 
 ## Versioni
 
