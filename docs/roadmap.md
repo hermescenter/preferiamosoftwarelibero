@@ -18,8 +18,9 @@ Stato al **14/12/2026**. Ogni voce ha un ticket su GitHub; ogni versione è una 
 - Gruppo Telegram, bot e messaggio fissato ([#2]({{ site.repo }}/issues/2)) {:.fatto}
 - Dominio preferiamosoftwarelibero.it ([#3]({{ site.repo }}/issues/3)) {:.fatto}
 - Schema giuridico della richiesta e della procura, con i legali ([#4]({{ site.repo }}/issues/4)) {:.da}
-- Associazione capofila e associazioni a sostegno ([#5]({{ site.repo }}/issues/5)) {:.da}
-- Criteri verificabili e procedura di adesione delle imprese ([#6]({{ site.repo }}/issues/6)) {:.da}
+- Associazione capofila (ASSOLI) e sostenitori (Hermes Center, Copernicani) decisi; altre associazioni da definire ([#5]({{ site.repo }}/issues/5)) {:.corso}
+- Pagine «Chi siamo» e «Aderisci» con istruzioni e moduli di adesione ([#20]({{ site.repo }}/issues/20)) {:.fatto}
+- Criteri verificabili e procedura di adesione delle imprese ([#6]({{ site.repo }}/issues/6)) {:.corso}
 - Gare aperte di software dall'Osservatorio ([#7]({{ site.repo }}/issues/7)) {:.corso}
 - Invii e risposte tramite Accesso Civico Online ([#8]({{ site.repo }}/issues/8)) {:.corso}
 - Categorie comuni con Valutazione Comparativa e EU Reuse Software Catalogue ([#9]({{ site.repo }}/issues/9)) {:.corso}

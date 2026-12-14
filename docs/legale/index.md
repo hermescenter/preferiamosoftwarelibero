@@ -10,7 +10,7 @@ Stato al **14/12/2026**: **in preparazione.** Lo schema della richiesta e della 
 
 ## L'idea
 
-1. Le imprese aderenti danno una **procura** all'associazione capofila.
+1. Le imprese aderenti danno una **procura** all'associazione capofila, [ASSOLI – Associazione per il Software Libero](https://www.softwarelibero.it/).
 2. Per ogni gara di software aperta e pertinente, l'associazione invia **in nome e per conto** delle imprese una **richiesta di chiarimenti**: è possibile offrire una soluzione funzionalmente equivalente libera o in riuso?
 3. Le risposte ai chiarimenti, nelle gare, sono di norma rese disponibili a tutti i partecipanti, per la parità di trattamento [da verificare: norma e prassi] e diventano quindi un'informazione pubblica anche per le altre imprese.
 

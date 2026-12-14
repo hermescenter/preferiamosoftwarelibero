@@ -1,0 +1,27 @@
+# Partecipanti a Preferiamo Software Libero (#20). Unica fonte per «Chi siamo», «Aderisci» e homepage.
+# Associazioni: decisione di Fabio del 14/12/2026 (D-11). Imprese: solo dopo l'adesione verificata (#6) e la loro conferma scritta (D-03).
+aggiornato: 2026-12-14
+associazioni:
+  - nome: "ASSOLI – Associazione per il Software Libero"
+    breve: ASSOLI
+    sito: https://www.softwarelibero.it/
+    ruolo: capofila
+    descrizione: "Associazione di rappresentanza: guida le campagne di richieste, riceve le procure delle imprese aderenti e invia le richieste di chiarimento in loro nome e per loro conto."
+  - nome: Hermes Center
+    breve: Hermes Center
+    sito: https://hermescenter.org/
+    ruolo: sostenitore
+    descrizione: "Centro Hermes per la trasparenza e i diritti umani digitali: sostiene l'iniziativa e ne cura l'avvio tecnico (sito, dati, strumenti)."
+  - nome: Copernicani
+    breve: Copernicani
+    sito: https://www.copernicani.it/
+    ruolo: sostenitore
+    descrizione: "Associazione che promuove l'innovazione e la cultura digitale nelle politiche pubbliche: sostiene l'iniziativa."
+imprese: []
+# Esempio di voce per un'impresa aderente:
+#  - nome: "Nome dell'impresa"
+#    sito: https://…
+#    categorie: ["gestione documentale e protocollo", "sito web e CMS"]
+#    soluzioni: ["…"]
+#    dal: 2027-01-15
+#    ticket: 123

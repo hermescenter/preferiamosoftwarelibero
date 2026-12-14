@@ -1,14 +1,16 @@
 ---
 title: Aderisci
-description: "Come aderire a Preferiamo Software Libero: imprese la cui attività principale è il software libero, associazioni che sostengono l'iniziativa, segnalazioni di gare."
+description: "Come aderire a Preferiamo Software Libero: istruzioni passo per passo per le imprese del software libero (procura ad ASSOLI) e per le associazioni che vogliono sostenere l'iniziativa. Comunità aperta su Telegram."
 last_modified_at: 2026-12-14
 ---
-
+{% assign p = site.data.partecipanti %}{% for a in p.associazioni %}{% if a.ruolo == "capofila" %}{% assign capofila = a %}{% endif %}{% endfor %}
 # Aderisci
 
-Stato al **14/12/2026**: raccogliamo le manifestazioni di interesse. Le adesioni diventano operative quando lo [schema giuridico](legale/) e il modello di procura sono pronti.
+Stato al **{{ p.aggiornato | date: "%d/%m/%Y" }}**: raccogliamo le manifestazioni di interesse. Le adesioni delle imprese diventano operative quando lo [schema giuridico](legale/) e il modello di procura sono pronti ([#4]({{ site.repo }}/issues/4)).
 
-## Imprese del software libero
+<p><a class="btn btn-primary" href="{{ site.repo }}/issues/new?template=adesione-impresa.yml">Aderisci come impresa</a> <a class="btn btn-outline-primary" href="{{ site.repo }}/issues/new?template=sostegno-associazione.yml">Sostieni come associazione</a> <a class="btn btn-outline-primary" href="{{ site.telegram }}">Entra nel gruppo Telegram</a></p>
+
+## Imprese del software libero {#imprese}
 
 Può aderire ogni operatore economico la cui **offerta principale** è il software libero: sviluppo, personalizzazione, supporto, formazione, servizi gestiti su software libero. Lo verifichiamo con criteri pubblici, in preparazione ([#6]({{ site.repo }}/issues/6)), per esempio:
 
@@ -18,17 +20,23 @@ Può aderire ogni operatore economico la cui **offerta principale** è il softwa
 
 Partiamo dalle imprese che hanno partecipato agli Stati generali dell'open source di Bolzano e al progetto Fork the Future, ma **l'iniziativa è aperta a tutte** quelle che rispettano i criteri.
 
-Chi aderisce:
+### Come si aderisce, passo per passo
 
-1. indica le **categorie di software** e le soluzioni libere che offre (servono per abbinare le gare);
-2. firma una **procura** all'associazione capofila, che invia le richieste di chiarimento in suo nome e per suo conto;
-3. compare nell'elenco pubblico degli aderenti.
+1. **Manifesta interesse** con il [modulo su GitHub]({{ site.repo }}/issues/new?template=adesione-impresa.yml): nome dell'impresa, sito, categorie di software, soluzioni libere che offri e link al codice. Se non usi GitHub, scrivi nel [gruppo Telegram]({{ site.telegram }}) e ti aiutiamo noi.
+2. **Verifica.** Controlliamo i criteri e lo scriviamo nel ticket, in modo pubblico.
+3. **Categorie e soluzioni.** Le tue categorie di software servono ad abbinarti alle gare aperte ([Gare aperte](gare/)); usiamo la tassonomia comune a Valutazione Comparativa ed EU Reuse Software Catalogue ([#9]({{ site.repo }}/issues/9)).
+4. **Procura.** Firmi una procura a **[{{ capofila.nome }}]({{ capofila.sito }})**, che invia le richieste di chiarimento in tuo nome e per tuo conto. Il modello arriva con lo schema giuridico ([#4]({{ site.repo }}/issues/4)).
+5. **Elenco pubblico.** Con la tua conferma scritta compari tra le [imprese aderenti](chi-siamo.html#imprese-aderenti).
 
-**Per manifestare interesse:** apri un [ticket su GitHub]({{ site.repo }}/issues/new?title=Adesione%20impresa:%20) con nome dell'impresa, sito, categorie di software e link al codice, oppure scrivi nel gruppo Telegram ([Comunità](comunita.html)).
+Puoi ritirare l'adesione in ogni momento con un messaggio o un commento al tuo ticket.
 
-## Associazioni
+## Associazioni {#associazioni}
 
-Associazioni, comunità del software libero, ordini professionali e università possono sostenere l'iniziativa. Pubblichiamo nomi e loghi solo con una conferma scritta ([#5]({{ site.repo }}/issues/5)). Per proporvi: [ticket su GitHub]({{ site.repo }}/issues/new?title=Sostegno%20associazione:%20).
+Associazioni, comunità del software libero, ordini professionali e università possono **sostenere** l'iniziativa, come già fanno {% for a in p.associazioni %}{% if a.ruolo == "sostenitore" %}[{{ a.breve }}]({{ a.sito }}){% unless forloop.last %} e {% endunless %}{% endif %}{% endfor %}. Usa il [modulo per le associazioni]({{ site.repo }}/issues/new?template=sostegno-associazione.yml) o scrivi nel [gruppo Telegram]({{ site.telegram }}). Pubblichiamo nome e logo dopo la vostra conferma scritta.
+
+## Tutti gli altri: la comunità {#comunita}
+
+Non serve essere un'impresa o un'associazione. Nel **[gruppo Telegram]({{ site.telegram }})** chiunque può seguire le gare, proporre indicatori per il [cruscotto](cruscotto.html), segnalare errori e dare una mano. Chi lavora in una pubblica amministrazione è benvenuto.
 
 ## Segnala una gara
 

@@ -1,17 +1,44 @@
 ---
 title: Chi siamo
-description: "Chi promuove Preferiamo Software Libero: un'associazione capofila, associazioni a sostegno e imprese del software libero. Licenze di codice, testi e dati."
+description: "Chi promuove Preferiamo Software Libero: ASSOLI come associazione di rappresentanza che guida le campagne di richieste, Hermes Center e Copernicani come sostenitori, le imprese del software libero aderenti. Come unirsi."
 last_modified_at: 2026-12-14
 ---
-
+{% assign p = site.data.partecipanti %}
 # Chi siamo
 
-Stato al **14/12/2026**: iniziativa in avvio.
+Stato al **{{ p.aggiornato | date: "%d/%m/%Y" }}**: iniziativa in avvio, nessuna richiesta ancora inviata.
 
-- **Associazione capofila**: riceve le procure delle imprese e invia le richieste. In definizione ([#5]({{ site.repo }}/issues/5)).
-- **Associazioni a sostegno**: in definizione. Pubblichiamo i nomi solo con una conferma scritta.
-- **Imprese aderenti**: operatori economici la cui attività principale è il software libero ([Aderisci](aderisci.html)).
-- **Avvio tecnico**: [Hermes Center](https://hermescenter.org/), che cura anche i progetti collegati [Valutazione Comparativa](https://valutazionecomparativa.it/), [Accesso Civico Online](https://accessociviconline.it/) e [EU Reuse Software Catalogue](https://hermescenter.github.io/eu-reuse-software-catalogue/), insieme all'[Osservatorio nazionale sulla sovranità digitale](https://osservatorio.mxmap.it/).
+## Associazione capofila
+
+{% for a in p.associazioni %}{% if a.ruolo == "capofila" %}**[{{ a.nome }}]({{ a.sito }})**. {{ a.descrizione }}
+{% endif %}{% endfor %}
+Le procure e il testo delle richieste seguono lo [schema giuridico](legale/), in preparazione ([#4]({{ site.repo }}/issues/4)).
+
+## Sostenitori
+
+{% for a in p.associazioni %}{% if a.ruolo == "sostenitore" %}- **[{{ a.nome }}]({{ a.sito }})**: {{ a.descrizione }}
+{% endif %}{% endfor %}
+Altre associazioni, comunità del software libero, università e ordini professionali possono unirsi come sostenitori: [ecco come](aderisci.html#associazioni).
+
+## Imprese aderenti
+
+{% if p.imprese.size > 0 %}| impresa | categorie di software | dal |
+|---|---|---|
+{% for i in p.imprese %}| [{{ i.nome }}]({{ i.sito }}) | {{ i.categorie | join: ", " }} | {{ i.dal | date: "%d/%m/%Y" }} |
+{% endfor %}{% else %}Nessuna impresa ancora aderente al {{ p.aggiornato | date: "%d/%m/%Y" }}: raccogliamo le manifestazioni di interesse, e le adesioni diventano operative con il modello di procura ([#4]({{ site.repo }}/issues/4), [#6]({{ site.repo }}/issues/6)).
+{% endif %}
+Possono aderire le imprese la cui **attività principale è il software libero**, in modo verificabile. Ogni impresa compare qui solo dopo la verifica dei criteri e la sua conferma scritta. [Come aderire](aderisci.html#imprese).
+
+## Unisciti alla comunità
+
+Chiunque può partecipare: imprese, associazioni, sviluppatori, chi lavora nella pubblica amministrazione, cittadini.
+Nel **gruppo Telegram** si discutono le gare, gli indicatori e le prossime campagne.
+
+<p><a class="btn btn-primary" href="{{ site.telegram }}">Entra nel gruppo Telegram</a> <a class="btn btn-outline-primary" href="comunita.html">Tutti i canali</a></p>
+
+## Avvio tecnico
+
+[Hermes Center](https://hermescenter.org/) cura il sito, i dati e gli strumenti, insieme ai progetti collegati [Valutazione Comparativa](https://valutazionecomparativa.it/), [Accesso Civico Online](https://accessociviconline.it/), [EU Reuse Software Catalogue](https://hermescenter.github.io/eu-reuse-software-catalogue/) e all'[Osservatorio nazionale sulla sovranità digitale](https://osservatorio.mxmap.it/).
 
 ## Licenze {#licenze}
 

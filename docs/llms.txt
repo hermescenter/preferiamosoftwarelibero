@@ -12,14 +12,14 @@ Testo completo di tutte le pagine in un file solo: [llms-full.txt]({{ '/llms-ful
 
 - [Home]({{ '/' | absolute_url }}): missione, processo, versioni, progetti collegati
 - [Come funziona]({{ '/come-funziona.html' | absolute_url }}): processo della versione 0.1, regole, componenti riusati
-- [Aderisci]({{ '/aderisci.html' | absolute_url }}): imprese del software libero, associazioni, segnalazioni di gare
+- [Aderisci]({{ '/aderisci.html' | absolute_url }}): istruzioni passo per passo per imprese (procura ad ASSOLI) e associazioni, moduli GitHub, gruppo Telegram, segnalazioni di gare
 - [Gare aperte]({{ '/gare/index.html' | absolute_url }}): gare di software aperte oggi, pagina del bando, documenti, termine e canale dei chiarimenti (estrazione LLM con citazioni)
 - [Backtesting 2026]({{ '/backtest.html' | absolute_url }}): simulazione dal 1/1/2026, quante richieste avremmo mandato e quali problemi di analisi
 - [Cruscotto di misurazione]({{ '/cruscotto.html' | absolute_url }}): indicatori di risultato, misurazione ed efficienza (oggi dimostrazione con dati finti), definizioni nel formato dei KPI di Accesso Civico Online
 - [Roadmap]({{ '/roadmap.html' | absolute_url }}): versioni 0.1, 0.2, 0.3 e ticket
 - [Schema giuridico]({{ '/legale/' | absolute_url }}): richiesta di chiarimenti, procura, domande aperte
 - [Fonti e norme]({{ '/fonti.html' | absolute_url }}): CAD, codice dei contratti pubblici, Linee guida AgID
-- [Chi siamo]({{ '/chi-siamo.html' | absolute_url }}): promotori e licenze
+- [Chi siamo]({{ '/chi-siamo.html' | absolute_url }}): ASSOLI capofila, sostenitori Hermes Center e Copernicani, imprese aderenti, comunità Telegram, licenze
 - [Comunità]({{ '/comunita.html' | absolute_url }}): Telegram, GitHub, registro delle attività
 - [Kit di identità]({{ '/brand/' | absolute_url }}): logo, avatar, copertine, testi
 

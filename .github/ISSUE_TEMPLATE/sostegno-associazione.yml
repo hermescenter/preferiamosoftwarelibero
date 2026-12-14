@@ -1,0 +1,27 @@
+name: Sostegno di un'associazione
+description: La tua associazione, comunità, università o ordine professionale vuole sostenere Preferiamo Software Libero.
+title: "Sostegno associazione: "
+labels: ["adesione"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Grazie! Oggi l'iniziativa ha ASSOLI come capofila e Hermes Center e Copernicani come sostenitori. Pubblichiamo nome e logo della vostra associazione dopo la conferma scritta. Domande? [Gruppo Telegram](https://t.me/+SdcTp7CGa_FmOGY0).
+  - type: input
+    id: nome
+    attributes: {label: Nome dell'associazione}
+    validations: {required: true}
+  - type: input
+    id: sito
+    attributes: {label: Sito web}
+    validations: {required: true}
+  - type: textarea
+    id: come
+    attributes: {label: Come volete sostenere l'iniziativa, description: "Sostegno morale, diffusione, competenze, segnalazione di gare, altro."}
+  - type: checkboxes
+    id: consensi
+    attributes:
+      label: Conferme
+      options:
+        - label: Chi scrive è autorizzato a farlo per conto dell'associazione.
+          required: true
