@@ -1,4 +1,4 @@
 {% if page.faq %}<section id="domande" aria-labelledby="domande-titolo">
-<h2 id="domande-titolo">Domande frequenti</h2>
+<h2 id="domande-titolo">{{ include.titolo | default: "Domande frequenti" }}</h2>
 {% for f in page.faq %}<h3>{{ f.d }}</h3>
 {{ f.r | markdownify }}{% endfor %}</section>{% endif %}

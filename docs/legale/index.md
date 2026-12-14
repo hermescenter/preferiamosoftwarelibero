@@ -14,6 +14,10 @@ Stato al **14/12/2026**: **in preparazione.** Lo schema della richiesta e della 
 2. Per ogni gara di software aperta e pertinente, l'associazione invia **in nome e per conto** delle imprese una **richiesta di chiarimenti**: è possibile offrire una soluzione funzionalmente equivalente libera o in riuso?
 3. Le risposte ai chiarimenti, nelle gare, sono di norma rese disponibili a tutti i partecipanti, per la parità di trattamento [da verificare: norma e prassi] e diventano quindi un'informazione pubblica anche per le altre imprese.
 
+## Il processo da giudicare
+
+Tutti i passaggi del processo (invio, canali, termini, sollecito, seguiti, pubblicazione, segnalazioni, dati) sono descritti punto per punto, con schemi, per il vostro giudizio: **[Il processo, per i legali](processo.html)** ({{ site.data.processo.punti_legali.size }} punti, con il modulo per il parere). Il processo completo è in [Il processo, passo per passo](../processo.html).
+
 ## Domande aperte
 
 - **Chi può chiedere.** Solo un operatore economico interessato alla gara? Vale la richiesta presentata da un'associazione con procura? Serve la registrazione sulla piattaforma della gara per ciascuna impresa?

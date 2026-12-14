@@ -1,0 +1,29 @@
+name: Parere legale su un punto del processo
+description: Per i legali dell'iniziativa: giudica un punto del processo (L-01…) descritto in «Il processo, per i legali».
+title: "Parere L-"
+labels: ["giuridico", "parere"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        I punti sono in https://preferiamosoftwarelibero.it/legale/processo.html. Questo ticket è **pubblico**: se il parere è riservato, scrivi qui solo l'esito e manda il testo a Fabio.
+  - type: input
+    id: punti
+    attributes: {label: Punto o punti, description: "Per esempio L-05, oppure L-07, L-08"}
+    validations: {required: true}
+  - type: dropdown
+    id: esito
+    attributes:
+      label: Esito
+      options: [ammesso così, ammesso con le modifiche indicate, "non ammesso: va tolto o cambiato", serve un approfondimento]
+    validations: {required: true}
+  - type: textarea
+    id: motivazione
+    attributes: {label: Motivazione, description: "Perché, in breve."}
+    validations: {required: true}
+  - type: textarea
+    id: modifiche
+    attributes: {label: Modifiche al processo o al testo, description: "Che cosa cambiare: regola, termine, canale, testo della richiesta."}
+  - type: textarea
+    id: norme
+    attributes: {label: Riferimenti normativi e giurisprudenza, description: "Con link a fonti primarie (Normattiva, Gazzetta Ufficiale, ANAC, giustizia-amministrativa.it)."}

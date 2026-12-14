@@ -1,0 +1,32 @@
+%% Il processo in sei fasi, dalla gara alla misura del risultato
+flowchart TD
+  subgraph F1["1 · Gare, ogni mattina"]
+    A["Nuove gare nella PVL di ANAC"] --> B["Gare di software con termine aperto"]
+    B --> C["Pagina del bando, documenti,<br/>termine e canale dei quesiti"]
+  end
+  subgraph F2["2 · Scelta e abbinamento"]
+    C --> D{"Gara idonea?"}
+    D -- "sì" --> E["Categoria di software,<br/>equivalenti liberi o in riuso,<br/>imprese aderenti"]
+    E --> G["Bozza della richiesta<br/>dal modello dei legali"]
+  end
+  subgraph F3["3 · Controllo umano"]
+    G --> H{"Approvata?"}
+  end
+  subgraph F4["4 · Invio con ACO"]
+    H -- "sì" --> I{"Canale dei quesiti"}
+    I -- "PEC" --> J["PEC della capofila,<br/>con le ricevute"]
+    I -- "solo piattaforma" --> K["Quesito dalla piattaforma,<br/>inviato da un'impresa aderente"]
+  end
+  subgraph F5["5 · Seguito"]
+    J --> L["Attesa della risposta:<br/>casella PEC, pagina della gara,<br/>piattaforma"]
+    K --> L
+    L --> M["Lettura della risposta:<br/>LLM con citazioni e controllo umano"]
+    M --> N{"Esito"}
+  end
+  subgraph F6["6 · Misura"]
+    N --> O["Cruscotto: esiti, tempi,<br/>pubblicazione delle risposte"]
+    O --> P["Aggiudicazione e offerte<br/>delle imprese aderenti"]
+  end
+  D -- "no" --> X["Scartata, con il motivo"]
+  H -- "no" --> X
+  X --> O

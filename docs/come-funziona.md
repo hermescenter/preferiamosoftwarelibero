@@ -43,6 +43,8 @@ Stato al **14/12/2026**: progetto in avvio. **Nessuna richiesta è stata inviata
 
 {% include faq.html %}
 
+Il processo completo, con gli schemi, gli stati, i canali (PEC o piattaforma) e che cosa succede se l'ente non risponde, accetta solo la piattaforma o rifiuta, è in **[Il processo, passo per passo](processo.html)** ([#21]({{ site.repo }}/issues/21)).
+
 ## Versioni successive
 
 Le versioni 0.2 e 0.3 partono **solo dopo** due lavori di [Valutazione Comparativa](https://valutazionecomparativa.it/) (decisione D-13 del 14/12/2026):

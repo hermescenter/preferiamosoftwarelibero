@@ -1,0 +1,19 @@
+%% Come scegliamo il canale della richiesta, e che cosa succede se l'ente accetta solo la piattaforma
+flowchart TD
+  A{"Che cosa dice il bando<br/>sui quesiti?"}
+  A -- "PEC o email ammessa" --> P["PEC della capofila da ACO,<br/>in nome e per conto degli aderenti"]
+  A -- "non indicato" --> P2["PEC alla stazione appaltante<br/>(indirizzo dal bando o da IndicePA)"]
+  A -- "solo dalla piattaforma" --> B{"Un'impresa aderente è registrata<br/>sulla piattaforma e può<br/>inviare quesiti?"}
+  B -- "sì" --> C["ACO prepara testo e link;<br/>l'impresa invia dal suo account<br/>e registra data e numero in ACO"]
+  B -- "no" --> D{"La capofila può<br/>registrarsi sulla piattaforma?"}
+  D -- "sì" --> E["Quesito dalla piattaforma<br/>a nome della capofila"]
+  D -- "no" --> F["PEC alla stazione appaltante:<br/>chiediamo di accettarla o di<br/>pubblicare comunque il chiarimento<br/>[da verificare, #4]"]
+  P --> R{"L'ente risponde<br/>«solo dalla piattaforma»?"}
+  P2 --> R
+  F --> R
+  R -- "no" --> S["Seguito normale"]
+  R -- "sì" --> T{"C'è ancora tempo e<br/>un aderente registrato?"}
+  T -- "sì" --> C
+  T -- "no" --> U["Chiusa: canale non accessibile.<br/>Conta negli indicatori"]
+  C --> S
+  E --> S

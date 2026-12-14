@@ -1,0 +1,44 @@
+%% Gli stati di una richiesta di chiarimenti, per fase (le transizioni rare sono nella tabella sotto il diagramma)
+flowchart TD
+  subgraph P["Preparazione"]
+    individuata(["Individuata<br/>individuata"]) --> bozza(["Bozza<br/>bozza"])
+    bozza --> approvata(["Approvata<br/>approvata"])
+  end
+  subgraph I["Invio"]
+    in_coda(["In coda<br/>in_coda"]) --> inviata(["Inviata<br/>inviata"])
+    inviata --> consegnata(["Consegnata<br/>consegnata"])
+    inviata --> errore(["Errore di invio<br/>errore_invio"])
+    errore -- "altro indirizzo" --> in_coda
+    dap(["Da inviare in piattaforma<br/>da_inviare_in_piattaforma"]) --> ip(["Inviata in piattaforma<br/>inviata_in_piattaforma"])
+    errore -- "nessuna PEC valida" --> dap
+  end
+  subgraph A["Attesa e lettura"]
+    attesa(["In attesa di risposta<br/>in_attesa_risposta"]) -- "nessuna risposta,<br/>c'è tempo" --> soll(["Sollecitata<br/>sollecitata"])
+    attesa -- "risposta" --> dc(["Da classificare<br/>da_classificare"])
+    soll -- "risposta" --> dc
+    dc -- "solo presa in carico" --> attesa
+  end
+  subgraph D["Decisioni umane"]
+    cdc(["Canale da cambiare<br/>canale_da_cambiare"])
+    sdd(["Seguito da decidere<br/>seguito_da_decidere"])
+  end
+  approvata -- "PEC" --> in_coda
+  approvata -- "solo piattaforma" --> dap
+  consegnata --> attesa
+  ip --> attesa
+  dc -- "accettano solo<br/>la piattaforma" --> cdc
+  cdc -- "c'è tempo e un<br/>aderente registrato" --> dap
+  dc -- "rifiuto, risposta generica,<br/>irricevibile" --> sdd
+  attesa -- "scadenza offerte:<br/>silenzio" --> sdd
+  soll -- "scadenza offerte:<br/>silenzio" --> sdd
+  dc -- "equivalenti ammessi,<br/>rettifica, già ammessi" --> chiusa(["Chiusa, con l'esito<br/>chiusa"])
+  cdc -- "nessuna via" --> chiusa
+  sdd -- "decisione" --> chiusa
+  individuata -- "non idonea" --> scartata(["Scartata<br/>scartata"])
+  bozza -- "no in revisione" --> scartata
+  classDef psl fill:#f5f7fa,stroke:#5c6f82,color:#17324d
+  classDef umano fill:#fff8e6,stroke:#a66300,color:#17324d
+  classDef fine fill:#17324d,stroke:#17324d,color:#ffffff
+  class individuata,scartata psl
+  class bozza,approvata,dap,cdc,sdd umano
+  class chiusa fine

@@ -1,0 +1,16 @@
+%% Che cosa facciamo dopo ogni tipo di risposta, o di mancata risposta
+flowchart TD
+  R{"Esito"}
+  R -- "equivalenti ammessi,<br/>bando rettificato,<br/>già ammessi dal bando" --> A["Avviso alle imprese aderenti<br/>della categoria: possono offrire"]
+  R -- "accettano solo<br/>la piattaforma" --> C["Cambio di canale<br/>(schema del canale)"]
+  R -- "risposta generica, rifiuto<br/>(motivato o no), irricevibile,<br/>silenzio fino alla scadenza" --> S{"Seguito:<br/>decide una persona"}
+  S --> S1["Chiudere e registrare"]
+  S --> S2["Secondo quesito,<br/>se c'è tempo"]
+  S --> S3["Accesso civico alla<br/>valutazione comparativa<br/>(art. 68 CAD)"]
+  S --> S4["Segnalazione ad ANAC o AgID<br/>[da verificare, #4]"]
+  S --> S5["Informare l'impresa:<br/>le iniziative legali sono sue"]
+  A --> Q{"Risposta pubblicata<br/>nella pagina della gara?"}
+  S1 --> Q
+  Q -- "no" --> Q1["Chiediamo la pubblicazione,<br/>per la parità fra concorrenti<br/>[da verificare, #4]"]
+  Q -- "sì" --> M["Misura: offerte e aggiudicazione"]
+  Q1 --> M

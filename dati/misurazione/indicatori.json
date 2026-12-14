@@ -1,6 +1,6 @@
 {
  "formato": "Indicatori di Preferiamo Software Libero nel formato dei KPI dichiarativi di Accesso Civico Online (spec 20 § 5, aco.risposte.kpi.calcola). Campi di ACO: codice, nome, misura, su, filtro, numeratore, valore, divisore, per, unita. Campi solo di questo progetto (ACO li ignora): famiglia, descrizione, perche, fonte, viste (gruppi da mostrare nel cruscotto). Ticket #19.",
- "versione": "0.1",
+ "versione": "0.2",
  "data": "2026-12-14",
  "famiglie": {
   "risultato": "Che cosa cambia negli acquisti: soluzioni equivalenti ammesse, bandi rettificati, gare vinte con software libero o in riuso.",
@@ -8,84 +8,442 @@
   "efficienza": "Quanto costa e quanto rende il processo: tempi, lavoro umano, costo dell'analisi LLM, revisioni."
  },
  "indicatori": [
-  {"codice": "equivalenti_ammessi", "famiglia": "risultato", "nome": "Equivalenti ammessi", "misura": "quota", "su": "pratiche",
-   "filtro": {"risposto": true}, "numeratore": {"esito_chiarimento": {"in": ["equivalenti_ammessi", "bando_rettificato"]}}, "unita": "%",
+  {
+   "codice": "equivalenti_ammessi",
+   "famiglia": "risultato",
+   "nome": "Equivalenti ammessi",
+   "misura": "quota",
+   "su": "pratiche",
+   "filtro": {
+    "risposto": true
+   },
+   "numeratore": {
+    "esito_chiarimento": {
+     "in": [
+      "equivalenti_ammessi",
+      "bando_rettificato"
+     ]
+    }
+   },
+   "unita": "%",
    "descrizione": "Risposte in cui l'ente ammette soluzioni equivalenti libere o in riuso, o rettifica il bando, su tutte le risposte.",
-   "perche": "È lo scopo della richiesta: poter offrire un equivalente.", "fonte": "Accesso Civico Online: esito della risposta (estrazione LLM con revisione)",
-   "viste": [["tipo_ente"], ["categoria"]]},
-  {"codice": "bandi_rettificati", "famiglia": "risultato", "nome": "Bandi rettificati", "misura": "quota", "su": "pratiche",
-   "filtro": {"inviata": true}, "numeratore": {"rettifica_bando": true}, "unita": "%",
+   "perche": "È lo scopo della richiesta: poter offrire un equivalente.",
+   "fonte": "Accesso Civico Online: campo esito_chiarimento dello schema di estrazione psl-chiarimenti-gara (#21)",
+   "viste": [
+    [
+     "tipo_ente"
+    ],
+    [
+     "categoria"
+    ]
+   ]
+  },
+  {
+   "codice": "bandi_rettificati",
+   "famiglia": "risultato",
+   "nome": "Bandi rettificati",
+   "misura": "quota",
+   "su": "pratiche",
+   "filtro": {
+    "inviata": true
+   },
+   "numeratore": {
+    "rettifica_bando": true
+   },
+   "unita": "%",
    "descrizione": "Gare in cui, dopo la richiesta, l'ente pubblica una rettifica che aggiunge «o equivalente» o toglie un marchio, su tutte le richieste inviate.",
-   "perche": "Il cambiamento più forte: vale per tutti i concorrenti, non solo per chi ha chiesto.", "fonte": "Osservatorio (PVL: avvisi di rettifica) e pagina della gara",
-   "viste": [["tipo_ente"]]},
-  {"codice": "aggiudicate_software_libero", "famiglia": "risultato", "nome": "Gare vinte con software libero o in riuso", "misura": "quota", "su": "pratiche",
-   "filtro": {"gara_aggiudicata": true}, "numeratore": {"aggiudicata_soluzione_libera": true}, "unita": "%",
+   "perche": "Il cambiamento più forte: vale per tutti i concorrenti, non solo per chi ha chiesto.",
+   "fonte": "Osservatorio (PVL: avvisi di rettifica) e pagina della gara",
+   "viste": [
+    [
+     "tipo_ente"
+    ]
+   ]
+  },
+  {
+   "codice": "aggiudicate_software_libero",
+   "famiglia": "risultato",
+   "nome": "Gare vinte con software libero o in riuso",
+   "misura": "quota",
+   "su": "pratiche",
+   "filtro": {
+    "gara_aggiudicata": true
+   },
+   "numeratore": {
+    "aggiudicata_soluzione_libera": true
+   },
+   "unita": "%",
    "descrizione": "Gare aggiudicate a un'offerta con software libero o in riuso, sulle gare oggetto di richiesta già aggiudicate.",
-   "perche": "Misura l'apertura del mercato, l'obiettivo di lungo periodo.", "fonte": "Osservatorio (BDNCP: aggiudicazioni) e dichiarazione degli aderenti",
-   "viste": [["categoria"]]},
-  {"codice": "offerte_aderenti", "famiglia": "risultato", "nome": "Gare con offerta di un aderente", "misura": "quota", "su": "pratiche",
-   "filtro": {"inviata": true}, "numeratore": {"offerta_aderente": true}, "unita": "%",
+   "perche": "Misura l'apertura del mercato, l'obiettivo di lungo periodo.",
+   "fonte": "Osservatorio (BDNCP: aggiudicazioni) e dichiarazione degli aderenti",
+   "viste": [
+    [
+     "categoria"
+    ]
+   ]
+  },
+  {
+   "codice": "offerte_aderenti",
+   "famiglia": "risultato",
+   "nome": "Gare con offerta di un aderente",
+   "misura": "quota",
+   "su": "pratiche",
+   "filtro": {
+    "inviata": true
+   },
+   "numeratore": {
+    "offerta_aderente": true
+   },
+   "unita": "%",
    "descrizione": "Gare in cui almeno un'impresa aderente presenta un'offerta, sulle richieste inviate.",
-   "perche": "Una richiesta serve se poi qualcuno offre l'equivalente.", "fonte": "Dichiarazione degli aderenti (#6)",
-   "viste": []},
-  {"codice": "importo_con_equivalenti", "famiglia": "risultato", "nome": "Valore delle gare con equivalenti ammessi", "misura": "somma", "su": "pratiche",
-   "filtro": {"esito_chiarimento": {"in": ["equivalenti_ammessi", "bando_rettificato"]}}, "valore": "importo_euro", "unita": "€",
+   "perche": "Una richiesta serve se poi qualcuno offre l'equivalente.",
+   "fonte": "Dichiarazione degli aderenti (#6)",
+   "viste": []
+  },
+  {
+   "codice": "importo_con_equivalenti",
+   "famiglia": "risultato",
+   "nome": "Valore delle gare con equivalenti ammessi",
+   "misura": "somma",
+   "su": "pratiche",
+   "filtro": {
+    "esito_chiarimento": {
+     "in": [
+      "equivalenti_ammessi",
+      "bando_rettificato"
+     ]
+    }
+   },
+   "valore": "importo_euro",
+   "unita": "€",
    "descrizione": "Somma del valore stimato delle gare in cui l'ente ammette equivalenti o rettifica il bando.",
-   "perche": "Pesa i risultati per dimensione della spesa.", "fonte": "Osservatorio (PVL: importo) e Accesso Civico Online (esito)",
-   "viste": [["tipo_ente"]]},
-
-  {"codice": "richieste_inviate", "famiglia": "misurazione", "nome": "Richieste inviate", "misura": "conteggio", "su": "pratiche",
-   "filtro": {"inviata": true}, "unita": "n",
-   "descrizione": "Numero di richieste di chiarimento inviate.", "perche": "La base di tutti gli altri indicatori.",
-   "fonte": "Accesso Civico Online: pratiche consegnate", "viste": [["mese_invio"], ["canale"]]},
-  {"codice": "risposte_entro_termine", "famiglia": "misurazione", "nome": "Risposte prima della scadenza", "misura": "quota", "su": "pratiche",
-   "filtro": {"inviata": true}, "numeratore": {"risposta_entro_termine": true}, "unita": "%",
+   "perche": "Pesa i risultati per dimensione della spesa.",
+   "fonte": "Osservatorio (PVL: importo) e Accesso Civico Online (esito)",
+   "viste": [
+    [
+     "tipo_ente"
+    ]
+   ]
+  },
+  {
+   "codice": "richieste_inviate",
+   "famiglia": "misurazione",
+   "nome": "Richieste inviate",
+   "misura": "conteggio",
+   "su": "pratiche",
+   "filtro": {
+    "inviata": true
+   },
+   "unita": "n",
+   "descrizione": "Numero di richieste di chiarimento inviate.",
+   "perche": "La base di tutti gli altri indicatori.",
+   "fonte": "Accesso Civico Online: pratiche consegnate",
+   "viste": [
+    [
+     "mese_invio"
+    ],
+    [
+     "canale"
+    ]
+   ]
+  },
+  {
+   "codice": "risposte_entro_termine",
+   "famiglia": "misurazione",
+   "nome": "Risposte prima della scadenza",
+   "misura": "quota",
+   "su": "pratiche",
+   "filtro": {
+    "inviata": true
+   },
+   "numeratore": {
+    "risposta_entro_termine": true
+   },
+   "unita": "%",
    "descrizione": "Richieste con risposta arrivata prima della scadenza delle offerte, sulle richieste inviate.",
-   "perche": "Una risposta dopo la scadenza non serve ai concorrenti.", "fonte": "Accesso Civico Online (data della risposta) e PVL (scadenza)",
-   "viste": [["tipo_ente"], ["canale"]]},
-  {"codice": "risposte_pubblicate", "famiglia": "misurazione", "nome": "Risposte pubblicate nella pagina della gara", "misura": "quota", "su": "pratiche",
-   "filtro": {"risposto": true}, "numeratore": {"risposta_pubblicata": true}, "unita": "%",
+   "perche": "Una risposta dopo la scadenza non serve ai concorrenti.",
+   "fonte": "Accesso Civico Online (data della risposta) e PVL (scadenza)",
+   "viste": [
+    [
+     "tipo_ente"
+    ],
+    [
+     "canale"
+    ]
+   ]
+  },
+  {
+   "codice": "sollecitate",
+   "famiglia": "misurazione",
+   "nome": "Richieste sollecitate",
+   "misura": "quota",
+   "su": "pratiche",
+   "filtro": {
+    "inviata": true
+   },
+   "numeratore": {
+    "sollecitata": true
+   },
+   "unita": "%",
+   "descrizione": "Richieste inviate per cui è partito il sollecito (uno solo, alle condizioni del processo).",
+   "perche": "Dice quanto spesso serve insistere.",
+   "fonte": "Accesso Civico Online",
+   "viste": [
+    [
+     "tipo_ente"
+    ]
+   ]
+  },
+  {
+   "codice": "risposte_pubblicate",
+   "famiglia": "misurazione",
+   "nome": "Risposte pubblicate nella pagina della gara",
+   "misura": "quota",
+   "su": "pratiche",
+   "filtro": {
+    "risposto": true
+   },
+   "numeratore": {
+    "risposta_pubblicata": true
+   },
+   "unita": "%",
    "descrizione": "Risposte che l'ente pubblica nella pagina della gara, visibili a tutti i concorrenti, sulle risposte ricevute.",
-   "perche": "Le risposte ai chiarimenti vanno rese note a tutti i concorrenti [da verificare, #4].", "fonte": "Pagina della gara (controllo automatico, #11)",
-   "viste": [["tipo_ente"]]},
-  {"codice": "tempo_mediano_risposta", "famiglia": "misurazione", "nome": "Tempo mediano di risposta", "misura": "mediana", "su": "pratiche",
-   "filtro": {"risposto": true}, "valore": "giorni_prima_risposta", "unita": "giorni",
-   "descrizione": "Giorni di calendario fra l'invio e la prima risposta, mediana sulle risposte.", "perche": "Stesso indicatore di ACO (tempo_mediano_risposta), confrontabile con le altre campagne.",
-   "fonte": "Accesso Civico Online", "viste": [["tipo_ente"]]},
-  {"codice": "esiti", "famiglia": "misurazione", "nome": "Esiti delle richieste", "misura": "conteggio", "su": "pratiche",
-   "filtro": {"inviata": true}, "unita": "n",
-   "descrizione": "Richieste inviate per esito: equivalenti ammessi, bando rettificato, risposta generica, rifiuto motivato, nessuna risposta.",
-   "perche": "Mostra la distribuzione completa, non solo il successo.", "fonte": "Accesso Civico Online: esito della risposta",
-   "viste": [["esito_chiarimento"]]},
-  {"codice": "motivi_rifiuto", "famiglia": "misurazione", "nome": "Motivi dei rifiuti", "misura": "conteggio", "su": "pratiche",
-   "filtro": {"esito_chiarimento": "rifiuto_motivato"}, "unita": "n",
-   "descrizione": "Rifiuti motivati per motivo dichiarato dall'ente.", "perche": "Dice dove serve lavoro: norme, prassi, interoperabilità, tempi.",
-   "fonte": "Accesso Civico Online: estrazione LLM del motivo", "viste": [["motivo_rifiuto"]]},
-
-  {"codice": "inviate_in_tempo", "famiglia": "efficienza", "nome": "Richieste preparate e inviate in tempo", "misura": "quota", "su": "pratiche",
-   "numeratore": {"inviata": true}, "unita": "%",
-   "descrizione": "Richieste inviate prima del termine dei chiarimenti, su tutte le richieste preparate (le altre scadono durante l'approvazione).",
-   "perche": "Il backtesting mostra finestre brevi: misura quante gare perdiamo per i tempi.", "fonte": "Questo progetto (preparazione) e Accesso Civico Online (invio)",
-   "viste": [["tipo_procedura"]]},
-  {"codice": "giorni_pubblicazione_invio", "famiglia": "efficienza", "nome": "Giorni dalla pubblicazione del bando all'invio", "misura": "mediana", "su": "pratiche",
-   "filtro": {"inviata": true}, "valore": "giorni_pubblicazione_invio", "unita": "giorni",
-   "descrizione": "Giorni fra la pubblicazione del bando nella PVL e l'invio della richiesta, mediana.", "perche": "Prima si chiede, più tempo ha l'ente per rispondere e rettificare.",
-   "fonte": "PVL e Accesso Civico Online", "viste": []},
-  {"codice": "minuti_umani", "famiglia": "efficienza", "nome": "Lavoro umano per richiesta", "misura": "media", "su": "pratiche",
-   "filtro": {"inviata": true}, "valore": "minuti_umani", "unita": "minuti",
-   "descrizione": "Minuti di controllo e approvazione umana per richiesta inviata, media.", "perche": "Dice quante richieste può reggere la capofila.",
-   "fonte": "Accesso Civico Online: registro delle approvazioni", "viste": [["categoria"]]},
-  {"codice": "minuti_per_esito_favorevole", "famiglia": "efficienza", "nome": "Lavoro umano per esito favorevole", "misura": "rapporto", "su": "pratiche",
-   "filtro": {"inviata": true}, "valore": "minuti_umani", "divisore": "esito_favorevole", "unita": "minuti",
-   "descrizione": "Minuti di lavoro umano totali diviso il numero di esiti favorevoli (equivalenti ammessi o bando rettificato).", "perche": "Il costo di un risultato, non di un invio.",
-   "fonte": "Accesso Civico Online", "viste": []},
-  {"codice": "costo_llm_medio", "famiglia": "efficienza", "nome": "Costo LLM per richiesta", "misura": "media", "su": "pratiche",
-   "filtro": {"inviata": true}, "valore": "costo_llm_usd", "unita": "USD",
-   "descrizione": "Costo medio dell'analisi LLM per richiesta: lettura della gara (qui) e lettura della risposta (ACO).", "perche": "Il 14/12/2026 l'analisi di 96 gare è costata 13,05 USD: va tenuta sotto controllo.",
-   "fonte": "dati/gare/estrazioni.json e registro dei costi di ACO", "viste": []},
-  {"codice": "approvate_con_modifiche", "famiglia": "efficienza", "nome": "Richieste corrette in approvazione", "misura": "quota", "su": "pratiche",
-   "filtro": {"inviata": true}, "numeratore": {"approvazione_con_modifiche": true}, "unita": "%",
-   "descrizione": "Richieste che la persona che approva ha dovuto correggere prima dell'invio.", "perche": "Misura la qualità della preparazione automatica.",
-   "fonte": "Accesso Civico Online: registro delle approvazioni", "viste": [["categoria"]]}
+   "perche": "Le risposte ai chiarimenti vanno rese note a tutti i concorrenti [da verificare, #4].",
+   "fonte": "Pagina della gara (controllo automatico, #11)",
+   "viste": [
+    [
+     "tipo_ente"
+    ]
+   ]
+  },
+  {
+   "codice": "tempo_mediano_risposta",
+   "famiglia": "misurazione",
+   "nome": "Tempo mediano di risposta",
+   "misura": "mediana",
+   "su": "pratiche",
+   "filtro": {
+    "risposto": true
+   },
+   "valore": "giorni_prima_risposta",
+   "unita": "giorni",
+   "descrizione": "Giorni di calendario fra l'invio e la prima risposta, mediana sulle risposte.",
+   "perche": "Stesso indicatore di ACO (tempo_mediano_risposta), confrontabile con le altre campagne.",
+   "fonte": "Accesso Civico Online",
+   "viste": [
+    [
+     "tipo_ente"
+    ]
+   ]
+  },
+  {
+   "codice": "esiti",
+   "famiglia": "misurazione",
+   "nome": "Esiti delle richieste",
+   "misura": "conteggio",
+   "su": "pratiche",
+   "filtro": {
+    "inviata": true
+   },
+   "unita": "n",
+   "descrizione": "Richieste inviate per esito: equivalenti ammessi, bando rettificato, già ammessi, risposta generica, rifiuto (motivato o no), irricevibile, canale non accessibile, silenzio, risposta tardiva (codici di docs/_data/processo.json).",
+   "perche": "Mostra la distribuzione completa, non solo il successo.",
+   "fonte": "Accesso Civico Online: esito della risposta",
+   "viste": [
+    [
+     "esito_chiarimento"
+    ]
+   ]
+  },
+  {
+   "codice": "motivi_rifiuto",
+   "famiglia": "misurazione",
+   "nome": "Motivi dei rifiuti",
+   "misura": "conteggio",
+   "su": "pratiche",
+   "filtro": {
+    "esito_chiarimento": "rifiuto_motivato"
+   },
+   "unita": "n",
+   "descrizione": "Rifiuti motivati per motivo dichiarato dall'ente.",
+   "perche": "Dice dove serve lavoro: norme, prassi, interoperabilità, tempi.",
+   "fonte": "Accesso Civico Online: campo motivo_rifiuto dello schema di estrazione psl-chiarimenti-gara",
+   "viste": [
+    [
+     "motivo_rifiuto"
+    ]
+   ]
+  },
+  {
+   "codice": "seguiti",
+   "famiglia": "misurazione",
+   "nome": "Seguiti decisi",
+   "misura": "conteggio",
+   "su": "pratiche",
+   "filtro": {
+    "seguito": {
+     "esiste": true
+    }
+   },
+   "unita": "n",
+   "descrizione": "Decisioni prese dopo un rifiuto, una risposta generica, un'irricevibilità o un silenzio.",
+   "perche": "Mostra che cosa facciamo quando la risposta non basta.",
+   "fonte": "Accesso Civico Online (stato seguito_da_decidere)",
+   "viste": [
+    [
+     "seguito"
+    ]
+   ]
+  },
+  {
+   "codice": "canale_non_accessibile",
+   "famiglia": "misurazione",
+   "nome": "Canale non accessibile",
+   "misura": "quota",
+   "su": "pratiche",
+   "numeratore": {
+    "esito_chiarimento": "canale_non_accessibile"
+   },
+   "unita": "%",
+   "descrizione": "Richieste preparate che non si possono inviare o che l'ente non accetta: quesiti solo dalla piattaforma e nessun aderente registrato.",
+   "perche": "Misura la barriera delle piattaforme per chi non è già registrato.",
+   "fonte": "Accesso Civico Online (stato canale_da_cambiare) e documenti di gara",
+   "viste": [
+    [
+     "canale_bando"
+    ]
+   ]
+  },
+  {
+   "codice": "inviate_in_tempo",
+   "famiglia": "efficienza",
+   "nome": "Richieste preparate e inviate",
+   "misura": "quota",
+   "su": "pratiche",
+   "numeratore": {
+    "inviata": true
+   },
+   "unita": "%",
+   "descrizione": "Richieste inviate (PEC o piattaforma) su tutte quelle preparate: le altre scadono prima dell'invio o non hanno un canale accessibile.",
+   "perche": "Il backtesting mostra finestre brevi: misura quante gare perdiamo per i tempi.",
+   "fonte": "Questo progetto (preparazione) e Accesso Civico Online (invio)",
+   "viste": [
+    [
+     "tipo_procedura"
+    ],
+    [
+     "canale_bando"
+    ]
+   ]
+  },
+  {
+   "codice": "giorni_pubblicazione_invio",
+   "famiglia": "efficienza",
+   "nome": "Giorni dalla pubblicazione del bando all'invio",
+   "misura": "mediana",
+   "su": "pratiche",
+   "filtro": {
+    "inviata": true
+   },
+   "valore": "giorni_pubblicazione_invio",
+   "unita": "giorni",
+   "descrizione": "Giorni fra la pubblicazione del bando nella PVL e l'invio della richiesta, mediana.",
+   "perche": "Prima si chiede, più tempo ha l'ente per rispondere e rettificare.",
+   "fonte": "PVL e Accesso Civico Online",
+   "viste": []
+  },
+  {
+   "codice": "minuti_umani",
+   "famiglia": "efficienza",
+   "nome": "Lavoro umano per richiesta",
+   "misura": "media",
+   "su": "pratiche",
+   "filtro": {
+    "inviata": true
+   },
+   "valore": "minuti_umani",
+   "unita": "minuti",
+   "descrizione": "Minuti di controllo e approvazione umana per richiesta inviata, media.",
+   "perche": "Dice quante richieste può reggere la capofila.",
+   "fonte": "Accesso Civico Online: registro delle approvazioni",
+   "viste": [
+    [
+     "categoria"
+    ]
+   ]
+  },
+  {
+   "codice": "minuti_per_esito_favorevole",
+   "famiglia": "efficienza",
+   "nome": "Lavoro umano per esito favorevole",
+   "misura": "rapporto",
+   "su": "pratiche",
+   "filtro": {
+    "inviata": true
+   },
+   "valore": "minuti_umani",
+   "divisore": "esito_favorevole",
+   "unita": "minuti",
+   "descrizione": "Minuti di lavoro umano totali diviso il numero di esiti favorevoli (equivalenti ammessi o bando rettificato).",
+   "perche": "Il costo di un risultato, non di un invio.",
+   "fonte": "Accesso Civico Online",
+   "viste": []
+  },
+  {
+   "codice": "costo_llm_medio",
+   "famiglia": "efficienza",
+   "nome": "Costo LLM per richiesta",
+   "misura": "media",
+   "su": "pratiche",
+   "filtro": {
+    "inviata": true
+   },
+   "valore": "costo_llm_usd",
+   "unita": "USD",
+   "descrizione": "Costo medio dell'analisi LLM per richiesta: lettura della gara (qui) e lettura della risposta (ACO).",
+   "perche": "Il 14/12/2026 l'analisi di 96 gare è costata 13,05 USD: va tenuta sotto controllo.",
+   "fonte": "dati/gare/estrazioni.json e registro dei costi di ACO",
+   "viste": []
+  },
+  {
+   "codice": "approvate_con_modifiche",
+   "famiglia": "efficienza",
+   "nome": "Richieste corrette in approvazione",
+   "misura": "quota",
+   "su": "pratiche",
+   "filtro": {
+    "inviata": true
+   },
+   "numeratore": {
+    "approvazione_con_modifiche": true
+   },
+   "unita": "%",
+   "descrizione": "Richieste che la persona che approva ha dovuto correggere prima dell'invio.",
+   "perche": "Misura la qualità della preparazione automatica.",
+   "fonte": "Accesso Civico Online: registro delle approvazioni",
+   "viste": [
+    [
+     "categoria"
+    ]
+   ]
+  },
+  {
+   "codice": "richieste_inutili",
+   "famiglia": "efficienza",
+   "nome": "Richieste inutili",
+   "misura": "quota",
+   "su": "pratiche",
+   "filtro": {
+    "risposto": true
+   },
+   "numeratore": {
+    "esito_chiarimento": "gia_ammessi"
+   },
+   "unita": "%",
+   "descrizione": "Risposte che dicono che il bando ammetteva già equivalenti: la gara andava scartata.",
+   "perche": "Misura la qualità della selezione delle gare.",
+   "fonte": "Accesso Civico Online (esito già ammessi)",
+   "viste": []
+  }
  ]
 }

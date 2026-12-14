@@ -21,11 +21,21 @@ RAW = "https://raw.githubusercontent.com/hermescenter/preferiamosoftwarelibero/m
 
 ETICHETTE = {
     "equivalenti_ammessi": "equivalenti ammessi", "bando_rettificato": "bando rettificato", "risposta_generica": "risposta generica",
-    "rifiuto_motivato": "rifiuto motivato", "nessuna_risposta": "nessuna risposta", "pec": "PEC", "piattaforma": "piattaforma telematica",
+    "rifiuto_motivato": "rifiuto motivato", "rifiuto_non_motivato": "rifiuto senza motivo", "silenzio": "silenzio",
+    "gia_ammessi": "già ammessi dal bando", "irricevibile": "irricevibile", "canale_non_accessibile": "canale non accessibile",
+    "risposta_tardiva": "risposta tardiva", "scaduta_prima_dell_invio": "scaduta prima dell'invio",
+    "pec": "PEC", "piattaforma": "piattaforma telematica", "non_indicato": "non indicato",
+    "interoperabilita": "interoperabilità con sistemi in uso", "continuita_migrazione": "continuità e costi di migrazione",
+    "convenzione_accordo_quadro": "vincolo di convenzione o accordo quadro", "requisiti_certificazioni": "requisiti e certificazioni",
+    "valutazione_comparativa_gia_fatta": "valutazione comparativa già fatta", "tempi_procedura": "tempi della procedura",
+    "chiudere": "chiudere e registrare", "informare_impresa": "informare le imprese", "secondo_quesito": "secondo quesito",
+    "accesso_civico_valutazione": "accesso civico alla valutazione", "richiesta_pubblicazione": "richiesta di pubblicazione",
+    "segnalazione": "segnalazione",
     "aperta": "procedura aperta", "negoziata": "procedura negoziata", "indagine_di_mercato": "indagine di mercato", "ristretta": "procedura ristretta",
 }
 DIMENSIONI = {"tipo_ente": "tipo di ente", "categoria": "categoria di software", "mese_invio": "mese di invio", "canale": "canale",
-              "esito_chiarimento": "esito", "motivo_rifiuto": "motivo", "tipo_procedura": "tipo di procedura"}
+              "esito_chiarimento": "esito", "motivo_rifiuto": "motivo", "tipo_procedura": "tipo di procedura",
+              "canale_bando": "canale indicato dal bando", "seguito": "seguito deciso"}
 FAMIGLIE = [("risultato", "Risultato"), ("misurazione", "Misurazione"), ("efficienza", "Efficienza")]
 
 
@@ -44,9 +54,9 @@ def genera_demo(n, seme=2026):
                  "infrastruttura e cloud", "sicurezza informatica"]
     regioni = ["Piemonte", "Lombardia", "Veneto", "Emilia-Romagna", "Toscana", "Lazio", "Campania", "Puglia", "Sicilia",
                "Sardegna", "Liguria", "Marche", "Abruzzo", "Calabria", "Friuli-Venezia Giulia", "Trentino-Alto Adige", "Umbria"]
-    motivi = {"interoperabilità con sistemi in uso": 30, "continuità del servizio e costi di migrazione": 25,
-              "il bando ammette già equivalenti": 15, "vincolo di convenzione o accordo quadro": 12,
-              "requisiti di certificazione": 10, "altro": 8}
+    # stessi codici di docs/_data/processo.json e dello schema di estrazione (#21)
+    motivi = {"interoperabilita": 30, "continuita_migrazione": 25, "convenzione_accordo_quadro": 12, "requisiti_certificazioni": 10,
+              "valutazione_comparativa_gia_fatta": 8, "tempi_procedura": 7, "altro": 8}
     procedure = {"aperta": 50, "negoziata": 30, "indagine_di_mercato": 12, "ristretta": 8}
     inizio, oggi = dt.date(2026, 1, 5), dt.date(2026, 12, 14)
     righe = []
@@ -58,33 +68,55 @@ def genera_demo(n, seme=2026):
         t_chiar = scad - dt.timedelta(days=r.choice([4, 6, 7, 10]))
         attesa = r.randint(1, 6)
         invio = pub + dt.timedelta(days=attesa)
-        inviata = invio < t_chiar and r.random() < .96
+        canale_bando = pesa({"piattaforma": 33, "pec": 5, "non_indicato": 62})  # 14/12/2026: 32, 0 e 64 su 96 gare
+        aderente_registrato = r.random() < .7
+        in_tempo = invio < t_chiar and r.random() < .96
         importo = round(min(5e6, max(8000, r.lognormvariate(11.9, 1.1))), -2)
         x = {"codice": f"DEMO-{i:04d}", "ente": f"Ente di prova {r.randint(1, 130):03d}", "tipo_ente": tipo,
              "regione": r.choice(regioni), "categoria": r.choice(categorie), "tipo_procedura": proc,
              "importo_euro": importo, "data_pubblicazione_bando": pub.isoformat(), "termine_chiarimenti": t_chiar.isoformat(),
-             "termine_offerte": scad.isoformat(), "inviata": inviata, "canale": None, "data_invio": None, "mese_invio": None,
-             "giorni_pubblicazione_invio": None, "risposto": False, "giorni_prima_risposta": None, "risposta_entro_termine": False,
-             "risposta_pubblicata": False, "esito_chiarimento": None, "motivo_rifiuto": None, "rettifica_bando": False,
+             "termine_offerte": scad.isoformat(), "canale_bando": canale_bando, "inviata": False, "canale": None,
+             "cambio_canale": False, "data_invio": None, "mese_invio": None, "giorni_pubblicazione_invio": None,
+             "sollecitata": False, "risposto": False, "giorni_prima_risposta": None, "risposta_entro_termine": False,
+             "risposta_pubblicata": False, "esito_chiarimento": None, "motivo_rifiuto": None, "seguito": None, "rettifica_bando": False,
              "esito_favorevole": 0, "gara_aggiudicata": False, "aggiudicata_soluzione_libera": False, "offerta_aderente": False,
              "costo_llm_usd": round(r.uniform(.06, .18), 3), "minuti_umani": r.randint(6, 14), "approvazione_con_modifiche": False}
-        if inviata:
-            x.update(canale="piattaforma" if r.random() < .56 else "pec", data_invio=invio.isoformat(), mese_invio=invio.strftime("%Y-%m"),
-                     giorni_pubblicazione_invio=attesa, approvazione_con_modifiche=r.random() < .18)
+        if not in_tempo:
+            x["esito_chiarimento"] = "scaduta_prima_dell_invio"
+        elif canale_bando == "piattaforma" and not aderente_registrato:
+            x["esito_chiarimento"] = "canale_non_accessibile"
+        else:
+            x.update(inviata=True, canale="piattaforma" if canale_bando == "piattaforma" else "pec", data_invio=invio.isoformat(),
+                     mese_invio=invio.strftime("%Y-%m"), giorni_pubblicazione_invio=attesa, approvazione_con_modifiche=r.random() < .18)
             x["minuti_umani"] += r.randint(4, 12) + (8 if x["approvazione_con_modifiche"] else 0)
             x["costo_llm_usd"] = round(x["costo_llm_usd"] + r.uniform(.02, .12), 3)
-            if r.random() < p_risposta[tipo]:
-                g = max(1, round(r.lognormvariate(1.6, .6)))
-                x.update(risposto=True, giorni_prima_risposta=g, risposta_entro_termine=invio + dt.timedelta(days=g) < scad,
-                         risposta_pubblicata=r.random() < (.8 if x["canale"] == "piattaforma" else .45))
-                x["esito_chiarimento"] = pesa({"equivalenti_ammessi": 30, "bando_rettificato": 8, "risposta_generica": 37, "rifiuto_motivato": 25})
-                if x["esito_chiarimento"] == "rifiuto_motivato":
-                    x["motivo_rifiuto"] = pesa(motivi)
+            solo_piattaforma = x["canale"] == "pec" and r.random() < .15  # l'ente risponde «solo dalla piattaforma»
+            if solo_piattaforma and not (aderente_registrato and r.random() < .6):
+                x["esito_chiarimento"] = "canale_non_accessibile"
             else:
-                x["esito_chiarimento"] = "nessuna_risposta"
+                if solo_piattaforma:
+                    x.update(canale="piattaforma", cambio_canale=True)
+                    x["minuti_umani"] += r.randint(8, 15)
+                if r.random() < p_risposta[tipo]:
+                    g = max(1, round(r.lognormvariate(1.6, .6)))
+                    entro = invio + dt.timedelta(days=g) < scad
+                    x.update(risposto=True, giorni_prima_risposta=g, risposta_entro_termine=entro, sollecitata=g > 7 and r.random() < .8,
+                             risposta_pubblicata=r.random() < (.8 if x["canale"] == "piattaforma" else .45))
+                    x["esito_chiarimento"] = "risposta_tardiva" if not entro else pesa(
+                        {"equivalenti_ammessi": 27, "bando_rettificato": 7, "gia_ammessi": 8, "risposta_generica": 25,
+                         "rifiuto_motivato": 20, "rifiuto_non_motivato": 6, "irricevibile": 7})
+                    if x["esito_chiarimento"] == "rifiuto_motivato":
+                        x["motivo_rifiuto"] = pesa(motivi)
+                else:
+                    x.update(esito_chiarimento="silenzio", sollecitata=durata > 12 and r.random() < .85)
+            if x["esito_chiarimento"] in ("risposta_generica", "rifiuto_motivato", "rifiuto_non_motivato", "irricevibile", "silenzio"):
+                x["seguito"] = ("accesso_civico_valutazione" if x["motivo_rifiuto"] == "valutazione_comparativa_gia_fatta" else
+                                pesa({"chiudere": 50, "informare_impresa": 22, "secondo_quesito": 10, "richiesta_pubblicazione": 8,
+                                      "segnalazione": 3}))
+                x["minuti_umani"] += r.randint(5, 20)
             fav = x["esito_chiarimento"] in ("equivalenti_ammessi", "bando_rettificato")
             x.update(rettifica_bando=x["esito_chiarimento"] == "bando_rettificato", esito_favorevole=int(fav),
-                     offerta_aderente=r.random() < (.55 if fav else .15))
+                     offerta_aderente=r.random() < (.55 if fav or x["esito_chiarimento"] == "gia_ammessi" else .15))
             if (oggi - scad).days > 45 and r.random() < .75:
                 x["gara_aggiudicata"] = True
                 x["aggiudicata_soluzione_libera"] = r.random() < (.38 if fav and x["offerta_aderente"] else .07)
@@ -253,6 +285,7 @@ se le gare cambiano e chi le vince, e quanto costa ottenere un risultato. Passa 
 <ul>
 <li>Gli <strong>invii</strong> e le <strong>risposte</strong> stanno in <a href="https://accessociviconline.it/">Accesso Civico Online</a> (ACO), che gestisce campagne, ricevute, termini, solleciti e lettura delle risposte con l'LLM (<a href="{REPO}/issues/8">#8</a>, D-04).</li>
 <li>Gli indicatori sono scritti nel <strong>formato dei KPI di ACO</strong> (<a href="{RAW}dati/misurazione/indicatori.json">indicatori.json</a>) e calcolati con il <strong>codice di ACO</strong>: nessuna copia del motore qui. Con le campagne vere ACO li calcola sulle pratiche e li pubblica nella sua istantanea pubblica.</li>
+<li>Stati, esiti, canali e seguiti sono quelli del <a href="{{{{ '/processo.html' | relative_url }}}}">processo</a> (<a href="{REPO}/issues/21">#21</a>); i campi vengono dallo schema di estrazione delle risposte di ACO.</li>
 <li>L'esito delle gare (rettifiche, aggiudicazioni) viene dall'<a href="https://osservatorio.mxmap.it/">Osservatorio nazionale sulla sovranità digitale</a> (PVL e BDNCP di ANAC); le offerte presentate dalle dichiarazioni degli aderenti.</li>
 <li>Le gare oggetto delle richieste sono quelle della pagina <a href="{{{{ '/gare/' | relative_url }}}}">Gare aperte</a>; il <a href="{{{{ '/backtest.html' | relative_url }}}}">backtesting</a> stima i volumi (circa 1.080 richieste dal 1/1 al 14/12/2026).</li>
 </ul>

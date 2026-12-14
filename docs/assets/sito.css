@@ -130,3 +130,14 @@ td.q.umano{outline:2px solid var(--vc);outline-offset:-2px}
 .vc-col-b{display:block;width:100%;max-width:1.6rem;background:var(--vc);border-radius:3px 3px 0 0}.vc-col:hover .vc-col-b{background:var(--vc-scuro)}
 .vc-col-v{font-size:.7rem;color:#33475b}.vc-col-l{position:absolute;bottom:-1.2rem;font-size:.7rem;color:#5c6f82}
 .vc-kpi .vc-colonne{margin-bottom:1.4rem}
+
+/* processo (#21) */
+.vc-diagramma{margin:1.2rem 0 1.6rem;padding:1rem;border:1px solid #dfe5eb;border-radius:10px;background:#fff;overflow-x:auto}
+.vc-diagramma svg{display:block;margin:0 auto;height:auto;max-width:100%}
+.vc-diagramma.vc-stretto svg{max-width:28rem}
+.vc-diagramma figcaption{font-size:.85rem;color:#5c6f82;margin-top:.6rem}
+.vc-indice ul{display:flex;flex-wrap:wrap;gap:.3rem .9rem;padding:0;list-style:none;font-size:.95rem}
+.vc-punto{border:1px solid #dfe5eb;border-left:6px solid var(--vc);border-radius:0 8px 8px 0;padding:1rem 1.2rem;margin:1.2rem 0;background:#fff;break-inside:avoid}
+.vc-punto h3{margin-top:0}.vc-punto-meta{font-size:.85rem;color:#5c6f82}.vc-punto dt{font-size:.85rem;color:#33475b;margin-top:.5rem}.vc-punto dd{margin:0 0 .2rem}
+.vc-punto-azione{margin:.6rem 0 0;font-size:.9rem}
+@media print{.vc-slim,.vc-nav,.vc-foot,.btn,.vc-salta,.vc-punto-azione{display:none!important}.vc-diagramma{break-inside:avoid}a{color:inherit}}

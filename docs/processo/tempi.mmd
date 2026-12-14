@@ -1,0 +1,9 @@
+%% I tempi di una gara tipica e i termini che usiamo (giorni di calendario, esempio con 30 giorni per le offerte)
+flowchart TD
+  G0["Giorno 0<br/>bando nella PVL"] --> G1["Giorno 1<br/>gara trovata e analizzata"]
+  G1 --> G2["Giorno 2<br/>richiesta approvata<br/>e inviata"]
+  G2 --> G7["Giorno 7 circa<br/>sollecito, se non c'è risposta<br/>e restano almeno 4 giorni"]
+  G7 --> GC["Termine dei quesiti<br/>(dal bando; spesso<br/>6-10 giorni prima delle offerte)"]
+  GC --> GO["Giorno 30<br/>scadenza delle offerte:<br/>senza risposta = silenzio"]
+  GO --> GP["Fino a 3 giorni dopo<br/>ricontrollo della pubblicazione"]
+  GP --> GA["Mesi dopo<br/>aggiudicazione<br/>(BDNCP, ogni mese fino a 12 mesi)"]

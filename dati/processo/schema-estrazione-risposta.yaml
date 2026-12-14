@@ -1,0 +1,127 @@
+# Schema di estrazione delle risposte alle richieste di chiarimenti (aco.schema-estrazione/1, spec 20 di Accesso Civico Online).
+# Preferiamo Software Libero, ticket #21 (processo) e #19 (cruscotto). PROPOSTA del 14/12/2026: nessuna risposta reale.
+# Domande della richiesta -> campi che le risposte devono riempire -> campi del cruscotto (consumatore.campo).
+# Gli esiti e i motivi sono gli stessi di docs/_data/processo.json. Si importa in ACO con
+# `aco estrazione importa dati/processo/schema-estrazione-risposta.yaml` (o POST /api/v1/schemi-estrazione) quando la
+# campagna esiste (ACO#25). Validato con aco.risposte.schema_estrazione.valida.
+formato: aco.schema-estrazione/1
+codice: psl-chiarimenti-gara
+nome: Preferiamo Software Libero, risposte alle richieste di chiarimenti
+descrizione: >-
+  La stazione appaltante ammette soluzioni funzionalmente equivalenti libere o in riuso? Se no, perché? Dove pubblica la
+  risposta? Accetta il canale usato?
+applica_a:
+  campagne: [psl-chiarimenti-*]
+soglia_confidenza: 0.8
+consumatore:
+  nome: preferiamo-software-libero
+  url: https://preferiamosoftwarelibero.it/processo.html#estrazione
+  versione_mappa: '0.1'
+  webhook: [estrazione.completata]
+domande:
+- codice: Q1
+  testo: Nella gara si possono offrire soluzioni funzionalmente equivalenti libere o in riuso?
+  voci_richieste: [1]
+  campi: [esito_chiarimento, ammette_equivalenti, condizioni, bando_gia_neutro, rettifica_annunciata, prodotti_citati]
+- codice: Q2
+  testo: Se la risposta è no, con quale motivo, e la stazione appaltante cita una valutazione comparativa (art. 68 CAD)?
+  voci_richieste: [1]
+  campi: [motivo_rifiuto, cita_art_68, cita_valutazione_comparativa, estremi_valutazione]
+- codice: Q3
+  testo: La stazione appaltante accetta il canale usato e dove pubblica la risposta?
+  voci_richieste: [1]
+  campi: [canale_richiesto, piattaforma_indicata, motivo_irricevibilita, pubblicazione_annunciata, url_pubblicazione]
+campi:
+- nome: esito_chiarimento
+  descrizione: >-
+    Esito della risposta. equivalenti_ammessi = dice che si possono offrire equivalenti liberi o in riuso;
+    bando_rettificato = annuncia o allega una rettifica del bando; gia_ammessi = dice che il bando li ammetteva già
+    (specifiche funzionali o «o equivalente»); risposta_generica = rinvia agli atti senza rispondere nel merito;
+    rifiuto_motivato / rifiuto_non_motivato = non li ammette, con o senza un motivo; irricevibile = non considera la
+    richiesta (richiedente non legittimato, fuori termine); solo_piattaforma = accetta quesiti solo dalla piattaforma;
+    presa_in_carico = solo ricevuta o protocollo.
+  tipo: enum
+  valori: [equivalenti_ammessi, bando_rettificato, gia_ammessi, risposta_generica, rifiuto_motivato, rifiuto_non_motivato,
+           irricevibile, solo_piattaforma, presa_in_carico]
+  sinonimi:
+    ammessi: equivalenti_ammessi
+    soluzioni equivalenti ammesse: equivalenti_ammessi
+    rettifica: bando_rettificato
+    errata corrige: bando_rettificato
+    solo tramite piattaforma: solo_piattaforma
+    canale non ammesso: solo_piattaforma
+  obbligatorio: true
+  consumatore: {campo: esito_chiarimento}
+- nome: ammette_equivalenti
+  descrizione: La risposta ammette equivalenti? si, no, condizionato (con condizioni), non_detto.
+  tipo: enum
+  valori: ['si', 'no', condizionato, non_detto]
+  consumatore: {campo: ammette_equivalenti}
+- nome: condizioni
+  descrizione: Condizioni poste per ammettere l'equivalente (interoperabilità, migrazione dei dati, certificazioni…).
+  tipo: testo
+  citazione: facoltativa
+  validazione: {lunghezza_max: 500}
+  consumatore: {campo: condizioni}
+- nome: bando_gia_neutro
+  descrizione: La risposta dice che il bando chiede funzioni e non un prodotto, o ha già «o equivalente»? sì/no
+  tipo: booleano
+  consumatore: {campo: bando_gia_neutro}
+- nome: rettifica_annunciata
+  descrizione: La risposta annuncia o allega una rettifica del bando o del capitolato? sì/no
+  tipo: booleano
+  consumatore: {campo: rettifica_bando}
+- nome: prodotti_citati
+  descrizione: Prodotti, marchi o tecnologie citati nella risposta (uno per riga).
+  tipo: testo
+  ripetibile: true
+  consumatore: {campo: prodotti_citati}
+- nome: motivo_rifiuto
+  descrizione: >-
+    Motivo del no. interoperabilita (con sistemi in uso); continuita_migrazione (continuità del servizio, costi di
+    migrazione); convenzione_accordo_quadro (acquisto vincolato da convenzione o accordo quadro); requisiti_certificazioni
+    (certificazioni, qualificazione cloud, requisiti di sicurezza); valutazione_comparativa_gia_fatta (art. 68 CAD);
+    tempi_procedura (non c'è tempo di cambiare la gara); altro.
+  tipo: enum
+  valori: [interoperabilita, continuita_migrazione, convenzione_accordo_quadro, requisiti_certificazioni,
+           valutazione_comparativa_gia_fatta, tempi_procedura, altro]
+  consumatore: {campo: motivo_rifiuto}
+- nome: cita_art_68
+  descrizione: La risposta cita l'art. 68 o 69 del CAD (d.lgs. 82/2005)? sì/no
+  tipo: booleano
+  consumatore: {campo: cita_art_68}
+- nome: cita_valutazione_comparativa
+  descrizione: La risposta dice che è stata fatta una valutazione comparativa delle soluzioni? sì/no
+  tipo: booleano
+  consumatore: {campo: cita_valutazione_comparativa}
+- nome: estremi_valutazione
+  descrizione: Estremi dell'atto con la valutazione comparativa (numero, data, link), se indicati.
+  tipo: testo
+  validazione: {lunghezza_max: 300}
+  consumatore: {campo: estremi_valutazione, nota: "base per un accesso civico alla valutazione (seguito accesso_civico_valutazione)"}
+- nome: canale_richiesto
+  descrizione: Canale che la stazione appaltante dice di accettare per i quesiti. piattaforma, pec, email, non_detto.
+  tipo: enum
+  valori: [piattaforma, pec, email, non_detto]
+  consumatore: {campo: canale_richiesto}
+- nome: piattaforma_indicata
+  descrizione: Nome o indirizzo della piattaforma indicata per i quesiti (MEPA, Sintel, START, Net4market…), se c'è.
+  tipo: testo
+  validazione: {lunghezza_max: 200}
+  consumatore: {campo: piattaforma_indicata}
+- nome: motivo_irricevibilita
+  descrizione: Perché la richiesta non è considerata (non è un operatore economico, non registrato, fuori termine…).
+  tipo: testo
+  validazione: {lunghezza_max: 300}
+  consumatore: {campo: motivo_irricevibilita}
+- nome: pubblicazione_annunciata
+  descrizione: Dove dice che pubblica la risposta. pagina_gara, piattaforma, profilo_committente, nessuna_indicazione.
+  tipo: enum
+  valori: [pagina_gara, piattaforma, profilo_committente, nessuna_indicazione]
+  consumatore: {campo: pubblicazione_annunciata}
+- nome: url_pubblicazione
+  descrizione: Indirizzo della pagina dove la risposta è pubblicata, se scritto.
+  tipo: testo
+  citazione: facoltativa
+  validazione: {regex: '^https?://\S+$', lunghezza_max: 500}
+  consumatore: {campo: url_pubblicazione}
