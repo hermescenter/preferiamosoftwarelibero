@@ -1,0 +1,5 @@
+Bootstrap Italia 2.8.8 (BSD-3-Clause), copia locale da npm
+(registry.npmjs.org/bootstrap-italia/-/bootstrap-italia-2.8.8.tgz, sha256 5b35bd588d839d15ceb3b5c083730fe6ba49eb6c468ca1d8135f8145eb95ad07)
+per non dipendere da CDN esterni (lezione del 10/12/2026: dal CDN il layout saltava).
+Inclusi: css, js bundle, sprite delle icone, font Titillium Web (SIL OFL 1.1, fonts/OFL.txt).
+Controllo: cd docs/assets/vendor/bootstrap-italia && sha256sum -c SHA256SUMS

@@ -1,0 +1,10 @@
+lavoro/
+docs/_site/
+docs/.jekyll-cache/
+docs/.sass-cache/
+__pycache__/
+*.pyc
+.env
+BRIEF.md
+node_modules/
+.registro-cache/

@@ -1,0 +1,27 @@
+---
+layout: null
+permalink: /llms.txt
+---
+# Preferiamo Software Libero
+
+> Iniziativa aperta: imprese del software libero, rappresentate da un'associazione capofila con procura, chiedono alle pubbliche amministrazioni italiane, nelle gare di software aperte, di poter offrire soluzioni funzionalmente equivalenti libere o in riuso (art. 68 e 69 CAD). Richieste automatiche con controllo umano, seguito delle risposte, cruscotto pubblico. Stato al 14/12/2026: in avvio, nessuna richiesta inviata.
+
+## Pagine
+
+- [Home]({{ '/' | absolute_url }}): missione, processo, versioni, progetti collegati
+- [Come funziona]({{ '/come-funziona.html' | absolute_url }}): processo della versione 0.1, regole, componenti riusati
+- [Aderisci]({{ '/aderisci.html' | absolute_url }}): imprese del software libero, associazioni, segnalazioni di gare
+- [Cruscotto delle richieste]({{ '/cruscotto.html' | absolute_url }}): richieste inviate, risposte, esiti
+- [Roadmap]({{ '/roadmap.html' | absolute_url }}): versioni 0.1, 0.2, 0.3 e ticket
+- [Schema giuridico]({{ '/legale/' | absolute_url }}): richiesta di chiarimenti, procura, domande aperte
+- [Fonti e norme]({{ '/fonti.html' | absolute_url }}): CAD, codice dei contratti pubblici, Linee guida AgID
+- [Chi siamo]({{ '/chi-siamo.html' | absolute_url }}): promotori e licenze
+- [Comunità]({{ '/comunita.html' | absolute_url }}): Telegram, GitHub, registro delle attività
+- [Kit di identità]({{ '/brand/' | absolute_url }}): logo, avatar, copertine, testi
+
+## Progetti collegati
+
+- [Osservatorio nazionale sulla sovranità digitale](https://osservatorio.mxmap.it/)
+- [Valutazione Comparativa](https://valutazionecomparativa.it/)
+- [EU Reuse Software Catalogue](https://hermescenter.github.io/eu-reuse-software-catalogue/)
+- [Accesso Civico Online](https://accessociviconline.it/)

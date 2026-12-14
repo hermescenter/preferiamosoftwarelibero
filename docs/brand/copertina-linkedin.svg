@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1584" height="396" viewBox="0 0 1584 396" role="img" aria-label="Preferiamo Software Libero">
+<rect width="1584" height="396" fill="#007A52"/>
+<rect y="352" width="1584" height="44" fill="#005C3D"/>
+<g transform="translate(376.63999999999993,127.6) scale(2.2)"><rect width="64" height="64" rx="14" fill="#fff"/><path d="M12 13h36a4 4 0 0 1 4 4v23a4 4 0 0 1-4 4H29l-10 8.5V44h-7a4 4 0 0 1-4-4V17a4 4 0 0 1 4-4z" fill="#007A52"/>
+<g fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 22.5l-6 6 6 6M39 22.5l6 6-6 6M33 19.5l-6 18"/></g>
+<circle cx="50" cy="15" r="8.5" fill="#0066CC" stroke="#fff" stroke-width="2.2"/>
+<path d="M45.8 15.2l2.8 2.8 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="594.88" y="195.184" font-family="Titillium Web, DejaVu Sans, sans-serif" font-size="42.24" font-weight="700" fill="#fff" text-anchor="start">Preferiamo Software Libero</text>
+<text x="594.88" y="240.24" font-family="Titillium Web, DejaVu Sans, sans-serif" font-size="18.304000000000002" font-weight="400" fill="#E3F4EC" text-anchor="start">Software libero e riuso negli acquisti delle PA (art. 68 CAD)</text>
+<text x="792.0" y="382.14" font-family="Titillium Web, DejaVu Sans, sans-serif" font-size="17.82" font-weight="600" fill="#fff" text-anchor="middle">hermescenter.github.io/preferiamosoftwarelibero</text>
+</svg>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% assign t = page.title | default: site.title %}{% assign d = page.description | default: site.description %}{% assign casa = '/' | absolute_url %}
+<title>{% if page.url == "/" %}{{ site.title }} · software libero e riuso negli acquisti delle PA{% else %}{{ t }} · {{ site.title }}{% endif %}</title>
+<meta name="description" content="{{ d | strip_html | strip_newlines | truncate: 300 }}">
+{% if site.canonical %}{% assign canonico = site.canonical | append: page.url %}{% else %}{% assign canonico = page.url | absolute_url %}{% endif %}<link rel="canonical" href="{{ canonico }}">
+<meta name="robots" content="{% if page.sitemap == false %}noindex{% else %}index,follow,max-image-preview:large{% endif %}">
+<meta name="theme-color" content="#007A52">
+<meta name="author" content="Hermes Center">
+<meta property="og:type" content="website"><meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="{{ site.title }}"><meta property="og:title" content="{{ t }}">
+<meta property="og:description" content="{{ d | strip_html | strip_newlines | truncate: 300 }}">
+<meta property="og:url" content="{{ canonico }}">
+<meta property="og:image" content="{{ '/assets/og.png' | absolute_url }}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Preferiamo Software Libero: software libero e riuso negli acquisti delle PA">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{{ t }}">
+<meta name="twitter:description" content="{{ d | strip_html | strip_newlines | truncate: 200 }}"><meta name="twitter:image" content="{{ '/assets/og.png' | absolute_url }}">
+<link rel="icon" type="image/svg+xml" href="{{ '/assets/logo.svg' | relative_url }}">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/favicon-32.png' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
+<link rel="alternate" type="text/plain" title="llms.txt" href="{{ '/llms.txt' | relative_url }}">
+<link rel="preload" href="{{ '/assets/vendor/bootstrap-italia/fonts/titillium-web-v10-latin-ext_latin-regular.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/vendor/bootstrap-italia/css/bootstrap-italia.min.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/sito.css' | relative_url }}">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"WebSite","@id":"{{ casa }}#sito","name":"{{ site.title }}","url":"{{ casa }}","inLanguage":"it-IT","description":"{{ site.description }}","publisher":{"@id":"{{ casa }}#org"}},
+ {"@type":"Organization","@id":"{{ casa }}#org","name":"Hermes Center","alternateName":"Hermes Center for Transparency and Digital Human Rights","url":"https://hermescenter.org/","logo":"{{ '/assets/logo-512.png' | absolute_url }}","sameAs":["https://github.com/hermescenter"{% if site.telegram != "" %},"{{ site.telegram }}"{% endif %}]},
+ {"@type":"Project","@id":"{{ casa }}#progetto","name":"{{ site.title }}","url":"{{ casa }}","description":"{{ site.description }}","parentOrganization":{"@id":"{{ casa }}#org"},"logo":"{{ '/assets/logo-512.png' | absolute_url }}","sameAs":["{{ site.repo }}"],"knowsAbout":["Software libero","Open source","Riuso del software","Art. 68 CAD","Contratti pubblici","Richiesta di chiarimenti","Pubblica amministrazione"]},
+ {"@type":"WebPage","name":"{{ t }}","url":"{{ page.url | absolute_url }}","isPartOf":{"@id":"{{ casa }}#sito"},"inLanguage":"it-IT"{% if page.url != "/" %},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{ casa }}"},{"@type":"ListItem","position":2,"name":"{{ t }}","item":"{{ page.url | absolute_url }}"}]}{% endif %}}
+]}
+</script>
+{% if site.goatcounter != "" %}<script data-goatcounter="{{ site.goatcounter }}" async src="{{ site.goatcounter | replace: '/count', '/count.js' }}"></script>{% endif %}
+</head>
+<body>
+<a class="visually-hidden-focusable vc-salta" href="#contenuto">Vai al contenuto</a>
+<header class="vc-head">
+ <div class="vc-slim"><div class="container d-flex justify-content-between gap-3"><a href="https://hermescenter.org/" rel="noopener">Hermes Center</a><a class="d-none d-sm-inline" href="{{ '/aderisci.html' | relative_url }}">Aderisci all'iniziativa</a>{% if site.telegram != "" %}<a href="{{ site.telegram }}" rel="noopener">Gruppo Telegram</a>{% else %}<a href="{{ '/comunita.html' | relative_url }}">Telegram: in arrivo</a>{% endif %}</div></div>
+ <div class="container vc-brand d-flex align-items-center justify-content-between gap-3"><a href="{{ '/' | relative_url }}" class="d-flex align-items-center gap-3 text-decoration-none">
+  <img src="{{ '/assets/logo.svg' | relative_url }}" alt="" width="56" height="56"><span><span class="vc-nome">Preferiamo Software Libero</span><span class="vc-motto">Software libero e riuso negli acquisti delle PA: la regola, salvo eccezioni motivate</span></span></a>
+  {% include telegram.html testo="Unisciti su Telegram" %}</div>
+ <nav class="vc-nav" aria-label="Navigazione principale"><div class="container"><ul>
+  {% assign voci = "Home|/,Come funziona|/come-funziona.html,Aderisci|/aderisci.html,Cruscotto|/cruscotto.html,Roadmap|/roadmap.html,Schema giuridico|/legale/,Fonti e norme|/fonti.html,Chi siamo|/chi-siamo.html,Comunità|/comunita.html,Identità|/brand/" | split: "," %}
+  {% for v in voci %}{% assign p = v | split: "|" %}<li><a href="{{ p[1] | relative_url }}"{% if page.url == p[1] %} aria-current="page"{% endif %}>{{ p[0] }}</a></li>{% endfor %}
+  <li><a href="{{ site.repo }}" rel="noopener">GitHub</a></li>
+ </ul></div></nav>
+</header>
+{% if page.url == "/" %}<main id="contenuto">{{ content }}</main>{% else %}
+<main id="contenuto" class="container py-4 py-lg-5"><div class="row"><div class="col-lg-9">
+<nav aria-label="Percorso" class="mb-3"><ol class="breadcrumb p-0"><li class="breadcrumb-item"><a href="{{ '/' | relative_url }}">Home</a></li><li class="breadcrumb-item active" aria-current="page">{{ t }}</li></ol></nav>
+<article class="vc-testo">{{ content }}</article></div></div></main>{% endif %}
+<footer class="vc-foot"><div class="container py-4 py-lg-5">
+ <div class="row g-4">
+  <div class="col-md-6"><img src="{{ '/assets/logotipo-negativo.svg' | relative_url }}" alt="Preferiamo Software Libero" width="300" height="51" class="mb-3 vc-logofoot">
+   <div class="mb-3">{% include telegram.html testo="Unisciti al gruppo Telegram" grande=true %}</div>
+   <p class="small mb-0">Un'iniziativa aperta di associazioni e operatori economici del software libero, avviata con <a href="https://hermescenter.org/">Hermes Center</a>. Codice AGPL-3.0, contenuti e dati CC BY-SA 4.0 (<a href="{{ '/chi-siamo.html#licenze' | relative_url }}">licenze</a>).</p></div>
+  <div class="col-6 col-md-3"><h2 class="vc-foot-h">Il progetto</h2><ul class="list-unstyled small">
+   <li><a href="{{ '/come-funziona.html' | relative_url }}">Come funziona</a></li><li><a href="{{ '/cruscotto.html' | relative_url }}">Cruscotto delle richieste</a></li><li><a href="{{ '/roadmap.html' | relative_url }}">Roadmap</a></li><li><a href="{{ '/legale/' | relative_url }}">Schema giuridico</a></li><li><a href="{{ '/fonti.html' | relative_url }}">Fonti e norme</a></li><li><a href="{{ '/chi-siamo.html' | relative_url }}">Chi siamo</a></li><li><a href="{{ '/brand/' | relative_url }}">Kit di identità</a></li></ul></div>
+  <div class="col-6 col-md-3"><h2 class="vc-foot-h">Partecipa</h2><ul class="list-unstyled small">
+   <li><a href="{{ '/comunita.html' | relative_url }}">Comunità</a></li><li><a href="{{ '/aderisci.html' | relative_url }}">Aderisci (operatori e associazioni)</a></li><li><a href="{% if site.telegram != '' %}{{ site.telegram }}{% else %}{{ '/comunita.html' | relative_url }}{% endif %}">Gruppo Telegram</a></li><li><a href="{{ site.repo }}">GitHub</a></li><li><a href="{{ site.repo }}/issues">Segnala o proponi</a></li><li><a href="{{ '/llms.txt' | relative_url }}">llms.txt</a></li></ul></div>
+ </div>
+ <p class="small mt-4 mb-0 vc-nota">Sito in avvio (dicembre 2026). Grafica basata su <a href="https://italia.github.io/bootstrap-italia/">Bootstrap Italia</a> di Designers Italia, in copia locale. Nessun cookie, nessun tracciamento di terzi.</p>
+</div></footer>
+</body>
+</html>
