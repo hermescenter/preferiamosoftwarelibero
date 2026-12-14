@@ -133,7 +133,7 @@ description: "Le gare di software aperte oggi nelle pubbliche amministrazioni it
 largo: true
 ---
 <h1>Gare aperte di software</h1>
-<p class="lead">Stato al <strong>{gen}</strong>: <strong>{n} gare</strong> ({len(righe)} lotti) con il termine per le offerte non ancora scaduto, per {num(importo / 1e6)} milioni di euro di valore stimato. Fonte: Pubblicità a valore legale di ANAC (PVL), scaricata fino al {data_it(stato.get('pvl_scaricata_fino_al'))}.</p>
+<p class="lead">Stato al <strong>{gen}</strong>: <strong>{n} gare</strong> ({len(righe)} lotti) con il termine per le offerte non ancora scaduto, per {num(importo / 1e6)} milioni di euro di valore stimato. Fonte: Pubblicità a valore legale di ANAC (PVL), scaricata fino al {data_it(stato.get('pvl_scaricata_fino_al'))}. La pagina si aggiorna ogni mattina; le gare già viste si ricontrollano ogni 3 giorni.</p>
 <div class="vc-avviso"><p><strong>Analisi, nessun invio.</strong> Questa pagina serve a preparare le richieste di chiarimento: nessuna richiesta è stata mandata agli enti. I dati estratti con l'LLM hanno sempre la citazione del documento; vanno controllati prima dell'uso. <a href="{{{{ '/backtest.html' | relative_url }}}}">Backtesting dal 1/1/2026</a> · ticket <a href="{REPO}/issues/16">#16</a>.</p></div>
 
 <h2>In sintesi</h2>

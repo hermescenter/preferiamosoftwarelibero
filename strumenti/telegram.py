@@ -7,11 +7,14 @@ mxmap-it/osservatorio-nazionale-sovranita-digitale), così niente quarta copia d
     python3 strumenti/telegram.py chats    # gruppi e canali visti dal bot (per trovare CHAT_ID)
     python3 strumenti/telegram.py setup    # titolo, descrizione e foto del gruppo/canale, link d'invito (lo stampa)
     python3 strumenti/telegram.py pin      # pubblica o aggiorna il messaggio fissato (comunicazione/telegram-messaggio-fissato.html)
-    python3 strumenti/telegram.py rendiconto [--prova]   # attività di ieri; il lunedì anche la settimana precedente
-Cron (ok di Fabio del 14/12/2026, dopo il riepilogo dell'Osservatorio delle 8:30):
-    45 8 * * * /usr/bin/python3 /home/ubuntu/progetti/preferiamo-software-libero/strumenti/telegram.py rendiconto >> /home/ubuntu/.config/preferiamosoftwarelibero-bot/log 2>&1
+    python3 strumenti/telegram.py voci [--prova]        # ogni voce nuova del registro su questo progetto, come in @osservatoriops
+    python3 strumenti/telegram.py rendiconto [--prova]  # il lunedì: sintesi della settimana precedente
+Le voci si postano una volta sola (state.json: voci_postate); al primo giro si recuperano tutte quelle dal 14/12/2026.
+Cron (richieste di Fabio del 14/12/2026; il registro dell'Osservatorio gira alle :15):
+    40 * * * * /usr/bin/python3 /home/ubuntu/progetti/preferiamo-software-libero/strumenti/telegram.py voci >> /home/ubuntu/.config/preferiamosoftwarelibero-bot/log 2>&1
+    45 8 * * 1 /usr/bin/python3 /home/ubuntu/progetti/preferiamo-software-libero/strumenti/telegram.py rendiconto >> /home/ubuntu/.config/preferiamosoftwarelibero-bot/log 2>&1
 Testi: docs/brand/index.md («Testi pronti per Telegram»). Grafica: docs/brand/png/."""
-import datetime as dt, html, json, os, re, subprocess, sys, urllib.request
+import datetime as dt, html, json, os, re, subprocess, sys, time, urllib.request
 from zoneinfo import ZoneInfo
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
@@ -101,14 +104,46 @@ def testo_settimana(sett):
     righe.append(f'\n📚 <a href="{OSS}/registro/#s-{sett}">Tutte le voci della settimana</a> · <a href="https://preferiamosoftwarelibero.it/roadmap.html">Roadmap</a>')
     return "\n".join(righe)
 
+INIZIO_CONTESTO = dt.date(2026, 12, 14)
+TIPI = {"pubblicazione": "Pubblicazione", "dati": "Dati", "analisi": "Analisi", "sviluppo": "Sviluppo", "bugfix": "Correzione",
+        "metodo": "Metodo", "infrastruttura": "Infrastruttura", "documentazione": "Documentazione"}
+
+
+def testo_voce(v):  # stesso formato dei post «live» di @osservatoriops
+    lk = link_voce(v)
+    return (f"🤝 <b>Preferiamo Software Libero</b> · {TIPI.get(v['tipo'], v['tipo'])}\n<b>{html.escape(v['titolo']['it'], quote=False)}</b>\n"
+            f"{html.escape(v['sintesi']['it'], quote=False)}" + (f"\n{lk}" if lk else ""))
+
+
+def cmd_voci():
+    prova = "--prova" in sys.argv
+    s = json.loads(STATE.read_text()) if STATE.exists() else {}
+    postate = set(s.get("voci_postate", []))
+    oggi = dt.datetime.now(ZoneInfo("Europe/Rome")).date()
+    g = max(INIZIO_CONTESTO, oggi - dt.timedelta(days=7))
+    while g <= oggi:
+        for v in (registro(f"giorni/{g.isoformat()}.json") or {}).get("voci", []):
+            if v["contesto"] != CONTESTO or v["id"] in postate:
+                continue
+            if prova:
+                print(testo_voce(v), "\n"); continue
+            r = api("sendMessage", {"chat_id": chat(), "text": testo_voce(v), "parse_mode": "HTML", "link_preview_options": {"is_disabled": True}})
+            esito(v["id"], r)
+            if not r.get("ok"):
+                return
+            postate.add(v["id"]); s["voci_postate"] = sorted(postate)
+            STATE.write_text(json.dumps(s)); os.chmod(STATE, 0o600)
+            time.sleep(2)
+        g += dt.timedelta(days=1)
+
+
 def cmd_rendiconto():
     prova = "--prova" in sys.argv
     oggi = dt.datetime.now(ZoneInfo("Europe/Rome")).date()
     ieri = (oggi - dt.timedelta(days=1)).isoformat()
     sett = "%d-W%02d" % (oggi - dt.timedelta(days=7)).isocalendar()[:2]
     s = json.loads(STATE.read_text()) if STATE.exists() else {}
-    da_fare = [("giorno", ieri, testo_giorno(ieri))]
-    if oggi.weekday() == 0: da_fare.append(("settimana", sett, testo_settimana(sett)))
+    da_fare = [("settimana", sett, testo_settimana(sett))] if oggi.weekday() == 0 else []  # le voci del giorno le posta «voci»
     for tipo, chiave, testo in da_fare:
         if not testo or s.get(tipo) == chiave:
             print(tipo, chiave, "nessuna attività" if not testo else "già pubblicato"); continue
@@ -118,4 +153,4 @@ def cmd_rendiconto():
         if r.get("ok"): s[tipo] = chiave; STATE.write_text(json.dumps(s)); os.chmod(STATE, 0o600)
 
 if __name__ == "__main__":
-    {"bot": cmd_bot, "chats": cmd_chats, "setup": cmd_setup, "pin": cmd_pin, "rendiconto": cmd_rendiconto}.get(sys.argv[1] if len(sys.argv) > 1 else "", lambda: print(__doc__))()
+    {"bot": cmd_bot, "chats": cmd_chats, "setup": cmd_setup, "pin": cmd_pin, "rendiconto": cmd_rendiconto, "voci": cmd_voci}.get(sys.argv[1] if len(sys.argv) > 1 else "", lambda: print(__doc__))()

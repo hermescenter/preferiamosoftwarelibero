@@ -11,7 +11,7 @@ documenti, solo quel link) e registra:
 Pagine e documenti stanno in lavoro/gare/ (non in git), indirizzati per sha256; in dati/gare/arricchimento.json
 solo i metadati. Solo lettura di pagine pubbliche, una richiesta alla volta con pausa: nessun contatto con gli enti.
 
-    python3 strumenti/arricchisci.py [--solo ID_AVVISO] [--senza-documenti] [--max N]
+    python3 strumenti/arricchisci.py [--nuovi] [--solo ID_AVVISO] [--senza-documenti] [--max N]
 """
 import collections, concurrent.futures, csv, datetime as dt, threading, gzip, hashlib, io, json, os, re, subprocess, sys, time, urllib.parse, zipfile
 from pathlib import Path
@@ -27,6 +27,7 @@ LAV = ROOT / "lavoro" / "gare"
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36",
       "Accept-Language": "it-IT,it;q=0.9"}
 PAUSA, TIMEOUT, MAX_DOC_BYTES, MAX_DOC = 1.0, 40, 40_000_000, 8
+RICONTROLLO_GG = 3  # una gara già vista si riapre ogni 3 giorni: nuove risposte ai quesiti, rettifiche
 
 PIATTAFORME = [  # (nome, espressione sull'URL): la prima che corrisponde
     ("PortaleAppalti (Maggioli)", r"PortaleAppalti"), ("Jaggaer / BravoSolution", r"jaggaer|/esop/"),
@@ -223,9 +224,13 @@ def main():
     for r in csv.DictReader(GARE.open(encoding="utf-8")):
         a = avvisi.setdefault(r["id_avviso"], {"id_avviso": r["id_avviso"], "url": r["documenti_di_gara_link"].split(" | ")[0].strip(), "cig": []})
         a["cig"].append(r["cig"])
-    COMPLETO = LAV / "arricchimento-completo.json"
-    prec = {x["id_avviso"]: x for x in json.loads((COMPLETO if COMPLETO.exists() else OUT).read_text(encoding="utf-8"))["avvisi"]} if (COMPLETO.exists() or OUT.exists()) else {}
-    lista = [a for a in avvisi.values() if not solo or a["id_avviso"] == solo][:mx]
+    prec = {x["id_avviso"]: x for x in json.loads(OUT.read_text(encoding="utf-8"))["avvisi"]} if OUT.exists() else {}
+    if "--nuovi" in sys.argv:  # giro quotidiano: solo gare nuove o controllate più di RICONTROLLO_GG giorni fa
+        limite = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=RICONTROLLO_GG)).isoformat()
+        avvisi_da = {k: a for k, a in avvisi.items() if k not in prec or prec[k].get("controllato", "") < limite}
+    else:
+        avvisi_da = avvisi
+    lista = [a for a in avvisi_da.values() if not solo or a["id_avviso"] == solo][:mx]
     # in parallelo fra siti diversi, una richiesta alla volta per ogni sito
     per_host = collections.defaultdict(list)
     for a in lista:
@@ -234,16 +239,8 @@ def main():
 
     def salva_tutto():
         tenuti = [prec[k] for k in avvisi if k in prec]  # solo le gare ancora aperte
-        # le frasi copiate dalle pagine possono contenere nomi di persone (RUP): restano in lavoro/, nei dati solo il numero
-        (LAV / "arricchimento-completo.json").write_text(json.dumps({"versione": VERSIONE, "generato": ora(), "avvisi": tenuti}, ensure_ascii=False, indent=1), encoding="utf-8")
-        pubblici = []
-        for t in tenuti:
-            t = json.loads(json.dumps(t))
-            ch = t.get("chiarimenti") or {}
-            if "frasi" in ch:
-                ch["frasi_trovate"] = len(ch.pop("frasi"))
-            pubblici.append(t)
-        OUT.write_text(json.dumps({"versione": VERSIONE, "generato": ora(), "avvisi": pubblici}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        # atti di gara pubblici: nomi compresi (D-08); nessuna copia separata
+        OUT.write_text(json.dumps({"versione": VERSIONE, "generato": ora(), "avvisi": tenuti}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
     def lavora(gruppo):
         sess = requests.Session()
