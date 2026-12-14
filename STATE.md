@@ -10,6 +10,7 @@ Aggiornato al **14/12/2026** (pomeriggio).
 - Gruppo Telegram **Preferiamo Software Libero** (creato da Fabio, gruppo semplice `-5373778355`, in `env`): titolo, descrizione, foto, link d'invito <https://t.me/+SdcTp7CGa_FmOGY0> (nel sito) e messaggio fissato impostati dal bot (#2). Se il gruppo diventa supergruppo l'id cambia: rifare `telegram.py chats`.
 - **Dashboard delle gare aperte** (#16, `docs/gare/`): `strumenti/arricchisci.py` (pagina del bando, piattaforma, chiarimenti, documenti; pagine e documenti in `lavoro/gare/`), `prompt/estrazione-gara.md` 0.1 + `strumenti/estrai_llm.py` (Claude Code headless, citazioni controllate), `strumenti/dashboard.py`. Al 14/12/2026 su 100 gare: 51 con pagina e documenti, 17 con login, 21 con link generico o senza documenti, 11 errori; termine dei chiarimenti trovato in 38 su 96 analizzate; canale: piattaforma 32, PEC 0, non indicato 64. Costo LLM 13,05 $.
 - **Backtesting dal 1/1/2026** (#17, `docs/backtest.md`, `strumenti/backtest.py`): 1518 gare di software, 1080 richieste simulate a 544 enti (margine 10 giorni), problemi analitici nel rapporto.
+- **Cruscotto di misurazione** (#19, `docs/cruscotto.md`, `strumenti/misurazione.py --demo`): 17 indicatori (risultato 5, misurazione 6, efficienza 6) in `dati/misurazione/indicatori.json`, nel formato dei KPI di Accesso Civico Online e calcolati con il codice di ACO (`aco.risposte.kpi.calcola`, dal suo ambiente). Oggi **dimostrazione**: 180 richieste finte (155 inviate, enti «Ente di prova n», seme fisso) in `dati/misurazione/demo/`. Pulsanti «Suggerisci indicatori» (chat Telegram) e «Aggiungi un indicatore all'analisi» (issue GitHub con etichetta `indicatori`). Mancano i dati veri dall'istantanea di ACO (dopo #4, #8).
 - **SEO e GEO** (#18): JSON-LD (WebSite, Organization, Project, WebPage con `dateModified`, BreadcrumbList, `Dataset` per gare e backtesting, `FAQPage` in «Come funziona»), sitemap con `last_modified_at`, robots.txt con motori e crawler AI, `llms.txt` + `llms-full.txt` (`strumenti/llms_full.py`), IndexNow (`strumenti/indexnow.py`, chiave in `docs/_config.yml`), meta di verifica pronti in `_config.yml` (`verifica:`). Mancano le console: vedi «Da fare per Fabio».
 - Contesto `preferiamo-software-libero` nel registro dell'Osservatorio (`data/registro/contesti.json`, commit 982edab di quel repository): voci nel registro e in @osservatoriops.
 - Regole (`AGENTS.md`), decisioni (`DECISIONI.md`), brief privato (`BRIEF.md`, escluso da git).
@@ -37,7 +38,7 @@ Aggiornato al 14/12/2026. Passi che richiedono il tuo account; il resto lo fa Cl
 
 - Immagine della descrizione del bot: solo da BotFather (`docs/brand/png/telegram-bot-descrizione.png`).
 - Schema giuridico e procura (#4, legali), capofila e associazioni (#5), criteri di adesione (#6).
-- Pipeline: gare aperte dall'Osservatorio (#7), tipo di pratica «richiesta di chiarimenti» in Accesso Civico Online (#8), categorie comuni (#9), equivalenti (#10), seguito (#11), cruscotto (#12).
+- Pipeline: gare aperte dall'Osservatorio (#7), tipo di pratica «richiesta di chiarimenti» in Accesso Civico Online (#8), categorie comuni (#9), equivalenti (#10), seguito (#11), cruscotto (#12), misurazione (#19).
 
 ## Prossimo passo
 

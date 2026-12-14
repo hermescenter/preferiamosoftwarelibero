@@ -114,3 +114,19 @@ td.q.umano{outline:2px solid var(--vc);outline-offset:-2px}
 /* gare aperte e backtesting (#16, #17) */
 .vc-barra{display:inline-block;height:.8rem;background:var(--vc);border-radius:2px;min-width:2px}
 #gare details summary{cursor:pointer;color:var(--vc-notte)}#gare details[open] summary{font-weight:600}#gare td{vertical-align:top}#gare blockquote{margin:.2rem 0 .4rem;padding:.3rem .6rem}
+
+/* cruscotto di misurazione (#19) */
+.vc-demo{border-left-width:8px}
+.vc-azioni{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:1.2rem 0}.vc-azioni .btn{font-weight:700}.vc-azioni-t{font-size:.85rem;color:#5c6f82;flex-basis:100%}
+.vc-kpi h3{font-size:1.05rem;margin-bottom:.3rem;display:inline-block;border-bottom:1px dotted currentColor}
+.vc-kpi-v{font-size:2rem;font-weight:700;color:var(--vc-notte);line-height:1.1;margin:.2rem 0 .4rem}.vc-n{font-size:.85rem;font-weight:400;color:#5c6f82}
+.vc-kpi-d{font-size:.85rem;color:#33475b}
+.vc-testo table.vc-barre{display:table;width:100%;font-size:.8rem;margin:.6rem 0 0}.vc-barre caption{caption-side:top;color:#5c6f82;padding:0 0 .2rem;font-size:.8rem}
+.vc-testo .vc-barre th,.vc-testo .vc-barre td{border:0;background:none;padding:.12rem .3rem;font-weight:400}.vc-barre th{width:42%;line-height:1.2}.vc-bv{white-space:nowrap;text-align:right;width:4.5rem;font-variant-numeric:tabular-nums}
+.vc-bb{width:auto}.vc-barre .vc-barra{display:block;height:.7rem}.vc-barre tr:hover th,.vc-barre tr:hover td{background:#f5f7fa}
+.vc-vista{font-size:.8rem;color:#5c6f82;margin:.6rem 0 .2rem}
+.vc-colonne{display:flex;align-items:flex-end;gap:3px;height:8rem;border-bottom:1px solid #8c9aa8;padding-top:1rem}
+.vc-col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;position:relative}
+.vc-col-b{display:block;width:100%;max-width:1.6rem;background:var(--vc);border-radius:3px 3px 0 0}.vc-col:hover .vc-col-b{background:var(--vc-scuro)}
+.vc-col-v{font-size:.7rem;color:#33475b}.vc-col-l{position:absolute;bottom:-1.2rem;font-size:.7rem;color:#5c6f82}
+.vc-kpi .vc-colonne{margin-bottom:1.4rem}

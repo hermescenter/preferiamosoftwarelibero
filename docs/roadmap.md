@@ -26,6 +26,7 @@ Stato al **14/12/2026**. Ogni voce ha un ticket su GitHub; ogni versione è una 
 - Soluzioni equivalenti libere e in riuso per ogni gara ([#10]({{ site.repo }}/issues/10)) {:.da}
 - Seguito delle richieste: risposte, pubblicazione, esiti ([#11]({{ site.repo }}/issues/11)) {:.da}
 - Cruscotto pubblico ([#12]({{ site.repo }}/issues/12)) {:.da}
+- Cruscotto di misurazione: indicatori definiti, dimostrazione con dati finti ([#19]({{ site.repo }}/issues/19)) {:.corso}
 - Comunicazione integrata: registro dell'Osservatorio, Telegram, GitHub ([#13]({{ site.repo }}/issues/13)) {:.corso}
 - Dashboard delle gare aperte: pagina del bando, chiarimenti, documenti, prompt LLM ([#16]({{ site.repo }}/issues/16)) {:.corso}
 - Backtesting dal 1/1/2026: richieste simulate e problemi di analisi ([#17]({{ site.repo }}/issues/17)) {:.fatto}

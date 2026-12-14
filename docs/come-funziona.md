@@ -31,7 +31,7 @@ Stato al **14/12/2026**: progetto in avvio. **Nessuna richiesta è stata inviata
 4. **Richiesta di chiarimenti.** L'associazione capofila, con la procura delle imprese aderenti, invia all'ente una richiesta di chiarimenti nei termini e nei modi previsti dalla gara: chiede se sono ammesse offerte di soluzioni funzionalmente equivalenti libere o in riuso e, se il bando indica un marchio o un prodotto, se vale «o equivalente». Il testo lo definiscono i legali ([#4]({{ site.repo }}/issues/4)).
 5. **Invio e ricevute.** Gli invii via PEC passano da [Accesso Civico Online](https://accessociviconline.it/), che gestisce già campagne, ricevute, termini e solleciti. Se la gara accetta i chiarimenti solo sulla piattaforma telematica, si usa la piattaforma ([#8]({{ site.repo }}/issues/8)).
 6. **Seguito.** Controlliamo la risposta, la sua pubblicazione nella pagina della gara (le risposte ai chiarimenti servono a tutti i partecipanti) e l'esito della gara. Le risposte si leggono con un LLM e si controllano a campione ([#11]({{ site.repo }}/issues/11)).
-7. **Cruscotto pubblico.** Ogni richiesta e il suo stato sono nel [cruscotto](cruscotto.html), con i dati scaricabili ([#12]({{ site.repo }}/issues/12)).
+7. **Cruscotto pubblico.** Ogni richiesta e il suo stato sono nel [cruscotto](cruscotto.html), con i dati scaricabili ([#12]({{ site.repo }}/issues/12)), insieme agli indicatori di risultato, misurazione ed efficienza ([#19]({{ site.repo }}/issues/19); oggi in dimostrazione con dati finti).
 
 ## Regole
 
