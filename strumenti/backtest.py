@@ -227,9 +227,22 @@ def scrivi_pagina(R):
               f"Gli altri esiti: " + ", ".join(f"{k} {n}" for k, n in err.most_common()) + ". Per il seguito (#11) la pagina va salvata quando la gara è aperta.\n")
     esempi = "\n".join(f"  - {e}" for e in Q["esempi_segnale_testo"])
     fw = Q["finestra_tutte_le_gare"]
+    RAW = "https://raw.githubusercontent.com/hermescenter/preferiamosoftwarelibero/main/"
+    dataset = {"@context": "https://schema.org", "@type": "Dataset", "@id": "https://preferiamosoftwarelibero.it/backtest.html#dataset",
+               "name": "Backtesting 2026 delle richieste di chiarimento nelle gare di software",
+               "description": f"Simulazione giorno per giorno, dal {R['periodo'][0]} al {R['periodo'][1]}, delle richieste di chiarimento che Preferiamo Software Libero avrebbe inviato nelle gare di software pubblicate nella PVL di ANAC: {S['principale']['richieste']} richieste a {S['principale']['enti']} enti nello scenario principale, scenari e problemi di analisi.",
+               "url": "https://preferiamosoftwarelibero.it/backtest.html", "inLanguage": "it", "isAccessibleForFree": True,
+               "license": "https://creativecommons.org/licenses/by-sa/4.0/", "dateModified": R["generato"][:10],
+               "temporalCoverage": f"{R['periodo'][0]}/{R['periodo'][1]}", "spatialCoverage": {"@type": "Place", "name": "Italia"},
+               "creator": {"@type": "Organization", "name": "Hermes Center", "url": "https://hermescenter.org/"},
+               "isBasedOn": "https://pubblicitalegale.anticorruzione.it/", "measurementTechnique": "simulazione (backtesting) con regole dichiarate",
+               "keywords": ["backtesting", "gare d'appalto", "software", "richiesta di chiarimenti", "software libero", "pubblica amministrazione"],
+               "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": RAW + "dati/backtest/richieste.csv"},
+                                {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": RAW + "dati/backtest/riepilogo.json"}]}
     testo = f"""---
 title: Backtesting 2026
 description: "Se Preferiamo Software Libero fosse partito il 1° gennaio 2026: quante richieste di chiarimento avrebbe mandato, a quali enti, e quali problemi di analisi avrebbe incontrato. Simulazione sui dati PVL di ANAC, nessun invio."
+last_modified_at: {R['generato'][:10]}
 ---
 
 # Backtesting: se fossimo partiti il 1° gennaio 2026
@@ -306,6 +319,8 @@ Il tipo di ente è ricavato dal nome con regole semplici e serve solo come ordin
 - **Centrali di committenza.** {num(Q['centrali_di_committenza'])} gare sono bandite da centrali di committenza e soggetti aggregatori, per conto di molti enti. Le loro gare riguardano molti enti insieme: sono un caso a sé, da studiare con la versione 0.3 (convenzioni e accordi quadro, [#15]({{{{ site.repo }}}}/issues/15)).
 - **CPV.** La PVL dà il CPV solo come testo. Il codice si ricava dal dataset ANAC «cig»: le gare con un'etichetta non riconosciuta sono {num(Q['cpv_non_mappato'])}.
 {lk}- **Giorni di pubblicazione.** Nella PVL il sabato e la domenica non risultano avvisi pubblicati: il giro del lunedì legge quelli del venerdì.
+
+<script type="application/ld+json">{json.dumps(dataset, ensure_ascii=False)}</script>
 
 ## Che cosa ci dice
 

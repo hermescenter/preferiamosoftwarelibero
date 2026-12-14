@@ -1,6 +1,7 @@
 ---
 title: Chi siamo
 description: "Chi promuove Preferiamo Software Libero: un'associazione capofila, associazioni a sostegno e imprese del software libero. Licenze di codice, testi e dati."
+last_modified_at: 2026-12-14
 ---
 
 # Chi siamo

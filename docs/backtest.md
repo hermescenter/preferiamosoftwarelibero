@@ -1,6 +1,7 @@
 ---
 title: Backtesting 2026
 description: "Se Preferiamo Software Libero fosse partito il 1° gennaio 2026: quante richieste di chiarimento avrebbe mandato, a quali enti, e quali problemi di analisi avrebbe incontrato. Simulazione sui dati PVL di ANAC, nessun invio."
+last_modified_at: 2026-12-14
 ---
 
 # Backtesting: se fossimo partiti il 1° gennaio 2026
@@ -138,6 +139,8 @@ Il tipo di ente è ricavato dal nome con regole semplici e serve solo come ordin
 - **CPV.** La PVL dà il CPV solo come testo. Il codice si ricava dal dataset ANAC «cig»: le gare con un'etichetta non riconosciuta sono 1.
 - **Pagine delle gare chiuse** (campione casuale di 60 gare con termine scaduto da più di 30 giorni): 25 si aprono ancora con i documenti (41,7 %); in 7 (11,7 %) si vedono risposte ai quesiti pubblicate. Gli altri esiti: pagina generica 11, pagina senza documenti 11, login richiesto 6, errore HTTP 4, non raggiungibile (SSLError) 1, non raggiungibile (ConnectTimeout) 1, non raggiungibile (ReadTimeout) 1. Per il seguito (#11) la pagina va salvata quando la gara è aperta.
 - **Giorni di pubblicazione.** Nella PVL il sabato e la domenica non risultano avvisi pubblicati: il giro del lunedì legge quelli del venerdì.
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "@id": "https://preferiamosoftwarelibero.it/backtest.html#dataset", "name": "Backtesting 2026 delle richieste di chiarimento nelle gare di software", "description": "Simulazione giorno per giorno, dal 2026-01-01 al 2026-12-13, delle richieste di chiarimento che Preferiamo Software Libero avrebbe inviato nelle gare di software pubblicate nella PVL di ANAC: 1080 richieste a 544 enti nello scenario principale, scenari e problemi di analisi.", "url": "https://preferiamosoftwarelibero.it/backtest.html", "inLanguage": "it", "isAccessibleForFree": true, "license": "https://creativecommons.org/licenses/by-sa/4.0/", "dateModified": "2026-12-14", "temporalCoverage": "2026-01-01/2026-12-13", "spatialCoverage": {"@type": "Place", "name": "Italia"}, "creator": {"@type": "Organization", "name": "Hermes Center", "url": "https://hermescenter.org/"}, "isBasedOn": "https://pubblicitalegale.anticorruzione.it/", "measurementTechnique": "simulazione (backtesting) con regole dichiarate", "keywords": ["backtesting", "gare d'appalto", "software", "richiesta di chiarimenti", "software libero", "pubblica amministrazione"], "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/hermescenter/preferiamosoftwarelibero/main/dati/backtest/richieste.csv"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://raw.githubusercontent.com/hermescenter/preferiamosoftwarelibero/main/dati/backtest/riepilogo.json"}]}</script>
 
 ## Che cosa ci dice
 

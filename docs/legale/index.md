@@ -1,6 +1,7 @@
 ---
 title: Schema giuridico
 description: "Schema giuridico di Preferiamo Software Libero: richiesta di chiarimenti nelle gare di software, procura delle imprese all'associazione capofila, domande aperte per i legali."
+last_modified_at: 2026-12-14
 ---
 
 # Schema giuridico

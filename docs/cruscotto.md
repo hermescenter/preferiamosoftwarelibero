@@ -1,6 +1,7 @@
 ---
 title: Cruscotto delle richieste
 description: "Tutte le richieste di chiarimento inviate da Preferiamo Software Libero agli enti pubblici, con lo stato, la risposta, la pubblicazione e l'esito della gara."
+last_modified_at: 2026-12-14
 ---
 
 # Cruscotto delle richieste

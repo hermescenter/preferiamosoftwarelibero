@@ -1,6 +1,7 @@
 ---
 title: Roadmap
 description: "Versioni e passi di Preferiamo Software Libero: 0.1 richieste di chiarimento nelle gare aperte, 0.2 affidamenti diretti, 0.3 convenzioni e accordi quadro."
+last_modified_at: 2026-12-14
 ---
 
 # Roadmap
@@ -28,6 +29,7 @@ Stato al **14/12/2026**. Ogni voce ha un ticket su GitHub; ogni versione è una 
 - Comunicazione integrata: registro dell'Osservatorio, Telegram, GitHub ([#13]({{ site.repo }}/issues/13)) {:.corso}
 - Dashboard delle gare aperte: pagina del bando, chiarimenti, documenti, prompt LLM ([#16]({{ site.repo }}/issues/16)) {:.corso}
 - Backtesting dal 1/1/2026: richieste simulate e problemi di analisi ([#17]({{ site.repo }}/issues/17)) {:.fatto}
+- SEO e GEO: dati strutturati, sitemap, IndexNow, `llms.txt`, registrazione su Google, Bing e altri motori ([#18]({{ site.repo }}/issues/18)) {:.corso}
 
 </div>
 

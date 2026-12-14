@@ -1,6 +1,22 @@
 ---
 title: Come funziona
 description: "Il processo di Preferiamo Software Libero: gare aperte di software, soluzioni equivalenti libere e in riuso, richieste di chiarimento per conto delle imprese aderenti, seguito delle risposte e cruscotto pubblico."
+last_modified_at: 2026-12-14
+faq:
+  - d: "Che cos'è Preferiamo Software Libero?"
+    r: "Un'iniziativa aperta di associazioni e imprese del software libero. Un'associazione capofila, con la procura delle imprese aderenti, chiede alle pubbliche amministrazioni, gara per gara, se si possono offrire soluzioni funzionalmente equivalenti libere o in riuso. Nessuna richiesta è stata ancora inviata: prima serve lo schema giuridico definito dai legali."
+  - d: "Che cosa dice la legge sull'acquisto di software nella PA?"
+    r: "L'art. 68 del Codice dell'amministrazione digitale (d.lgs. 82/2005) chiede alla PA, prima di acquistare software, una valutazione comparativa fra riuso, software libero, software proprietario e combinazioni; il software proprietario si sceglie solo se le altre soluzioni non sono possibili, con motivazione. Testo su [Normattiva](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82~art68)."
+  - d: "Che cos'è una richiesta di chiarimenti in una gara?"
+    r: "È la domanda che un operatore economico può fare alla stazione appaltante mentre la gara è aperta, entro il termine fissato nei documenti di gara. Nelle gare aperte di oggi il termine e il canale (di solito la piattaforma telematica) sono nella [dashboard delle gare](gare/). Il fondamento normativo e il testo della richiesta li definiscono i legali [da verificare, #4]."
+  - d: "Si vuole escludere qualche fornitore o prodotto?"
+    r: "No. La richiesta chiede di poter offrire soluzioni equivalenti, non di escludere nessuno; se il bando indica un marchio o un prodotto, chiede se vale «o equivalente», come prevede il codice dei contratti pubblici (d.lgs. 36/2023, art. 79 e allegato II.5)."
+  - d: "Quante richieste partirebbero?"
+    r: "Secondo il [backtesting](backtest.html) sui dati della Pubblicità a valore legale di ANAC, dal 1° gennaio al 13 dicembre 2026 ci sono state 1.518 gare di software: con le regole di oggi sarebbero partite circa 1.080 richieste a 544 enti, con un termine dei chiarimenti stimato a 10 giorni dalla scadenza delle offerte."
+  - d: "Chi può aderire?"
+    r: "Le imprese la cui attività principale, verificabile, è il software libero, e le associazioni che sostengono l'iniziativa. I criteri di adesione sono in discussione ([#6](https://github.com/hermescenter/preferiamosoftwarelibero/issues/6)); intanto si può scrivere dalla pagina [Aderisci](aderisci.html) o nel gruppo Telegram."
+  - d: "Da dove vengono i dati e con che licenza?"
+    r: "Le gare vengono dalla Pubblicità a valore legale di ANAC tramite l'[Osservatorio nazionale sulla sovranità digitale](https://osservatorio.mxmap.it/); pagine e documenti di gara dalle piattaforme delle stazioni appaltanti. Codice AGPL-3.0, testi e dati del progetto CC BY-SA 4.0, tutto su [GitHub](https://github.com/hermescenter/preferiamosoftwarelibero)."
 ---
 
 # Come funziona
@@ -24,6 +40,8 @@ Stato al **14/12/2026**: progetto in avvio. **Nessuna richiesta è stata inviata
 - **Approvazione umana** di ogni campagna prima degli invii.
 - **Trasparenza**: richieste, risposte ed esiti sono pubblici; i dati personali no.
 - **Neutralità**: la richiesta chiede di poter offrire soluzioni equivalenti, non di escludere nessuno.
+
+{% include faq.html %}
 
 ## Versioni successive
 

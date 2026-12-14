@@ -1,6 +1,7 @@
 ---
 title: Kit di identità
 description: "Logo, avatar per il canale e il bot Telegram, copertine social, colori, caratteri e testi pronti di Preferiamo Software Libero."
+last_modified_at: 2026-12-14
 ---
 
 # Kit di identità

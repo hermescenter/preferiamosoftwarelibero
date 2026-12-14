@@ -1,6 +1,7 @@
 ---
 title: Aderisci
 description: "Come aderire a Preferiamo Software Libero: imprese la cui attività principale è il software libero, associazioni che sostengono l'iniziativa, segnalazioni di gare."
+last_modified_at: 2026-12-14
 ---
 
 # Aderisci

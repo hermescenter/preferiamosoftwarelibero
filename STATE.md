@@ -10,12 +10,28 @@ Aggiornato al **14/12/2026** (pomeriggio).
 - Gruppo Telegram **Preferiamo Software Libero** (creato da Fabio, gruppo semplice `-5373778355`, in `env`): titolo, descrizione, foto, link d'invito <https://t.me/+SdcTp7CGa_FmOGY0> (nel sito) e messaggio fissato impostati dal bot (#2). Se il gruppo diventa supergruppo l'id cambia: rifare `telegram.py chats`.
 - **Dashboard delle gare aperte** (#16, `docs/gare/`): `strumenti/arricchisci.py` (pagina del bando, piattaforma, chiarimenti, documenti; pagine e documenti in `lavoro/gare/`), `prompt/estrazione-gara.md` 0.1 + `strumenti/estrai_llm.py` (Claude Code headless, citazioni controllate), `strumenti/dashboard.py`. Al 14/12/2026 su 100 gare: 51 con pagina e documenti, 17 con login, 21 con link generico o senza documenti, 11 errori; termine dei chiarimenti trovato in 38 su 96 analizzate; canale: piattaforma 32, PEC 0, non indicato 64. Costo LLM 13,05 $.
 - **Backtesting dal 1/1/2026** (#17, `docs/backtest.md`, `strumenti/backtest.py`): 1518 gare di software, 1080 richieste simulate a 544 enti (margine 10 giorni), problemi analitici nel rapporto.
+- **SEO e GEO** (#18): JSON-LD (WebSite, Organization, Project, WebPage con `dateModified`, BreadcrumbList, `Dataset` per gare e backtesting, `FAQPage` in «Come funziona»), sitemap con `last_modified_at`, robots.txt con motori e crawler AI, `llms.txt` + `llms-full.txt` (`strumenti/llms_full.py`), IndexNow (`strumenti/indexnow.py`, chiave in `docs/_config.yml`), meta di verifica pronti in `_config.yml` (`verifica:`). Mancano le console: vedi «Da fare per Fabio».
 - Contesto `preferiamo-software-libero` nel registro dell'Osservatorio (`data/registro/contesti.json`, commit 982edab di quel repository): voci nel registro e in @osservatoriops.
 - Regole (`AGENTS.md`), decisioni (`DECISIONI.md`), brief privato (`BRIEF.md`, escluso da git).
 - Sito Jekyll in `docs/` su GitHub Pages: home, Come funziona, Aderisci, Cruscotto (vuoto), Roadmap, Schema giuridico, Fonti e norme, Chi siamo, Comunità, Kit di identità, `llms.txt`. Struttura, stile e controllo `strumenti/controlla_sito.py` presi da Valutazione Comparativa.
 - Kit di identità (`docs/brand/genera.py`): fumetto con `</>` e bollino con la spunta, verde `#007A52`.
 - Testi per Telegram: `comunicazione/telegram-messaggio-fissato.html` e `docs/brand/index.md`.
 - Sessione di lavoro `preferiamo-software-libero` nel registro `~/claude-hub/projects.tsv` (finestra tmux della sessione `claude`, Claude Code con controllo remoto: si apre dall'app Claude e da Moshi).
+
+## Da fare per Fabio
+
+Aggiornato al 14/12/2026. Passi che richiedono il tuo account; il resto lo fa Claude.
+
+**Motori di ricerca (#18).** Il sito è pronto: JSON-LD, sitemap con date, robots.txt, `llms.txt` e `llms-full.txt`, IndexNow attivo. Per ogni console: aggiungi il sito, scegli la verifica via **record DNS TXT**, incolla a Claude il codice. Claude aggiunge il record su Internet.bs (`domains.py dns-add preferiamosoftwarelibero.it preferiamosoftwarelibero.it TXT "<codice>"`), poi tu premi «Verifica» e invii la sitemap `https://preferiamosoftwarelibero.it/sitemap.xml`.
+1. **Google Search Console** (search.google.com/search-console): proprietà **Dominio** `preferiamosoftwarelibero.it` → codice `google-site-verification=…` → sitemap.
+2. **Bing Webmaster Tools** (bing.com/webmasters): «Importa da Google Search Console» (nessun codice da mettere), oppure aggiungi il sito e passa a Claude il codice del meta tag `msvalidate.01` (va in `docs/_config.yml`). IndexNow è già attivo.
+3. **Yandex Webmaster** (webmaster.yandex.com): verifica DNS, codice `yandex-verification: …` → sitemap.
+4. **Seznam Webmaster** (search.seznam.cz/webmaster), facoltativo: verifica con meta tag `seznam-wmt` (codice a Claude, va in `docs/_config.yml`).
+5. Facoltativi: Naver Search Advisor, Baidu (poco utili per un sito in italiano).
+
+**Telegram (#2).** Immagine della descrizione del bot da BotFather (Edit Description Picture): `docs/brand/png/telegram-bot-descrizione.png`.
+
+**Progetto.** Legali per schema della richiesta e procura (#4, A-04); capofila e associazioni (#5, A-03); criteri di adesione (#6, A-05).
 
 ## Manca (0.1)
 

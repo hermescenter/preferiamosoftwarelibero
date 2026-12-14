@@ -6,6 +6,8 @@ permalink: /llms.txt
 
 > Iniziativa aperta: imprese del software libero, rappresentate da un'associazione capofila con procura, chiedono alle pubbliche amministrazioni italiane, nelle gare di software aperte, di poter offrire soluzioni funzionalmente equivalenti libere o in riuso (art. 68 e 69 CAD). Richieste automatiche con controllo umano, seguito delle risposte, cruscotto pubblico. Stato al 14/12/2026: in avvio, nessuna richiesta inviata.
 
+Testo completo di tutte le pagine in un file solo: [llms-full.txt]({{ '/llms-full.txt' | absolute_url }}).
+
 ## Pagine
 
 - [Home]({{ '/' | absolute_url }}): missione, processo, versioni, progetti collegati

@@ -1,6 +1,7 @@
 ---
 title: Comunità
 description: "Dove si parla di Preferiamo Software Libero: gruppo Telegram, GitHub, registro delle attività dell'Osservatorio nazionale sulla sovranità digitale."
+last_modified_at: 2026-12-14
 ---
 
 # Comunità

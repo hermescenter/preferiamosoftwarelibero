@@ -1,0 +1,693 @@
+# Preferiamo Software Libero — testo completo del sito
+
+Generato il 2026-12-14 da strumenti/llms_full.py. Indice: https://preferiamosoftwarelibero.it/llms.txt · Licenza dei testi: CC BY-SA 4.0.
+
+
+---
+
+## Home
+
+Fonte: https://preferiamosoftwarelibero.it/
+
+Iniziativa aperta · in avvio, dicembre 2026
+Software libero e riuso negli acquisti delle PA: la regola, non l'eccezione
+Quando una pubblica amministrazione compra software, la legge le chiede di preferire il riuso e il software libero, salvo eccezioni motivate (art. 68 del Codice dell'amministrazione digitale). Le imprese che offrono software libero lo ricordano agli enti, gara per gara, con una domanda semplice:
+possiamo offrire una soluzione equivalente libera o in riuso?
+Come funziona
+Aderisci come impresa
+Perché
+Molti bandi per il software descrivono un prodotto preciso invece di un bisogno, o non considerano le soluzioni libere e in riuso. Così le imprese del software libero spesso non possono partecipare e l'ente non vede alternative che la legge gli chiede di valutare per prime. Vogliamo
+creare consapevolezza negli enti
+e
+aprire il mercato
+alle soluzioni libere equivalenti, in modo trasparente e misurabile.
+Come funziona
+Un processo automatico, con un controllo umano prima di ogni invio. Dettagli nella pagina
+Come funziona
+.
+1. Troviamo le gare
+Ogni giorno le gare aperte per l'acquisto di software, dai dati dell'Osservatorio nazionale sulla sovranità digitale (ANAC e piattaforme).
+2. Cerchiamo gli equivalenti
+Per ogni gara, le soluzioni libere o in riuso della stessa categoria (Developers Italia, cataloghi europei) e le imprese aderenti che le offrono.
+3. Chiediamo un chiarimento
+L'associazione capofila, con la procura delle imprese, invia all'ente una richiesta di chiarimenti: è ammessa un'offerta equivalente libera o in riuso?
+4. Misuriamo le risposte
+Seguiamo ogni richiesta: risposta, pubblicazione sulla pagina della gara, esito. Tutto in un
+cruscotto pubblico
+.
+Tre versioni
+Si parte dalle gare aperte, dove la legge prevede già le richieste di chiarimento. Piano completo nella
+roadmap
+.
+0.1
+Gare aperte
+Richieste di chiarimento nelle procedure di gara pubblicate, prima della scadenza delle offerte.
+in avvio
+0.2
+Affidamenti diretti
+Se e come intervenire quando non c'è una gara: da studiare con i legali.
+da studiare
+0.3
+Convenzioni e accordi quadro
+Se e come intervenire negli acquisti tramite convenzioni e accordi quadro: da studiare con i legali.
+da studiare
+Chi partecipa
+Un'
+associazione capofila
+riceve la procura delle imprese e invia le richieste in loro nome e per loro conto; altre associazioni sostengono l'iniziativa. Possono aderire le imprese la cui
+attività principale è il software libero
+(sviluppo, supporto, servizi), in modo verificabile. Nomi e adesioni sono pubblicati solo dopo conferma scritta.
+Lo schema giuridico della richiesta e della procura è in preparazione con avvocati esperti di software libero:
+Schema giuridico
+.
+Nessuna richiesta è stata ancora inviata
+(14/12/2026).
+La tua impresa offre software libero?
+Dicci quali soluzioni offri e in quali categorie: le useremo per abbinare le gare.
+Aderisci
+Apri un ticket
+Progetti collegati
+Non riscriviamo quello che esiste già: usiamo dati e programmi di progetti aperti.
+Osservatorio nazionale sulla sovranità digitale
+: spesa ICT delle PA, gare e affidamenti dai dati ANAC.
+Valutazione Comparativa
+: documenti e requisiti della valutazione comparativa del software (art. 68 CAD), categorie di software.
+EU Reuse Software Catalogue
+: software pubblico riusabile e libero nei cataloghi europei, nazionali e locali.
+Accesso Civico Online
+: invio via PEC in campagne, termini, solleciti e analisi delle risposte.
+
+---
+
+## Come funziona
+
+Fonte: https://preferiamosoftwarelibero.it/come-funziona.html
+
+# Come funziona
+
+Stato al **14/12/2026**: progetto in avvio. **Nessuna richiesta è stata inviata.** Le prime partiranno solo dopo l'approvazione dello [schema giuridico](legale/) e della prima campagna.
+
+## Il processo della versione 0.1
+
+1. **Gare aperte di software.** Ogni giorno prendiamo dai dati dell'[Osservatorio nazionale sulla sovranità digitale](https://osservatorio.mxmap.it/) le procedure di gara pubblicate per acquistare software, con il termine per le offerte non ancora scaduto: CIG, ente, oggetto, importo, scadenza, link ai documenti di gara ([#7](https://github.com/hermescenter/preferiamosoftwarelibero/issues/7)). La fonte è la Pubblicità a valore legale di ANAC; al 14/12/2026 i lotti di software con il termine aperto sono 122 ([dati](https://github.com/hermescenter/preferiamosoftwarelibero/tree/main/dati/gare)).
+2. **Categoria e soluzioni equivalenti.** Assegniamo una categoria di software con la stessa tassonomia di [Valutazione Comparativa](https://valutazionecomparativa.it/) e dell'[EU Reuse Software Catalogue](https://hermescenter.github.io/eu-reuse-software-catalogue/) ([#9](https://github.com/hermescenter/preferiamosoftwarelibero/issues/9)). Cerchiamo le soluzioni libere o in riuso della stessa categoria e le imprese aderenti che le offrono ([#10](https://github.com/hermescenter/preferiamosoftwarelibero/issues/10)).
+3. **Controllo umano.** Una persona controlla la gara, la categoria e le soluzioni proposte. Se la richiesta non ha senso (per esempio il bando chiede già funzioni e non un prodotto e ammette soluzioni libere), non si invia.
+4. **Richiesta di chiarimenti.** L'associazione capofila, con la procura delle imprese aderenti, invia all'ente una richiesta di chiarimenti nei termini e nei modi previsti dalla gara: chiede se sono ammesse offerte di soluzioni funzionalmente equivalenti libere o in riuso e, se il bando indica un marchio o un prodotto, se vale «o equivalente». Il testo lo definiscono i legali ([#4](https://github.com/hermescenter/preferiamosoftwarelibero/issues/4)).
+5. **Invio e ricevute.** Gli invii via PEC passano da [Accesso Civico Online](https://accessociviconline.it/), che gestisce già campagne, ricevute, termini e solleciti. Se la gara accetta i chiarimenti solo sulla piattaforma telematica, si usa la piattaforma ([#8](https://github.com/hermescenter/preferiamosoftwarelibero/issues/8)).
+6. **Seguito.** Controlliamo la risposta, la sua pubblicazione nella pagina della gara (le risposte ai chiarimenti servono a tutti i partecipanti) e l'esito della gara. Le risposte si leggono con un LLM e si controllano a campione ([#11](https://github.com/hermescenter/preferiamosoftwarelibero/issues/11)).
+7. **Cruscotto pubblico.** Ogni richiesta e il suo stato sono nel [cruscotto](cruscotto.html), con i dati scaricabili ([#12](https://github.com/hermescenter/preferiamosoftwarelibero/issues/12)).
+
+## Regole
+
+- **Una richiesta per gara**, breve, chiara, in tono collaborativo. Nessuna richiesta a gara chiusa.
+- **Solo fatti verificabili**: nessuna affermazione su prodotti o enti che non abbia una fonte.
+- **Approvazione umana** di ogni campagna prima degli invii.
+- **Trasparenza**: richieste, risposte ed esiti sono pubblici; i dati personali no.
+- **Neutralità**: la richiesta chiede di poter offrire soluzioni equivalenti, non di escludere nessuno.
+
+
+
+## Versioni successive
+
+- **0.2 · Affidamenti diretti** ([#14](https://github.com/hermescenter/preferiamosoftwarelibero/issues/14)): non c'è una gara e quindi non c'è una richiesta di chiarimenti. Da studiare con i legali: per esempio segnalazioni a partire dalla programmazione degli acquisti, o la richiesta della valutazione comparativa con Valutazione Comparativa e Accesso Civico Online.
+- **0.3 · Convenzioni e accordi quadro** ([#15](https://github.com/hermescenter/preferiamosoftwarelibero/issues/15)): da studiare con i legali.
+
+## Componenti e riuso del codice
+
+Non duplichiamo codice: ogni pezzo vive nel progetto che lo sa fare meglio, e qui c'è solo il collegamento.
+
+| che cosa | da dove | come |
+|---|---|---|
+| gare aperte, CIG, enti, importi | Osservatorio nazionale sulla sovranità digitale (spesa ICT, ANAC) | lettura dei suoi dati aperti |
+| categorie di software | Valutazione Comparativa, EU Reuse Software Catalogue | una tavola di corrispondenza comune |
+| soluzioni libere e in riuso | catalogo Developers Italia, EU Reuse Software Catalogue | lettura dei cataloghi |
+| invio PEC, ricevute, termini, solleciti, analisi LLM delle risposte | Accesso Civico Online | campagna creata via API, con un nuovo tipo di pratica «richiesta di chiarimenti» |
+| registro delle attività e Telegram | registro dell'Osservatorio | contesto `preferiamo-software-libero` ([#13](https://github.com/hermescenter/preferiamosoftwarelibero/issues/13)) |
+
+---
+
+## Aderisci
+
+Fonte: https://preferiamosoftwarelibero.it/aderisci.html
+
+# Aderisci
+
+Stato al **14/12/2026**: raccogliamo le manifestazioni di interesse. Le adesioni diventano operative quando lo [schema giuridico](legale/) e il modello di procura sono pronti.
+
+## Imprese del software libero
+
+Può aderire ogni operatore economico la cui **offerta principale** è il software libero: sviluppo, personalizzazione, supporto, formazione, servizi gestiti su software libero. Lo verifichiamo con criteri pubblici, in preparazione ([#6](https://github.com/hermescenter/preferiamosoftwarelibero/issues/6)), per esempio:
+
+- codice pubblicato con una licenza libera riconosciuta (OSI o FSF);
+- soluzioni presenti nel [catalogo di Developers Italia](https://developers.italia.it/it/software) o in cataloghi europei di riuso;
+- quota rilevante dell'attività legata al software libero, dichiarata e verificabile.
+
+Partiamo dalle imprese che hanno partecipato agli Stati generali dell'open source di Bolzano e al progetto Fork the Future, ma **l'iniziativa è aperta a tutte** quelle che rispettano i criteri.
+
+Chi aderisce:
+
+1. indica le **categorie di software** e le soluzioni libere che offre (servono per abbinare le gare);
+2. firma una **procura** all'associazione capofila, che invia le richieste di chiarimento in suo nome e per suo conto;
+3. compare nell'elenco pubblico degli aderenti.
+
+**Per manifestare interesse:** apri un [ticket su GitHub](https://github.com/hermescenter/preferiamosoftwarelibero/issues/new?title=Adesione%20impresa:%20) con nome dell'impresa, sito, categorie di software e link al codice, oppure scrivi nel gruppo Telegram ([Comunità](comunita.html)).
+
+## Associazioni
+
+Associazioni, comunità del software libero, ordini professionali e università possono sostenere l'iniziativa. Pubblichiamo nomi e loghi solo con una conferma scritta ([#5](https://github.com/hermescenter/preferiamosoftwarelibero/issues/5)). Per proporvi: [ticket su GitHub](https://github.com/hermescenter/preferiamosoftwarelibero/issues/new?title=Sostegno%20associazione:%20).
+
+## Segnala una gara
+
+Hai visto una gara di software che non considera soluzioni libere o in riuso? [Segnalala](https://github.com/hermescenter/preferiamosoftwarelibero/issues/new?title=Gara:%20) con il CIG e il link ai documenti.
+
+---
+
+## Gare aperte
+
+Fonte: https://preferiamosoftwarelibero.it/gare/index.html
+
+Gare aperte di software
+Stato al
+14/12/2026
+:
+100 gare
+(122 lotti) con il termine per le offerte non ancora scaduto, per 1.667 milioni di euro di valore stimato. Fonte: Pubblicità a valore legale di ANAC (PVL), scaricata fino al 13/12/2026. La pagina si aggiorna ogni mattina; le gare già viste si ricontrollano ogni 3 giorni.
+Analisi, nessun invio.
+Questa pagina serve a preparare le richieste di chiarimento: nessuna richiesta è stata mandata agli enti. I dati estratti con l'LLM hanno sempre la citazione del documento; vanno controllati prima dell'uso.
+Backtesting dal 1/1/2026
+· ticket
+#16
+.
+In sintesi
+51%
+pagina del bando trovata, con documenti (51 su 100)
+48%
+documenti scaricati (48)
+54%
+chiarimenti citati o pubblicati nella pagina (54); risposte già pubblicate in 14
+40%
+termine dei chiarimenti trovato dall'LLM (38 su 96 gare analizzate)
+Come si chiedono i chiarimenti
+(estrazione LLM su 96 gare): non indicato 64, tramite la piattaforma 32.
+Dove si pubblicano le risposte
+: non indicato 62, pagina della gara sulla piattaforma 18, sezione comunicazioni 10, profilo del committente 3, altro 3.
+Prodotti di un produttore indicati
+nei documenti: 118, di cui 5 con «o equivalente». Citano software libero, riuso o art. 68 CAD: 6 gare.
+Lotti di software per CPV 48/72: 100; solo per parole dell'oggetto (da controllare): 22.
+Per piattaforma
+piattaforma
+gare
+pagina trovata
+documenti scaricati
+chiarimenti nella pagina
+termine chiarimenti (LLM)
+PortaleAppalti (Maggioli)
+20
+18
+18
+17
+16
+sito dell'ente o altra piattaforma
+20
+7
+5
+9
+2
+Jaggaer / BravoSolution
+15
+4
+4
+4
+3
+DigitalPA acquistitelematici
+10
+7
+7
+6
+6
+TuttoGare / Asmecomm
+9
+9
+8
+9
+9
+Traspare
+8
+3
+3
+3
+0
+MEPA / Acquisti in rete (Consip)
+7
+0
+0
+0
+0
+Sintel / ARIA (Lombardia)
+5
+0
+0
+3
+0
+Albofornitori.it
+3
+0
+0
+0
+0
+SATER / Intercent-ER
+1
+1
+1
+1
+1
+START (Toscana)
+1
+1
+1
+1
+0
+Consip
+1
+1
+1
+1
+1
+Elenco
+termine offerte
+ente
+oggetto
+importo
+pagina del bando
+chiarimenti
+termine chiarimenti
+canale
+Dati e metodo
+Dati:
+gare-aperte.csv
+,
+arricchimento.json
+,
+estrazioni.json
+(CC BY-SA 4.0; fonte PVL di ANAC [licenza dei dati di origine da verificare]).
+Gare
+: estratto giornaliero dei bandi PVL di
+analisi-spesa-ict
+(Osservatorio nazionale sulla sovranità digitale). La PVL non contiene i documenti: solo il link alla piattaforma.
+Pagina del bando, documenti, chiarimenti
+:
+arricchisci.py
+apre il link, riconosce la piattaforma, cerca risposte ai quesiti e sezioni dei chiarimenti, scarica i documenti principali (bando, disciplinare, capitolato, chiarimenti). Solo pagine pubbliche, una richiesta alla volta.
+Estrazione LLM
+: prompt e schema in
+prompt/estrazione-gara.md
+; ogni dato ha una citazione letterale, controllata in automatico contro i materiali.
+Limiti: le pagine che chiedono il login o sono generiche non danno documenti; un termine può cambiare con una rettifica; il segnale «testo» include gare che non sono software.
+
+---
+
+## Backtesting 2026
+
+Fonte: https://preferiamosoftwarelibero.it/backtest.html
+
+# Backtesting: se fossimo partiti il 1° gennaio 2026
+
+<p class="lead">Simulazione <strong>solo analitica</strong>, come un backtesting in finanza: il programma gira giorno per giorno sugli avvisi pubblicati dal 1/1 al 13/12/2026, con le regole di oggi. <strong>Nessuna richiesta è stata inviata.</strong></p>
+
+Generato il 2026-12-14 da `strumenti/backtest.py` (backtest-0.1 (2026-12-14)), dati in [`dati/backtest/`](https://github.com/hermescenter/preferiamosoftwarelibero/tree/main/dati/backtest). Ticket [#17](https://github.com/hermescenter/preferiamosoftwarelibero/issues/17).
+
+## In breve
+
+- **1.518 gare di software** pubblicate nella PVL dal 1/1 al 13/12/2026 (1.728 lotti).
+- Nello scenario principale avremmo mandato **1.080 richieste di chiarimento** a **544 enti**, in 236 giorni lavorativi: in media 4,6 al giorno, al massimo 16.
+- Valore stimato delle gare coinvolte: **13,6 miliardi di euro** (mediana per gara 579.872 €). Il valore è quello dichiarato nell'avviso e comprende anche gli accordi quadro.
+- **438 gare perse**: soprattutto perché il tempo fra pubblicazione e termine è troppo corto per scrivere, approvare e inviare prima del termine dei chiarimenti.
+
+## Regole della simulazione
+
+1. Ogni giorno lavorativo alle 6:00 il programma legge gli avvisi pubblicati il giorno prima (PVL scaricata fino a ieri).
+2. Una richiesta per avviso, anche se ha più lotti. La data è la **prima** pubblicazione del CIG (le rettifiche lo ripubblicano).
+3. Una persona approva le richieste del giorno: l'invio parte il giorno lavorativo dopo.
+4. Il termine per i chiarimenti non è nella PVL. Lo stimiamo come **termine delle offerte meno 10 giorni** [da verificare: dipende dal disciplinare e dallo schema giuridico, [#4](https://github.com/hermescenter/preferiamosoftwarelibero/issues/4)]. Se l'invio cade dopo, la gara è persa.
+5. Gare di software: CPV 48 o 72 (segnale forte) oppure parole del software nell'oggetto (segnale debole).
+
+## Richieste per mese (scenario principale)
+
+| mese | richieste | |
+|---|---:|---|
+| gennaio | 70 | <span class="vc-barra" style="width:50%"></span> |
+| febbraio | 103 | <span class="vc-barra" style="width:74%"></span> |
+| marzo | 140 | <span class="vc-barra" style="width:100%"></span> |
+| aprile | 108 | <span class="vc-barra" style="width:77%"></span> |
+| maggio | 71 | <span class="vc-barra" style="width:51%"></span> |
+| giugno | 90 | <span class="vc-barra" style="width:64%"></span> |
+| luglio | 91 | <span class="vc-barra" style="width:65%"></span> |
+| agosto | 80 | <span class="vc-barra" style="width:57%"></span> |
+| settembre | 84 | <span class="vc-barra" style="width:60%"></span> |
+| ottobre | 116 | <span class="vc-barra" style="width:83%"></span> |
+| novembre | 81 | <span class="vc-barra" style="width:58%"></span> |
+| dicembre | 46 | <span class="vc-barra" style="width:33%"></span> |
+
+## Scenari
+
+| scenario | richieste | enti | gare perse |
+|---|---:|---:|---:|
+| principale | 1.080 | 544 | 438 |
+| margine 6 giorni | 1.200 | 575 | 318 |
+| margine 15 giorni | 845 | 463 | 673 |
+| solo CPV 48/72 | 897 | 462 | 391 |
+| solo bandi (senza indagini di mercato) | 794 | 445 | 39 |
+
+Il margine di 6 giorni è il più favorevole, quello di 15 il più prudente. Senza le indagini di mercato le richieste calano molto: un'indagine di mercato è un avviso per raccogliere manifestazioni di interesse, e può darsi che la richiesta di chiarimenti lì abbia un senso diverso [da verificare, #4].
+
+### Perché una gara si perde (scenario principale)
+
+| motivo | gare |
+|---|---:|
+| termine offerte mancante | 3 |
+| date incoerenti (termine prima della pubblicazione o oltre 400 giorni) | 105 |
+| finestra più corta del margine già alla pubblicazione | 249 |
+| finestra troppo corta | 81 |
+
+## A chi sarebbero andate
+
+| tipo di ente | richieste | quota |
+|---|---:|---:|
+| società pubblica o partecipata | 353 | 32,7 % |
+| comune o unione | 166 | 15,4 % |
+| altro | 132 | 12,2 % |
+| sanità | 107 | 9,9 % |
+| università e ricerca | 79 | 7,3 % |
+| regione o provincia | 77 | 7,1 % |
+| centrale di committenza | 58 | 5,4 % |
+| ordine o altro ente | 53 | 4,9 % |
+| amministrazione centrale | 49 | 4,5 % |
+| scuola | 6 | 0,6 % |
+
+Il tipo di ente è ricavato dal nome con regole semplici e serve solo come ordine di grandezza.
+
+**Enti con più richieste**
+
+| ente | richieste |
+|---|---:|
+| LIGURIA DIGITALE | 45 |
+| CONSIP S.P.A. | 29 |
+| RAI RADIOTELEVISIONE ITALIANA S.P.A. | 21 |
+| ARETI S.P.A. | 21 |
+| CASSA DEPOSITI E PRESTITI SOCIETA' PER AZIONI | 16 |
+| INFOCAMERE SCPA | 16 |
+| ANAS - SOCIETA' PER AZIONI | 16 |
+| INSIEL INFORMATICA PER IL SISTEMA DEGLI ENTI LOCALI SPA | 14 |
+| S.A.C. SOCIETA' AEROPORTO CATANIA S.P.A. | 12 |
+| TERNA-RETE ELETTRICA NAZIONALE SOCIETA' PER AZIONI | 9 |
+
+**Piattaforme di gara** (dal link «documenti di gara» della PVL)
+
+| piattaforma | richieste |
+|---|---:|
+| sito dell'ente o altra piattaforma | 251 |
+| PortaleAppalti (Maggioli) | 202 |
+| Traspare | 132 |
+| Sintel / ARIA (Lombardia) | 132 |
+| TuttoGare / Asmecomm | 72 |
+| MEPA / Acquisti in rete (Consip) | 72 |
+| DigitalPA acquistitelematici | 71 |
+| Jaggaer / BravoSolution | 54 |
+| Albofornitori.it | 25 |
+| START (Toscana) | 24 |
+| Consip | 17 |
+| SATER / Intercent-ER | 15 |
+| nessun link | 12 |
+| Insiel / eAppalti FVG | 1 |
+
+## Problemi di analisi incontrati
+
+- **Finestre corte.** Fra la pubblicazione e il termine delle offerte passano 27 giorni in mediana, ma il 10 % delle gare ne ha al massimo 1. Sono quasi tutte indagini di mercato: senza di esse le gare perse per finestra corta scendono a 32.
+- **Termine per i chiarimenti sconosciuto.** La PVL dà solo il termine delle offerte. Il termine per i chiarimenti sta nel disciplinare o nella pagina della piattaforma. Per le gare aperte di oggi lo leggiamo con l'arricchimento e l'LLM ([dashboard](gare/)). Per il passato si può solo stimare.
+- **Segnale «software» debole.** 230 gare su 1.518 (15,2 %) entrano solo per le parole dell'oggetto. Una parte non è software: per esempio hardware con software incluso, apparecchiature mediche con software, servizi di stampa. Esempi presi a caso:
+  - Fornitura di 23.250 cartucce operative, 5.000 pacchi batterie, 3.500 fondine (2.000 dx e 1.500 sx), 200 cavi esportazion
+  - ATTIVITÀ DI RICERCA VOLTA ALLA PROGETTAZIONE E ALLO SVILUPPO DI ‘THEION’, UN SOFTWARE BASATO SULL’APPLICAZIONE DI MODELL
+  - Laboratori professionalizzanti progetto RSO4.2.A3-B-FESRPNCA-2025-24
+  - EMISSIONE CONTRATTI APPLICATIVI SOTTOSOGLIA PER PROG/EM - ADESIONE AD ACCORDO PER SERVIZI DI VERIFICA CALCOLI E CERTIFIC
+  - PROCEDURA APERTA, AI SENSI DELL’ART. 71 DEL D. LGS. 36/2023, PER L’AFFIDAMENTO DEI SERVIZI DI ASSISTENZA E MANUTENZIONE 
+  - PROCEDURA APERTA TELEMATICA PER L’AFFIDAMENTO DEL SERVIZIO DI WELFARE A FAVORE DEL PERSONALE DELLE AZIENDE ED ENTI DEL S
+  - INTERVENTO DI MANUTENZIONE STRAORDINARIA E ADEGUAMENTO DEL SISTEMA DI MISURAZIONE DELLA RISORSA IRRIGUA ALLA DISTRIBUZIO
+  - Laboratori professionalizzanti progetto RSO4.2.A3-B-FESRPNCA-2025-54
+  - Avviso pubblico per la manifestazione di interesse RDO - progetto FESR: “OTHOCA Future Skills: Software, Digital & Hydro
+  - Comune di Gerano Procedura aperta per il servizio di fornitura, comprensiva di trasporto, installazione, collaudo e mess
+  - servizio triennale di accoglienza, accompagnamento guidato ed assistenza al pubblico presso le sedi della Fondazione
+  - Procedura aperta per l’affidamento della its tirreno academy - fuscaldo - calabria - acquisto software n. 5 laboratori d
+- **Rettifiche.** 213 gare hanno più avvisi per lo stesso CIG (rettifiche o proroghe). Il termine valido è quello dell'ultimo avviso, ma il primo è quello che conta per partire in tempo.
+- **Gare con più lotti.** 83 gare hanno più lotti: una richiesta sola per gara.
+- **Date incoerenti.** 105 gare hanno il termine prima della pubblicazione o oltre 400 giorni dopo: sono errori di compilazione dell'avviso, esclusi.
+- **Link.** 13 gare senza link ai documenti e **455 (30,0 %) con un link generico**: la home della piattaforma, non la pagina della gara (i più frequenti: sintel.regione.lombardia.it 120, procurement-gruppoacea.app.jaggaer.com 33, ariaspa.it 21, trenord.it 19, acquistinretepa.it 17). Per queste la pagina della gara va cercata con altri mezzi.
+- **Centrali di committenza.** 73 gare sono bandite da centrali di committenza e soggetti aggregatori, per conto di molti enti. Le loro gare riguardano molti enti insieme: sono un caso a sé, da studiare con la versione 0.3 (convenzioni e accordi quadro, [#15](https://github.com/hermescenter/preferiamosoftwarelibero/issues/15)).
+- **CPV.** La PVL dà il CPV solo come testo. Il codice si ricava dal dataset ANAC «cig»: le gare con un'etichetta non riconosciuta sono 1.
+- **Pagine delle gare chiuse** (campione casuale di 60 gare con termine scaduto da più di 30 giorni): 25 si aprono ancora con i documenti (41,7 %); in 7 (11,7 %) si vedono risposte ai quesiti pubblicate. Gli altri esiti: pagina generica 11, pagina senza documenti 11, login richiesto 6, errore HTTP 4, non raggiungibile (SSLError) 1, non raggiungibile (ConnectTimeout) 1, non raggiungibile (ReadTimeout) 1. Per il seguito (#11) la pagina va salvata quando la gara è aperta.
+- **Giorni di pubblicazione.** Nella PVL il sabato e la domenica non risultano avvisi pubblicati: il giro del lunedì legge quelli del venerdì.
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "@id": "https://preferiamosoftwarelibero.it/backtest.html#dataset", "name": "Backtesting 2026 delle richieste di chiarimento nelle gare di software", "description": "Simulazione giorno per giorno, dal 2026-01-01 al 2026-12-13, delle richieste di chiarimento che Preferiamo Software Libero avrebbe inviato nelle gare di software pubblicate nella PVL di ANAC: 1080 richieste a 544 enti nello scenario principale, scenari e problemi di analisi.", "url": "https://preferiamosoftwarelibero.it/backtest.html", "inLanguage": "it", "isAccessibleForFree": true, "license": "https://creativecommons.org/licenses/by-sa/4.0/", "dateModified": "2026-12-14", "temporalCoverage": "2026-01-01/2026-12-13", "spatialCoverage": {"@type": "Place", "name": "Italia"}, "creator": {"@type": "Organization", "name": "Hermes Center", "url": "https://hermescenter.org/"}, "isBasedOn": "https://pubblicitalegale.anticorruzione.it/", "measurementTechnique": "simulazione (backtesting) con regole dichiarate", "keywords": ["backtesting", "gare d'appalto", "software", "richiesta di chiarimenti", "software libero", "pubblica amministrazione"], "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/hermescenter/preferiamosoftwarelibero/main/dati/backtest/richieste.csv"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://raw.githubusercontent.com/hermescenter/preferiamosoftwarelibero/main/dati/backtest/riepilogo.json"}]}</script>
+
+## Che cosa ci dice
+
+- Il volume è gestibile da una capofila solo con **invii in blocco e approvazione per regole** (come la campagna permanente di Accesso Civico Online), non gara per gara.
+- Serve sapere **per ogni gara il termine e il canale dei chiarimenti** prima di inviare: la PVL non li dà. Se i quesiti si possono fare solo dall'area riservata della piattaforma e non via PEC, l'invio automatico con Accesso Civico Online non basta ([#8](https://github.com/hermescenter/preferiamosoftwarelibero/issues/8)); la [dashboard](gare/) misura quante gare aperte sono in questo caso.
+- Il segnale per CPV è affidabile, quello per testo va controllato dall'LLM o da una persona prima dell'invio.
+
+---
+
+## Cruscotto delle richieste
+
+Fonte: https://preferiamosoftwarelibero.it/cruscotto.html
+
+# Cruscotto delle richieste
+
+Stato al **14/12/2026**: **nessuna richiesta inviata.** Il cruscotto si riempirà con la prima campagna ([#12](https://github.com/hermescenter/preferiamosoftwarelibero/issues/12)).
+
+## Che cosa mostrerà
+
+Una riga per ogni richiesta, con filtri e i dati scaricabili in CSV e JSON. Passando il mouse sui titoli delle colonne comparirà la spiegazione, come nel [cruscotto di Valutazione Comparativa](https://valutazionecomparativa.it/cruscotto.html).
+
+| colonna | significato |
+|---|---|
+| gara | CIG, oggetto, importo e link ai documenti di gara |
+| ente | l'amministrazione o la stazione appaltante |
+| categoria | il tipo di software, con la tassonomia comune ai progetti collegati |
+| soluzioni equivalenti | le soluzioni libere o in riuso citate nella richiesta |
+| inviata | data e canale (PEC o piattaforma), con la ricevuta |
+| risposta | data e sintesi della risposta dell'ente |
+| pubblicata | se la risposta è pubblicata nella pagina della gara, con il link |
+| esito | ammesse soluzioni equivalenti, bando rettificato, rifiuto motivato, nessuna risposta |
+| gara aggiudicata | a chi e con quale soluzione, quando il dato è disponibile |
+
+## Metodologia
+
+La metodologia sarà pubblicata qui prima della prima campagna: come scegliamo le gare, come assegniamo le categorie, come leggiamo le risposte (LLM con controllo umano a campione) e quali sono i limiti dei dati.
+
+---
+
+## Roadmap
+
+Fonte: https://preferiamosoftwarelibero.it/roadmap.html
+
+# Roadmap
+
+Stato al **14/12/2026**. Ogni voce ha un ticket su GitHub; ogni versione è una [milestone](https://github.com/hermescenter/preferiamosoftwarelibero/milestones).
+
+<p class="vc-legenda"><span class="vc-voce fatto">fatto</span> <span class="vc-voce corso">in corso</span> <span class="vc-voce">da fare</span></p>
+
+<div class="vc-fase" markdown="1">
+
+## 0.1 · Richieste di chiarimento nelle gare aperte
+
+- Repository, regole, sito, kit di identità e sessione di lavoro ([#1](https://github.com/hermescenter/preferiamosoftwarelibero/issues/1)) {:.fatto}
+- Gruppo Telegram, bot e messaggio fissato ([#2](https://github.com/hermescenter/preferiamosoftwarelibero/issues/2)) {:.fatto}
+- Dominio preferiamosoftwarelibero.it ([#3](https://github.com/hermescenter/preferiamosoftwarelibero/issues/3)) {:.fatto}
+- Schema giuridico della richiesta e della procura, con i legali ([#4](https://github.com/hermescenter/preferiamosoftwarelibero/issues/4)) {:.da}
+- Associazione capofila e associazioni a sostegno ([#5](https://github.com/hermescenter/preferiamosoftwarelibero/issues/5)) {:.da}
+- Criteri verificabili e procedura di adesione delle imprese ([#6](https://github.com/hermescenter/preferiamosoftwarelibero/issues/6)) {:.da}
+- Gare aperte di software dall'Osservatorio ([#7](https://github.com/hermescenter/preferiamosoftwarelibero/issues/7)) {:.corso}
+- Invii e risposte tramite Accesso Civico Online ([#8](https://github.com/hermescenter/preferiamosoftwarelibero/issues/8)) {:.corso}
+- Categorie comuni con Valutazione Comparativa e EU Reuse Software Catalogue ([#9](https://github.com/hermescenter/preferiamosoftwarelibero/issues/9)) {:.corso}
+- Soluzioni equivalenti libere e in riuso per ogni gara ([#10](https://github.com/hermescenter/preferiamosoftwarelibero/issues/10)) {:.da}
+- Seguito delle richieste: risposte, pubblicazione, esiti ([#11](https://github.com/hermescenter/preferiamosoftwarelibero/issues/11)) {:.da}
+- Cruscotto pubblico ([#12](https://github.com/hermescenter/preferiamosoftwarelibero/issues/12)) {:.da}
+- Comunicazione integrata: registro dell'Osservatorio, Telegram, GitHub ([#13](https://github.com/hermescenter/preferiamosoftwarelibero/issues/13)) {:.corso}
+- Dashboard delle gare aperte: pagina del bando, chiarimenti, documenti, prompt LLM ([#16](https://github.com/hermescenter/preferiamosoftwarelibero/issues/16)) {:.corso}
+- Backtesting dal 1/1/2026: richieste simulate e problemi di analisi ([#17](https://github.com/hermescenter/preferiamosoftwarelibero/issues/17)) {:.fatto}
+
+</div>
+
+<div class="vc-fase" markdown="1">
+
+## 0.2 · Affidamenti diretti
+
+- Studio giuridico: se e come intervenire senza gara ([#14](https://github.com/hermescenter/preferiamosoftwarelibero/issues/14)) {:.da}
+
+</div>
+
+<div class="vc-fase" markdown="1">
+
+## 0.3 · Acquisti in convenzione e accordi quadro
+
+- Studio giuridico: convenzioni, soggetti aggregatori, accordi quadro ([#15](https://github.com/hermescenter/preferiamosoftwarelibero/issues/15)) {:.da}
+
+</div>
+
+---
+
+## Schema giuridico
+
+Fonte: https://preferiamosoftwarelibero.it/legale/
+
+# Schema giuridico
+
+Stato al **14/12/2026**: **in preparazione.** Lo schema della richiesta e della procura lo definiscono avvocati esperti di diritto del software libero ([#4](https://github.com/hermescenter/preferiamosoftwarelibero/issues/4)). Questa pagina raccoglie le domande; non è un parere legale.
+
+## L'idea
+
+1. Le imprese aderenti danno una **procura** all'associazione capofila.
+2. Per ogni gara di software aperta e pertinente, l'associazione invia **in nome e per conto** delle imprese una **richiesta di chiarimenti**: è possibile offrire una soluzione funzionalmente equivalente libera o in riuso?
+3. Le risposte ai chiarimenti, nelle gare, sono di norma rese disponibili a tutti i partecipanti, per la parità di trattamento [da verificare: norma e prassi] e diventano quindi un'informazione pubblica anche per le altre imprese.
+
+## Domande aperte
+
+- **Chi può chiedere.** Solo un operatore economico interessato alla gara? Vale la richiesta presentata da un'associazione con procura? Serve la registrazione sulla piattaforma della gara per ciascuna impresa?
+- **Termini e canale.** Entro quando prima della scadenza delle offerte; se la PEC è ammessa o solo la piattaforma di approvvigionamento digitale. Nel d.lgs. 36/2023 la disciplina delle informazioni supplementari sui documenti di gara è da individuare con precisione [da verificare su Normattiva].
+- **Obbligo di risposta e di pubblicazione.** Fonte normativa dell'obbligo e conseguenze se manca.
+- **Contenuto della richiesta.** Come citare:
+  - art. 68 CAD (valutazione comparativa, preferenza per riuso e software libero) e art. 69 (riuso) ([Normattiva, art. 68](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82~art68), [art. 69](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82~art69));
+  - divieto di indicare marchi o prodotti senza «o equivalente» (d.lgs. 36/2023, art. 79 e allegato II.5, parte II, A, punto 6: [Normattiva](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2023-03-31;36));
+  - [Linee guida AgID su acquisizione e riuso di software per le PA](https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/index.html).
+- **Procura.** Forma, durata, revoca, ambito (tutte le gare o per categoria), responsabilità, trattamento dei dati.
+- **Rischi.** Come evitare che le richieste siano viste come massive o pretestuose: una richiesta per gara, pertinente, con le soluzioni equivalenti indicate.
+
+## Versioni successive
+
+- **0.2, affidamenti diretti** ([#14](https://github.com/hermescenter/preferiamosoftwarelibero/issues/14)) e **0.3, convenzioni e accordi quadro** ([#15](https://github.com/hermescenter/preferiamosoftwarelibero/issues/15)): manca la fase dei chiarimenti; servono strumenti diversi, da studiare.
+
+---
+
+## Fonti e norme
+
+Fonte: https://preferiamosoftwarelibero.it/fonti.html
+
+# Fonti e norme
+
+Stato al **14/12/2026**. Ogni voce rimanda a una fonte primaria. Quello che non abbiamo ancora verificato è segnato **[da verificare]**. L'analisi completa delle fonti sulla valutazione comparativa è su [Valutazione Comparativa](https://valutazionecomparativa.it/ricerca/fonti.html).
+
+| norma | che cosa dice, in breve | fonte |
+|---|---|---|
+| CAD (d.lgs. 82/2005), art. 68 | prima di acquistare software la PA fa una valutazione comparativa fra riuso, software libero, software proprietario e combinazioni; si ricorre al proprietario solo se le altre soluzioni non sono possibili, con motivazione | [Normattiva](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82~art68) |
+| CAD, art. 69 | le PA rendono disponibile in riuso il software di cui sono titolari, con licenza aperta | [Normattiva](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82~art69) |
+| Codice dei contratti pubblici (d.lgs. 36/2023), art. 79 e allegato II.5, parte II, A, punto 6 | le specifiche tecniche non citano marchi, brevetti o prodotti, salvo eccezioni motivate e con «o equivalente» | [Normattiva](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2023-03-31;36) |
+| Codice dei contratti pubblici, informazioni supplementari e chiarimenti sui documenti di gara | termini e modalità delle risposte ai quesiti dei concorrenti | [da verificare] ([#4](https://github.com/hermescenter/preferiamosoftwarelibero/issues/4)) |
+| Linee guida AgID su acquisizione e riuso di software per le PA (9/5/2019) | procedura della valutazione comparativa, catalogo del riuso, pubblicazione del codice | [Docs Italia](https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/index.html) |
+| Catalogo del software di Developers Italia | software in riuso e software libero per le PA | [developers.italia.it](https://developers.italia.it/it/software) |
+
+---
+
+## Chi siamo
+
+Fonte: https://preferiamosoftwarelibero.it/chi-siamo.html
+
+# Chi siamo
+
+Stato al **14/12/2026**: iniziativa in avvio.
+
+- **Associazione capofila**: riceve le procure delle imprese e invia le richieste. In definizione ([#5](https://github.com/hermescenter/preferiamosoftwarelibero/issues/5)).
+- **Associazioni a sostegno**: in definizione. Pubblichiamo i nomi solo con una conferma scritta.
+- **Imprese aderenti**: operatori economici la cui attività principale è il software libero ([Aderisci](aderisci.html)).
+- **Avvio tecnico**: [Hermes Center](https://hermescenter.org/), che cura anche i progetti collegati [Valutazione Comparativa](https://valutazionecomparativa.it/), [Accesso Civico Online](https://accessociviconline.it/) e [EU Reuse Software Catalogue](https://hermescenter.github.io/eu-reuse-software-catalogue/), insieme all'[Osservatorio nazionale sulla sovranità digitale](https://osservatorio.mxmap.it/).
+
+## Licenze {#licenze}
+
+- Codice: [AGPL-3.0](https://github.com/hermescenter/preferiamosoftwarelibero/blob/main/LICENSE).
+- Testi del sito e dati: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.it).
+- Kit di identità: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.it).
+
+---
+
+## Comunità
+
+Fonte: https://preferiamosoftwarelibero.it/comunita.html
+
+# Comunità
+
+- **Gruppo Telegram**: [entra nel gruppo](). Annunci, aggiornamenti e discussione.
+- **Gruppo Telegram**: in arrivo ([#2](https://github.com/hermescenter/preferiamosoftwarelibero/issues/2)). Lo annunceremo qui e su GitHub.
+- **GitHub**: [ticket e proposte](https://github.com/hermescenter/preferiamosoftwarelibero/issues). Ogni lavoro ha il suo ticket.
+- **Bot [@PreferiamoSoftwareLiberoBot](https://t.me/PreferiamoSoftwareLiberoBot)**: pubblica nel gruppo ogni aggiornamento del progetto appena entra nel registro dell'Osservatorio (le stesse voci di @osservatoriops) e, il lunedì, la sintesi della settimana. Nessun secondo registro.
+- **Registro delle attività**: gli aggiornamenti del progetto vanno anche nel registro dell'[Osservatorio nazionale sulla sovranità digitale](https://osservatorio.mxmap.it/) e nel suo canale Telegram [@osservatoriops](https://t.me/osservatoriops) ([#13](https://github.com/hermescenter/preferiamosoftwarelibero/issues/13)).
+
+Chi lavora in una pubblica amministrazione è benvenuto: il progetto vuole aiutare gli enti, non metterli in difficoltà.
+
+---
+
+## Kit di identità
+
+Fonte: https://preferiamosoftwarelibero.it/brand/
+
+# Kit di identità
+
+Tutti i file sono liberi (CC BY 4.0) e generati da sorgenti SVG in questa cartella: si rigenerano con `python3 docs/brand/genera.py` (serve Chrome o Chromium per i PNG e ImageMagick per ridimensionare).
+
+**Il simbolo.** Un fumetto, cioè la domanda rivolta all'ente, con il segno del codice `</>`, e un bollino blu con la spunta: la preferenza per il software libero e il riuso. Verde del software libero, blu delle pubbliche amministrazioni.
+
+<img src="png/logotipo.png" alt="Logotipo Preferiamo Software Libero" style="max-width:100%;width:460px">
+
+## Logo
+
+| file | uso |
+|---|---|
+| <img src="logo.svg" width="48" alt=""> [logo.svg](logo.svg) · PNG [16](png/logo-16.png) [32](png/logo-32.png) [64](png/logo-64.png) [192](png/logo-192.png) [512](png/logo-512.png) [1024](png/logo-1024.png) · [favicon.ico](png/favicon.ico) | logo principale, icone, favicon |
+| <img src="logo-negativo.svg" width="48" alt="" style="background:#007A52;padding:4px"> [logo-negativo.svg](logo-negativo.svg) · [PNG](png/logo-negativo.png) | su fondo blu o scuro |
+| [logotipo.svg](logotipo.svg) · [PNG](png/logotipo.png) | logo + nome, intestazioni e documenti |
+| [logotipo-negativo.svg](logotipo-negativo.svg) · [PNG](png/logotipo-negativo.png) | logo + nome su fondo scuro |
+| [simbolo-blu.svg](simbolo-blu.svg) · [simbolo-bianco.svg](simbolo-bianco.svg) | solo il simbolo, senza riquadro |
+
+## Profili social e Telegram
+
+| file | dimensione | uso |
+|---|---|---|
+| [avatar-canale-640.png](png/avatar-canale-640.png) · [512](png/avatar-canale-512.png) | 640×640 | **foto del canale Telegram** (il ritaglio circolare non taglia il simbolo) |
+| [avatar-bot-640.png](png/avatar-bot-640.png) · [512](png/avatar-bot-512.png) | 640×640 | **foto del bot Telegram** (con etichetta BOT) |
+| [telegram-bot-descrizione.png](png/telegram-bot-descrizione.png) | 640×360 | immagine della descrizione del bot (BotFather → Edit Description Picture) |
+| [profilo-400.png](png/profilo-400.png) · [profilo-1080.png](png/profilo-1080.png) | 400 / 1080 | foto profilo X, Mastodon, LinkedIn, Bluesky |
+| [copertina-x-mastodon.png](png/copertina-x-mastodon.png) | 1500×500 | copertina X / Mastodon / Bluesky |
+| [copertina-linkedin.png](png/copertina-linkedin.png) | 1584×396 | copertina pagina LinkedIn |
+| [copertina-facebook.png](png/copertina-facebook.png) | 1640×624 | copertina Facebook |
+| [copertina-youtube.png](png/copertina-youtube.png) | 2560×1440 | copertina YouTube |
+| [anteprima-social.png](png/anteprima-social.png) | 1200×630 | anteprima dei link (Open Graph) |
+| [anteprima-github.png](png/anteprima-github.png) | 1280×640 | anteprima del repository GitHub (Settings → Social preview) |
+
+<img src="png/avatar-canale-640.png" width="120" alt="Avatar del canale" style="border-radius:50%"> <img src="png/avatar-bot-640.png" width="120" alt="Avatar del bot" style="border-radius:50%">
+
+<img src="png/anteprima-social.png" alt="Anteprima social" style="max-width:100%;width:600px">
+
+## Colori e caratteri
+
+| nome | valore | uso |
+|---|---|---|
+| Verde software libero | `#007A52` | colore principale (contrasto AA con il bianco) |
+| Verde scuro | `#005C3D` | fasce, stati attivi |
+| Blu notte | `#17324D` | testi scuri, piè di pagina |
+| Verde chiaro | `#E3F4EC` | sfondi di evidenza |
+| Blu Italia | `#0066CC` | accento: il bollino con la spunta, etichetta BOT |
+
+Carattere: **Titillium Web** (quello di Designers Italia, licenza SIL OFL), in copia locale nel sito. Tono: semplice, in italiano, collaborativo verso gli enti, con numeri, date e fonti.
+
+## Testi pronti per Telegram
+
+**Nome del gruppo:** Preferiamo Software Libero
+
+**Descrizione del gruppo (max 255 caratteri):**
+> Imprese e associazioni del software libero chiedono alle PA, gara per gara, di poter offrire soluzioni equivalenti libere e in riuso (art. 68 CAD). Aggiornamenti, richieste, risposte e dati aperti.
+
+**Nome del bot:** Preferiamo Software Libero Bot · [@PreferiamoSoftwareLiberoBot](https://t.me/PreferiamoSoftwareLiberoBot). Nome, descrizioni e foto si impostano con `python3 strumenti/telegram.py bot`; titolo, descrizione e foto del gruppo con `telegram.py setup`. L'immagine della descrizione del bot si carica solo da BotFather (Edit Description Picture)
+
+**Descrizione del bot (max 512 caratteri):**
+> Sono il bot di Preferiamo Software Libero. Pubblico il registro delle attività del progetto: gare di software seguite, richieste di chiarimento inviate, risposte degli enti, aggiornamenti del cruscotto. Tutto il lavoro è aperto su GitHub.
+
+**Informazioni brevi (About, max 120 caratteri):**
+> Registro pubblico di Preferiamo Software Libero: richieste alle PA per il software libero e il riuso (art. 68 CAD).

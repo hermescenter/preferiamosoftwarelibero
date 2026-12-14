@@ -21,3 +21,7 @@
 | A-03 | Conferma dell'associazione capofila e delle associazioni a sostegno; quando citarle sul sito | [#5](https://github.com/hermescenter/preferiamosoftwarelibero/issues/5) |
 | A-04 | Avvio del lavoro con i legali sullo schema della richiesta e della procura | [#4](https://github.com/hermescenter/preferiamosoftwarelibero/issues/4) |
 | A-05 | Criteri di adesione delle imprese: quali prove chiedere | [#6](https://github.com/hermescenter/preferiamosoftwarelibero/issues/6) |
+
+## Da fare per Fabio
+
+L'elenco aggiornato dei passi che richiedono l'account di Fabio (console dei motori di ricerca, BotFather, legali) è in [STATE.md](STATE.md#da-fare-per-fabio).

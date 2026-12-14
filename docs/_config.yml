@@ -7,6 +7,15 @@ lang: it_IT
 telegram: "https://t.me/+SdcTp7CGa_FmOGY0"
 repo: https://github.com/hermescenter/preferiamosoftwarelibero
 goatcounter: ""
+# Verifica delle console dei motori di ricerca (#18): token dei meta tag, vuoti finché Fabio non li dà.
+# In alternativa (consigliata per Google) record TXT nel DNS su Internet.bs: vedi STATE.md, «Da fare per Fabio».
+verifica:
+  google: ""
+  bing: ""
+  yandex: ""
+  seznam: ""
+# IndexNow (Bing, Yandex, Seznam, Naver, Yep): chiave pubblica, il file docs/<chiave>.txt la contiene (#18)
+indexnow: "818971065a853c5ff8554a9b745c6ab5"
 # Indirizzo canonico: il dominio del progetto (#3)
 canonical: https://preferiamosoftwarelibero.it
 plugins:

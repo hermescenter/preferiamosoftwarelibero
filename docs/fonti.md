@@ -1,6 +1,7 @@
 ---
 title: Fonti e norme
 description: "Le norme alla base di Preferiamo Software Libero, con i link alle fonti ufficiali: art. 68 e 69 del CAD, codice dei contratti pubblici, Linee guida AgID su acquisizione e riuso del software."
+last_modified_at: 2026-12-14
 ---
 
 # Fonti e norme

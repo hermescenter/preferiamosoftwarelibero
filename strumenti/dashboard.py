@@ -127,10 +127,25 @@ def main():
     pub_txt = ", ".join(f"{ETICHETTE.get(k, k)} {v}" for k, v in pubbl.most_common())
     oeq = sum(bool(p.get("o_equivalente")) for p in prodotti)
     gen = dt.date.fromisoformat(stato["aggiornato"]).strftime("%d/%m/%Y")
+    RAW = "https://raw.githubusercontent.com/hermescenter/preferiamosoftwarelibero/main/"
+    dataset = {"@context": "https://schema.org", "@type": "Dataset", "@id": "https://preferiamosoftwarelibero.it/gare/#dataset",
+               "name": "Gare aperte di software nelle pubbliche amministrazioni italiane",
+               "description": f"Gare di software con il termine per le offerte non scaduto al {gen}, dalla Pubblicità a valore legale di ANAC, arricchite con pagina del bando, documenti, termine e canale dei chiarimenti e pubblicazione delle risposte (estrazione LLM con citazioni). {n} gare, {len(righe)} lotti.",
+               "url": "https://preferiamosoftwarelibero.it/gare/", "inLanguage": "it", "isAccessibleForFree": True,
+               "license": "https://creativecommons.org/licenses/by-sa/4.0/", "dateModified": stato["aggiornato"],
+               "creator": {"@type": "Organization", "name": "Hermes Center", "url": "https://hermescenter.org/"},
+               "isBasedOn": ["https://pubblicitalegale.anticorruzione.it/", "https://github.com/mxmap-it/analisi-spesa-ict"],
+               "spatialCoverage": {"@type": "Place", "name": "Italia"},
+               "keywords": ["gare d'appalto", "software", "pubblica amministrazione", "richiesta di chiarimenti", "software libero", "riuso", "art. 68 CAD", "ANAC", "PVL"],
+               "variableMeasured": ["CIG", "stazione appaltante", "termine offerte", "importo", "CPV", "pagina del bando", "termine chiarimenti", "canale chiarimenti", "pubblicazione delle risposte"],
+               "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": RAW + "dati/gare/gare-aperte.csv"},
+                                {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": RAW + "dati/gare/arricchimento.json"},
+                                {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": RAW + "dati/gare/estrazioni.json"}]}
     pagina = f"""---
 title: Gare aperte di software
 description: "Le gare di software aperte oggi nelle pubbliche amministrazioni italiane, dalla Pubblicità a valore legale di ANAC: pagina del bando, documenti, termine e modalità dei chiarimenti, dove si pubblicano le risposte."
 largo: true
+last_modified_at: {stato['aggiornato']}
 ---
 <h1>Gare aperte di software</h1>
 <p class="lead">Stato al <strong>{gen}</strong>: <strong>{n} gare</strong> ({len(righe)} lotti) con il termine per le offerte non ancora scaduto, per {num(importo / 1e6)} milioni di euro di valore stimato. Fonte: Pubblicità a valore legale di ANAC (PVL), scaricata fino al {data_it(stato.get('pvl_scaricata_fino_al'))}. La pagina si aggiorna ogni mattina; le gare già viste si ricontrollano ogni 3 giorni.</p>
@@ -177,6 +192,7 @@ largo: true
  <li><strong>Estrazione LLM</strong>: prompt e schema in <a href="{REPO}/blob/main/prompt/estrazione-gara.md">prompt/estrazione-gara.md</a>; ogni dato ha una citazione letterale, controllata in automatico contro i materiali.</li>
  <li>Limiti: le pagine che chiedono il login o sono generiche non danno documenti; un termine può cambiare con una rettifica; il segnale «testo» include gare che non sono software.</li>
 </ul>
+<script type="application/ld+json">{json.dumps(dataset, ensure_ascii=False)}</script>
 <script>
 (function(){{var q=document.getElementById('f-testo'),p=document.getElementById('f-piatt'),s=document.getElementById('f-segn'),c=document.getElementById('conta'),rr=[].slice.call(document.querySelectorAll('#gare tbody tr'));
 function f(){{var t=q.value.toLowerCase(),n=0;rr.forEach(function(r){{var ok=(!t||r.dataset.t.indexOf(t)>-1)&&(!p.value||r.dataset.p===p.value)&&(!s.value||r.dataset.s===s.value);r.hidden=!ok;if(ok)n++;}});c.textContent=n+' gare su '+rr.length;}}
