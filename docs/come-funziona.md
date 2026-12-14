@@ -45,8 +45,15 @@ Stato al **14/12/2026**: progetto in avvio. **Nessuna richiesta è stata inviata
 
 ## Versioni successive
 
-- **0.2 · Affidamenti diretti** ([#14]({{ site.repo }}/issues/14)): non c'è una gara e quindi non c'è una richiesta di chiarimenti. Da studiare con i legali: per esempio segnalazioni a partire dalla programmazione degli acquisti, o la richiesta della valutazione comparativa con Valutazione Comparativa e Accesso Civico Online.
-- **0.3 · Convenzioni e accordi quadro** ([#15]({{ site.repo }}/issues/15)): da studiare con i legali.
+Le versioni 0.2 e 0.3 partono **solo dopo** due lavori di [Valutazione Comparativa](https://valutazionecomparativa.it/) (decisione D-13 del 14/12/2026):
+
+1. la **base dati completa di valutazioni comparative pre-fatte**, pro open source, per le soluzioni più usate che hanno alternative libere ([VC#69](https://github.com/hermescenter/valutazionecomparativa/issues/69));
+2. i **modelli econometrici** per stimare, con un'incertezza dichiarata, il risparmio che una soluzione open source avrebbe dato ([VC#63](https://github.com/hermescenter/valutazionecomparativa/issues/63), [VC#64](https://github.com/hermescenter/valutazionecomparativa/issues/64), [VC#65](https://github.com/hermescenter/valutazionecomparativa/issues/65), [VC#70](https://github.com/hermescenter/valutazionecomparativa/issues/70)).
+
+Allora, per gli acquisti di cui sappiamo che cosa è stato comprato:
+
+- **0.2 · Affidamenti diretti** ([#14]({{ site.repo }}/issues/14)) e **0.3 · Convenzioni e accordi quadro** ([#15]({{ site.repo }}/issues/15)): si misura con incertezza il **risparmio mancato** e si mandano **comunicazioni massive** agli enti per rappresentarlo, via Accesso Civico Online, con ogni invio approvato da Fabio. Non c'è una gara aperta, quindi non è una richiesta di chiarimenti: forma e base giuridica si definiscono con i legali.
+- Il **potenziale di risparmio di tutti gli acquisti** si rappresenta alle **Corti dei conti regionali**, con Valutazione Comparativa ([VC#66](https://github.com/hermescenter/valutazionecomparativa/issues/66), [VC#67](https://github.com/hermescenter/valutazionecomparativa/issues/67)).
 
 ## Componenti e riuso del codice
 

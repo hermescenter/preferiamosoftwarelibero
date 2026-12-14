@@ -45,12 +45,12 @@ Richieste di chiarimento nelle procedure di gara pubblicate, prima della scadenz
 in avvio
 0.2
 Affidamenti diretti
-Se e come intervenire quando non c'è una gara: da studiare con i legali.
-da studiare
+Comunicazioni agli enti sul risparmio mancato, stimato con incertezza, negli acquisti fatti senza gara. Dopo le valutazioni comparative pre-fatte e i modelli econometrici di Valutazione Comparativa.
+dopo i prerequisiti
 0.3
 Convenzioni e accordi quadro
-Se e come intervenire negli acquisti tramite convenzioni e accordi quadro: da studiare con i legali.
-da studiare
+Stesso schema per convenzioni e accordi quadro; il potenziale di risparmio di tutti gli acquisti va alle Corti dei conti regionali. Dopo gli stessi prerequisiti.
+dopo i prerequisiti
 Chi partecipa
 ASSOLI – Associazione per il Software Libero
 è l'associazione di rappresentanza che guida le campagne di richieste: riceve la procura delle imprese e invia le richieste in loro nome e per loro conto.
@@ -114,8 +114,15 @@ Stato al **14/12/2026**: progetto in avvio. **Nessuna richiesta è stata inviata
 
 ## Versioni successive
 
-- **0.2 · Affidamenti diretti** ([#14](https://github.com/hermescenter/preferiamosoftwarelibero/issues/14)): non c'è una gara e quindi non c'è una richiesta di chiarimenti. Da studiare con i legali: per esempio segnalazioni a partire dalla programmazione degli acquisti, o la richiesta della valutazione comparativa con Valutazione Comparativa e Accesso Civico Online.
-- **0.3 · Convenzioni e accordi quadro** ([#15](https://github.com/hermescenter/preferiamosoftwarelibero/issues/15)): da studiare con i legali.
+Le versioni 0.2 e 0.3 partono **solo dopo** due lavori di [Valutazione Comparativa](https://valutazionecomparativa.it/) (decisione D-13 del 14/12/2026):
+
+1. la **base dati completa di valutazioni comparative pre-fatte**, pro open source, per le soluzioni più usate che hanno alternative libere ([VC#69](https://github.com/hermescenter/valutazionecomparativa/issues/69));
+2. i **modelli econometrici** per stimare, con un'incertezza dichiarata, il risparmio che una soluzione open source avrebbe dato ([VC#63](https://github.com/hermescenter/valutazionecomparativa/issues/63), [VC#64](https://github.com/hermescenter/valutazionecomparativa/issues/64), [VC#65](https://github.com/hermescenter/valutazionecomparativa/issues/65), [VC#70](https://github.com/hermescenter/valutazionecomparativa/issues/70)).
+
+Allora, per gli acquisti di cui sappiamo che cosa è stato comprato:
+
+- **0.2 · Affidamenti diretti** ([#14](https://github.com/hermescenter/preferiamosoftwarelibero/issues/14)) e **0.3 · Convenzioni e accordi quadro** ([#15](https://github.com/hermescenter/preferiamosoftwarelibero/issues/15)): si misura con incertezza il **risparmio mancato** e si mandano **comunicazioni massive** agli enti per rappresentarlo, via Accesso Civico Online, con ogni invio approvato da Fabio. Non c'è una gara aperta, quindi non è una richiesta di chiarimenti: forma e base giuridica si definiscono con i legali.
+- Il **potenziale di risparmio di tutti gli acquisti** si rappresenta alle **Corti dei conti regionali**, con Valutazione Comparativa ([VC#66](https://github.com/hermescenter/valutazionecomparativa/issues/66), [VC#67](https://github.com/hermescenter/valutazionecomparativa/issues/67)).
 
 ## Componenti e riuso del codice
 
@@ -682,6 +689,12 @@ Stato al **14/12/2026**. Ogni voce ha un ticket su GitHub; ogni versione è una 
 
 ## 0.2 · Affidamenti diretti
 
+**Prerequisiti** (decisione D-13): (1) la base dati completa di valutazioni comparative pre-fatte, pro open source, per le soluzioni più usate ([VC#69](https://github.com/hermescenter/valutazionecomparativa/issues/69)); (2) i modelli econometrici di Valutazione Comparativa ([VC#63](https://github.com/hermescenter/valutazionecomparativa/issues/63), [VC#64](https://github.com/hermescenter/valutazionecomparativa/issues/64), [VC#65](https://github.com/hermescenter/valutazionecomparativa/issues/65), [VC#70](https://github.com/hermescenter/valutazionecomparativa/issues/70)). Solo dopo si apre questa versione.
+
+- Base dati di valutazioni comparative pre-fatte, pro open source ([VC#69](https://github.com/hermescenter/valutazionecomparativa/issues/69)) {:.da}
+- Modelli econometrici e stima del risparmio mancato con incertezza ([VC#63](https://github.com/hermescenter/valutazionecomparativa/issues/63)–[VC#65](https://github.com/hermescenter/valutazionecomparativa/issues/65), [VC#70](https://github.com/hermescenter/valutazionecomparativa/issues/70)) {:.da}
+- Comunicazioni massive agli enti sul potenziale risparmio mancato negli affidamenti diretti di cui si sa che cosa è stato comprato, via Accesso Civico Online, ogni invio approvato da Fabio ([#14](https://github.com/hermescenter/preferiamosoftwarelibero/issues/14)) {:.da}
+
 - Studio giuridico: se e come intervenire senza gara ([#14](https://github.com/hermescenter/preferiamosoftwarelibero/issues/14)) {:.da}
 
 </div>
@@ -689,6 +702,11 @@ Stato al **14/12/2026**. Ogni voce ha un ticket su GitHub; ogni versione è una 
 <div class="vc-fase" markdown="1">
 
 ## 0.3 · Acquisti in convenzione e accordi quadro
+
+Stessi prerequisiti della 0.2 ([VC#69](https://github.com/hermescenter/valutazionecomparativa/issues/69); [VC#63](https://github.com/hermescenter/valutazionecomparativa/issues/63)–[VC#65](https://github.com/hermescenter/valutazionecomparativa/issues/65), [VC#70](https://github.com/hermescenter/valutazionecomparativa/issues/70)).
+
+- Comunicazioni massive agli enti sul potenziale risparmio mancato negli acquisti in convenzione e accordo quadro, via Accesso Civico Online, ogni invio approvato da Fabio ([#15](https://github.com/hermescenter/preferiamosoftwarelibero/issues/15)) {:.da}
+- Potenziale di risparmio di tutti gli acquisti rappresentato alle Corti dei conti regionali, con Valutazione Comparativa ([VC#66](https://github.com/hermescenter/valutazionecomparativa/issues/66), [VC#67](https://github.com/hermescenter/valutazionecomparativa/issues/67)) {:.da}
 
 - Studio giuridico: convenzioni, soggetti aggregatori, accordi quadro ([#15](https://github.com/hermescenter/preferiamosoftwarelibero/issues/15)) {:.da}
 
@@ -871,7 +889,7 @@ Carattere: **Titillium Web** (quello di Designers Italia, licenza SIL OFL), in c
 **Nome del gruppo:** Preferiamo Software Libero
 
 **Descrizione del gruppo (max 255 caratteri):**
-> Imprese e associazioni del software libero chiedono alle PA, gara per gara, di poter offrire soluzioni equivalenti libere e in riuso (art. 68 CAD). Aggiornamenti, richieste, risposte e dati aperti.
+> Imprese e associazioni del software libero chiedono alle PA, gara per gara, di poter offrire soluzioni equivalenti libere e in riuso (art. 68 CAD). Aggiornamenti, richieste, risposte e dati aperti. Sito: https://preferiamosoftwarelibero.it
 
 **Nome del bot:** Preferiamo Software Libero Bot · [@PreferiamoSoftwareLiberoBot](https://t.me/PreferiamoSoftwareLiberoBot). Nome, descrizioni e foto si impostano con `python3 strumenti/telegram.py bot`; titolo, descrizione e foto del gruppo con `telegram.py setup`. L'immagine della descrizione del bot si carica solo da BotFather (Edit Description Picture)
 
@@ -879,4 +897,4 @@ Carattere: **Titillium Web** (quello di Designers Italia, licenza SIL OFL), in c
 > Sono il bot di Preferiamo Software Libero. Pubblico il registro delle attività del progetto: gare di software seguite, richieste di chiarimento inviate, risposte degli enti, aggiornamenti del cruscotto. Tutto il lavoro è aperto su GitHub.
 
 **Informazioni brevi (About, max 120 caratteri):**
-> Registro pubblico di Preferiamo Software Libero: richieste alle PA per il software libero e il riuso (art. 68 CAD).
+> Richieste alle PA per il software libero e il riuso (art. 68 CAD). Sito: https://preferiamosoftwarelibero.it

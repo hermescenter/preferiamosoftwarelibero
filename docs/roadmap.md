@@ -1,6 +1,6 @@
 ---
 title: Roadmap
-description: "Versioni e passi di Preferiamo Software Libero: 0.1 richieste di chiarimento nelle gare aperte, 0.2 affidamenti diretti, 0.3 convenzioni e accordi quadro."
+description: "Versioni e passi di Preferiamo Software Libero: 0.1 richieste di chiarimento nelle gare aperte; 0.2 affidamenti diretti e 0.3 convenzioni, con comunicazioni sul risparmio mancato, solo dopo le valutazioni comparative pre-fatte e i modelli econometrici."
 last_modified_at: 2026-12-14
 ---
 
@@ -39,6 +39,12 @@ Stato al **14/12/2026**. Ogni voce ha un ticket su GitHub; ogni versione è una 
 
 ## 0.2 · Affidamenti diretti
 
+**Prerequisiti** (decisione D-13): (1) la base dati completa di valutazioni comparative pre-fatte, pro open source, per le soluzioni più usate ([VC#69](https://github.com/hermescenter/valutazionecomparativa/issues/69)); (2) i modelli econometrici di Valutazione Comparativa ([VC#63](https://github.com/hermescenter/valutazionecomparativa/issues/63), [VC#64](https://github.com/hermescenter/valutazionecomparativa/issues/64), [VC#65](https://github.com/hermescenter/valutazionecomparativa/issues/65), [VC#70](https://github.com/hermescenter/valutazionecomparativa/issues/70)). Solo dopo si apre questa versione.
+
+- Base dati di valutazioni comparative pre-fatte, pro open source ([VC#69](https://github.com/hermescenter/valutazionecomparativa/issues/69)) {:.da}
+- Modelli econometrici e stima del risparmio mancato con incertezza ([VC#63](https://github.com/hermescenter/valutazionecomparativa/issues/63)–[VC#65](https://github.com/hermescenter/valutazionecomparativa/issues/65), [VC#70](https://github.com/hermescenter/valutazionecomparativa/issues/70)) {:.da}
+- Comunicazioni massive agli enti sul potenziale risparmio mancato negli affidamenti diretti di cui si sa che cosa è stato comprato, via Accesso Civico Online, ogni invio approvato da Fabio ([#14]({{ site.repo }}/issues/14)) {:.da}
+
 - Studio giuridico: se e come intervenire senza gara ([#14]({{ site.repo }}/issues/14)) {:.da}
 
 </div>
@@ -46,6 +52,11 @@ Stato al **14/12/2026**. Ogni voce ha un ticket su GitHub; ogni versione è una 
 <div class="vc-fase" markdown="1">
 
 ## 0.3 · Acquisti in convenzione e accordi quadro
+
+Stessi prerequisiti della 0.2 ([VC#69](https://github.com/hermescenter/valutazionecomparativa/issues/69); [VC#63](https://github.com/hermescenter/valutazionecomparativa/issues/63)–[VC#65](https://github.com/hermescenter/valutazionecomparativa/issues/65), [VC#70](https://github.com/hermescenter/valutazionecomparativa/issues/70)).
+
+- Comunicazioni massive agli enti sul potenziale risparmio mancato negli acquisti in convenzione e accordo quadro, via Accesso Civico Online, ogni invio approvato da Fabio ([#15]({{ site.repo }}/issues/15)) {:.da}
+- Potenziale di risparmio di tutti gli acquisti rappresentato alle Corti dei conti regionali, con Valutazione Comparativa ([VC#66](https://github.com/hermescenter/valutazionecomparativa/issues/66), [VC#67](https://github.com/hermescenter/valutazionecomparativa/issues/67)) {:.da}
 
 - Studio giuridico: convenzioni, soggetti aggregatori, accordi quadro ([#15]({{ site.repo }}/issues/15)) {:.da}
 

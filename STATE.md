@@ -35,6 +35,10 @@ Aggiornato al 14/12/2026. Passi che richiedono il tuo account; il resto lo fa Cl
 
 **Progetto.** Legali per schema della richiesta e procura (#4, A-04); altre associazioni a sostegno (#5, A-03; capofila e sostenitori decisi, D-11); criteri di adesione (#6, A-05).
 
+## Versioni 0.2 e 0.3 (D-13)
+
+Si aprono solo dopo la base dati di valutazioni comparative pre-fatte pro open source (valutazionecomparativa#69) e i modelli econometrici (valutazionecomparativa#63-#65, #70). Poi: stima con incertezza del risparmio mancato negli affidamenti diretti (#14) e nelle convenzioni (#15), comunicazioni massive agli enti via ACO con ogni invio approvato da Fabio, potenziale di risparmio alle Corti dei conti regionali (valutazionecomparativa#66, #67).
+
 ## Manca (0.1)
 
 - Immagine della descrizione del bot: solo da BotFather (`docs/brand/png/telegram-bot-descrizione.png`).
