@@ -147,7 +147,7 @@ largo: true
  <li><strong>Come si chiedono i chiarimenti</strong> (estrazione LLM su {estratte} gare): {E(can_txt) or "estrazione non ancora fatta"}.</li>
  <li><strong>Dove si pubblicano le risposte</strong>: {E(pub_txt) or "—"}.</li>
  <li><strong>Prodotti di un produttore indicati</strong> nei documenti: {len(prodotti)}, di cui {oeq} con «o equivalente». Citano software libero, riuso o art. 68 CAD: {sl} gare.</li>
- <li>Gare di software per CPV 48/72: {stato.get('segnale_cpv')}; solo per parole dell'oggetto (da controllare): {stato.get('segnale_testo')}.</li>
+ <li>Lotti di software per CPV 48/72: {stato.get('segnale_cpv')}; solo per parole dell'oggetto (da controllare): {stato.get('segnale_testo')}.</li>
 </ul>
 
 <h2>Per piattaforma</h2>
