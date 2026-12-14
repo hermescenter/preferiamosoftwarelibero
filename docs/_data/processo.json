@@ -1,8 +1,8 @@
 {
  "formato": "psl.processo-chiarimento-gara/1",
- "versione": "0.1",
+ "versione": "0.2",
  "data": "2026-12-14",
- "stato_documento": "proposta (A-07): regole di sollecito, canale piattaforma, seguito e segnalazioni da decidere con Fabio e i legali (#4)",
+ "stato_documento": "proposta (A-07): regole di sollecito, seguiti e segnalazioni da decidere con Fabio e i legali (#4). Decise da Fabio (D-14): solo PEC, niente piattaforme; controllo umano solo nella fase di avvio.",
  "ticket": "#21",
  "nota": "Una sola fonte per la pagina processo.html, per la proposta in Accesso Civico Online (ACO#25) e per i campi del cruscotto (#19). Stati ed esiti seguono il modello a due assi di ACO (spec 03, WF-R01): «stato» dice dove si trova la richiesta, «esito» com'è finita. «aco» indica lo stato o l'esito di ACO uguale, oppure «nuovo» (da aggiungere in ACO per il tipo di richiesta «chiarimenti in gara»), oppure «prima di ACO» (vive solo in questo progetto).",
  "stati": [
@@ -12,7 +12,7 @@
    "fase": "preparazione",
    "chi": "questo progetto, ogni mattina",
    "aco": "prima di ACO",
-   "descrizione": "Gara di software con termine aperto, trovata nella PVL di ANAC, con pagina del bando, documenti, termine e canale dei quesiti (strumenti/gare.py, arricchisci.py, estrai_llm.py)."
+   "descrizione": "Gara di software con termine aperto, trovata nella PVL di ANAC, con pagina del bando, documenti, termine dei quesiti e indirizzo PEC della stazione appaltante (strumenti/gare.py, arricchisci.py, estrai_llm.py)."
   },
   {
    "codice": "scartata",
@@ -34,9 +34,9 @@
    "codice": "approvata",
    "nome": "Approvata",
    "fase": "preparazione",
-   "chi": "una persona (Fabio o chi delega)",
+   "chi": "una persona nella fase di avvio; le regole della campagna a regime",
    "aco": "approvata",
-   "descrizione": "Approvazione umana per campagna e per regole, con un campione da leggere, come la campagna permanente di ACO. Nessun invio senza approvazione (D-04)."
+   "descrizione": "Nella fase di avvio una persona (Fabio o chi delega) approva ogni blocco di richieste, leggendone un campione. A regime l'approvazione è automatica: valgono le regole della campagna già approvate (D-14)."
   },
   {
    "codice": "in_coda",
@@ -68,23 +68,7 @@
    "fase": "invio",
    "chi": "ACO (ricevuta PEC)",
    "aco": "errore_invio",
-   "descrizione": "Mancata consegna o nessuna ricevuta in 24 ore. Si prova un altro indirizzo (bando, IndicePA); se non c'è, si passa alla piattaforma."
-  },
-  {
-   "codice": "da_inviare_in_piattaforma",
-   "nome": "Da inviare in piattaforma",
-   "fase": "invio",
-   "chi": "una persona: impresa aderente o capofila",
-   "aco": "nuovo",
-   "descrizione": "La gara accetta quesiti solo dalla piattaforma di approvvigionamento. ACO prepara testo e link; chi è registrato invia dal proprio account."
-  },
-  {
-   "codice": "inviata_in_piattaforma",
-   "nome": "Inviata in piattaforma",
-   "fase": "invio",
-   "chi": "una persona, registrata in ACO",
-   "aco": "nuovo",
-   "descrizione": "Invio registrato a mano: data, numero o protocollo della piattaforma, chi ha inviato, copia del testo."
+   "descrizione": "Mancata consegna o nessuna ricevuta in 24 ore. Si prova un altro indirizzo (bando, disciplinare, IndicePA); se non c'è, la richiesta si chiude con «non consegnabile»."
   },
   {
    "codice": "in_attesa_risposta",
@@ -92,7 +76,7 @@
    "fase": "attesa",
    "chi": "ACO",
    "aco": "in_attesa_risposta",
-   "descrizione": "Si guardano tre fonti: la casella PEC, la pagina della gara (controllo quotidiano di questo progetto) e la piattaforma (messaggi inoltrati dall'impresa)."
+   "descrizione": "Si guardano due fonti: la casella PEC e la pagina della gara (controllo quotidiano di questo progetto)."
   },
   {
    "codice": "sollecitata",
@@ -106,17 +90,9 @@
    "codice": "da_classificare",
    "nome": "Da classificare",
    "fase": "attesa",
-   "chi": "ACO: LLM con citazioni, poi una persona",
+   "chi": "ACO: LLM con citazioni; una persona nella fase di avvio o sotto soglia",
    "aco": "da_classificare",
-   "descrizione": "È arrivata una risposta o una pubblicazione. L'LLM la legge con lo schema di estrazione; sotto la soglia di confidenza decide una persona."
-  },
-  {
-   "codice": "canale_da_cambiare",
-   "nome": "Canale da cambiare",
-   "fase": "decisione",
-   "chi": "una persona",
-   "aco": "nuovo",
-   "descrizione": "L'ente accetta solo quesiti dalla piattaforma. Se c'è tempo e un aderente registrato si rinvia da lì; altrimenti si chiude con «canale non accessibile»."
+   "descrizione": "È arrivata una risposta o una pubblicazione. L'LLM la legge con lo schema di estrazione; nella fase di avvio una persona conferma ogni esito, a regime solo quelli sotto la soglia di confidenza."
   },
   {
    "codice": "seguito_da_decidere",
@@ -124,7 +100,7 @@
    "fase": "decisione",
    "chi": "una persona",
    "aco": "nuovo (come riesame_da_decidere ed escalation_da_decidere)",
-   "descrizione": "Rifiuto, risposta generica, irricevibile o silenzio. Una persona sceglie uno o più «seguiti» e chiude la richiesta."
+   "descrizione": "Rifiuto, risposta generica, irricevibile o silenzio. Una persona sceglie uno o più «seguiti» e chiude la richiesta. Resta umano anche a regime, perché i seguiti sono atti verso terzi (come ACO, WF-R05); a regime la scelta predefinita «chiudere» si può applicare in blocco."
   },
   {
    "codice": "chiusa",
@@ -197,8 +173,8 @@
    "nome": "Canale non accessibile",
    "valutazione": "sfavorevole",
    "aco": "nuovo",
-   "descrizione": "Quesiti solo dalla piattaforma e nessun aderente registrato, o tempo finito.",
-   "dopo": "Conta negli indicatori: misura le barriere di accesso."
+   "descrizione": "L'ente risponde che accetta quesiti solo dalla piattaforma di approvvigionamento. Non usiamo le piattaforme (D-14): la richiesta si chiude e il caso si misura.",
+   "dopo": "Conta negli indicatori; serve all'analisi delle piattaforme (#22)."
   },
   {
    "codice": "silenzio",
@@ -237,7 +213,7 @@
    "nome": "Non consegnabile",
    "valutazione": "neutra",
    "aco": "non_consegnabile",
-   "descrizione": "Nessun indirizzo PEC valido e nessuna piattaforma utilizzabile.",
+   "descrizione": "Nessun indirizzo PEC valido.",
    "dopo": "Chiusa."
   },
   {
@@ -257,7 +233,7 @@
    "a": "individuata",
    "chi": "questo progetto",
    "guardia": "gara di software con termine aperto nella PVL",
-   "effetti": "termini S_q e S_off dalla scheda e dai documenti",
+   "effetti": "termini S_q e S_off e indirizzo PEC dalla scheda e dai documenti",
    "legale": []
   },
   {
@@ -288,8 +264,8 @@
    "evento": "approvazione",
    "da": "bozza",
    "a": "approvata",
-   "chi": "persona",
-   "guardia": "regole della campagna approvate; campione letto",
+   "chi": "persona, solo nella fase di avvio",
+   "guardia": "campione letto",
    "effetti": "registro delle approvazioni (minuti, correzioni)",
    "legale": [
     "L-03"
@@ -297,10 +273,22 @@
   },
   {
    "id": "P05",
+   "evento": "approvazione.automatica",
+   "da": "bozza",
+   "a": "approvata",
+   "chi": "ACO, a regime",
+   "guardia": "la richiesta rispetta le regole approvate della campagna",
+   "effetti": "nessun intervento umano; campione rivisto a posteriori",
+   "legale": [
+    "L-03"
+   ]
+  },
+  {
+   "id": "P06",
    "evento": "approvazione.negata",
    "da": "bozza",
    "a": "scartata",
-   "chi": "persona",
+   "chi": "persona, nella fase di avvio",
    "guardia": "—",
    "effetti": "motivo registrato",
    "legale": [
@@ -308,28 +296,16 @@
    ]
   },
   {
-   "id": "P06",
-   "evento": "canale.pec",
+   "id": "P07",
+   "evento": "accodamento",
    "da": "approvata",
    "a": "in_coda",
    "chi": "ACO",
-   "guardia": "il bando ammette PEC o non dice nulla",
+   "guardia": "indirizzo PEC noto",
    "effetti": "slot di invio prima di S_inv",
    "legale": [
     "L-01",
     "L-04"
-   ]
-  },
-  {
-   "id": "P07",
-   "evento": "canale.piattaforma",
-   "da": "approvata",
-   "a": "da_inviare_in_piattaforma",
-   "chi": "ACO",
-   "guardia": "il bando ammette solo la piattaforma",
-   "effetti": "testo e link pronti; avviso all'aderente registrato",
-   "legale": [
-    "L-05"
    ]
   },
   {
@@ -368,7 +344,7 @@
    "da": "errore_invio",
    "a": "in_coda",
    "chi": "persona o ACO",
-   "guardia": "indirizzo dal bando o da IndicePA, prima di S_inv",
+   "guardia": "indirizzo dal bando, dal disciplinare o da IndicePA, prima di S_inv",
    "effetti": "—",
    "legale": [
     "L-04"
@@ -378,9 +354,9 @@
    "id": "P12",
    "evento": "pec.nessun_indirizzo",
    "da": "errore_invio",
-   "a": "da_inviare_in_piattaforma oppure chiusa[non_consegnabile]",
-   "chi": "persona",
-   "guardia": "piattaforma utilizzabile?",
+   "a": "chiusa[non_consegnabile]",
+   "chi": "ACO",
+   "guardia": "nessun altro indirizzo",
    "effetti": "—",
    "legale": [
     "L-04"
@@ -388,54 +364,42 @@
   },
   {
    "id": "P13",
-   "evento": "piattaforma.invio_registrato",
-   "da": "da_inviare_in_piattaforma",
-   "a": "inviata_in_piattaforma → in_attesa_risposta",
-   "chi": "persona (impresa o capofila) via web o API di ACO",
-   "guardia": "data, numero della piattaforma, chi ha inviato",
-   "effetti": "calcolo di S_soll",
+   "evento": "termine.quesiti_passato",
+   "da": "bozza, approvata, in_coda",
+   "a": "chiusa[scaduta_prima_dell_invio]",
+   "chi": "ACO (calcolato)",
+   "guardia": "oggi > S_inv",
+   "effetti": "conta negli indicatori di efficienza",
    "legale": [
     "L-05"
    ]
   },
   {
    "id": "P14",
-   "evento": "termine.quesiti_passato",
-   "da": "bozza, approvata, in_coda, da_inviare_in_piattaforma",
-   "a": "chiusa[scaduta_prima_dell_invio]",
-   "chi": "ACO (calcolato)",
-   "guardia": "oggi > S_inv",
-   "effetti": "conta negli indicatori di efficienza",
-   "legale": [
-    "L-07"
-   ]
-  },
-  {
-   "id": "P15",
    "evento": "sollecito",
    "da": "in_attesa_risposta",
    "a": "sollecitata",
    "chi": "ACO, automatico se la campagna lo abilita",
-   "guardia": "S_soll raggiunto e almeno 4 giorni a S_off; un solo sollecito; stesso canale dell'invio",
+   "guardia": "S_soll raggiunto e almeno 4 giorni a S_off; un solo sollecito",
    "effetti": "—",
    "legale": [
-    "L-08"
+    "L-06"
    ]
   },
   {
-   "id": "P16",
+   "id": "P15",
    "evento": "messaggio.ricevuto",
    "da": "in_attesa_risposta, sollecitata",
    "a": "da_classificare",
    "chi": "ACO",
-   "guardia": "PEC dell'ente, pubblicazione trovata nella pagina della gara, messaggio della piattaforma inoltrato",
+   "guardia": "PEC dell'ente o pubblicazione trovata nella pagina della gara",
    "effetti": "estrazione con lo schema psl-chiarimenti-gara",
    "legale": [
-    "L-16"
+    "L-14"
    ]
   },
   {
-   "id": "P17",
+   "id": "P16",
    "evento": "classificazione: presa_in_carico",
    "da": "da_classificare",
    "a": "in_attesa_risposta",
@@ -445,69 +409,45 @@
    "legale": []
   },
   {
-   "id": "P18",
+   "id": "P17",
    "evento": "classificazione: solo_piattaforma",
    "da": "da_classificare",
-   "a": "canale_da_cambiare",
+   "a": "chiusa[canale_non_accessibile]",
    "chi": "ACO o persona",
-   "guardia": "—",
-   "effetti": "piattaforma indicata registrata",
+   "guardia": "l'ente accetta quesiti solo dalla piattaforma",
+   "effetti": "piattaforma indicata registrata (#22)",
    "legale": [
-    "L-06"
+    "L-04"
+   ]
+  },
+  {
+   "id": "P18",
+   "evento": "classificazione: favorevole",
+   "da": "da_classificare",
+   "a": "chiusa[equivalenti_ammessi | bando_rettificato | gia_ammessi]",
+   "chi": "ACO; persona nella fase di avvio o sotto soglia",
+   "guardia": "sopra soglia o confermata",
+   "effetti": "avviso agli aderenti della categoria",
+   "legale": [
+    "L-07",
+    "L-14"
    ]
   },
   {
    "id": "P19",
-   "evento": "canale.cambiato",
-   "da": "canale_da_cambiare",
-   "a": "da_inviare_in_piattaforma",
-   "chi": "persona",
-   "guardia": "c'è un aderente registrato e c'è tempo fino a S_inv",
-   "effetti": "—",
+   "evento": "classificazione: sfavorevole",
+   "da": "da_classificare",
+   "a": "seguito_da_decidere",
+   "chi": "ACO; persona nella fase di avvio o sotto soglia",
+   "guardia": "risposta_generica, rifiuto_motivato, rifiuto_non_motivato, irricevibile",
+   "effetti": "esito_parziale registrato",
    "legale": [
-    "L-05"
+    "L-08",
+    "L-14"
    ]
   },
   {
    "id": "P20",
-   "evento": "canale.nessuna_via",
-   "da": "canale_da_cambiare",
-   "a": "chiusa[canale_non_accessibile]",
-   "chi": "persona",
-   "guardia": "—",
-   "effetti": "conta negli indicatori",
-   "legale": [
-    "L-06"
-   ]
-  },
-  {
-   "id": "P21",
-   "evento": "classificazione: favorevole",
-   "da": "da_classificare",
-   "a": "chiusa[equivalenti_ammessi | bando_rettificato | gia_ammessi]",
-   "chi": "ACO o persona",
-   "guardia": "sopra soglia o confermata",
-   "effetti": "avviso agli aderenti della categoria",
-   "legale": [
-    "L-09",
-    "L-16"
-   ]
-  },
-  {
-   "id": "P22",
-   "evento": "classificazione: sfavorevole",
-   "da": "da_classificare",
-   "a": "seguito_da_decidere",
-   "chi": "ACO o persona",
-   "guardia": "risposta_generica, rifiuto_motivato, rifiuto_non_motivato, irricevibile",
-   "effetti": "esito_parziale registrato",
-   "legale": [
-    "L-10",
-    "L-16"
-   ]
-  },
-  {
-   "id": "P23",
    "evento": "scadenza.offerte",
    "da": "in_attesa_risposta, sollecitata",
    "a": "seguito_da_decidere",
@@ -515,11 +455,11 @@
    "guardia": "oggi > S_off e nessuna risposta",
    "effetti": "esito_parziale = silenzio",
    "legale": [
-    "L-07"
+    "L-05"
    ]
   },
   {
-   "id": "P24",
+   "id": "P21",
    "evento": "seguito.deciso",
    "da": "seguito_da_decidere",
    "a": "chiusa[esito parziale]",
@@ -527,13 +467,13 @@
    "guardia": "uno o più seguiti scelti",
    "effetti": "eventuali nuove pratiche collegate (accesso civico, segnalazione)",
    "legale": [
-    "L-11",
-    "L-12",
-    "L-13"
+    "L-09",
+    "L-10",
+    "L-11"
    ]
   },
   {
-   "id": "P25",
+   "id": "P22",
    "evento": "gara.prorogata",
    "da": "ogni stato aperto",
    "a": "stesso stato",
@@ -543,7 +483,7 @@
    "legale": []
   },
   {
-   "id": "P26",
+   "id": "P23",
    "evento": "gara.rettificata",
    "da": "ogni stato",
    "a": "da_classificare (riapre se chiusa)",
@@ -553,7 +493,7 @@
    "legale": []
   },
   {
-   "id": "P27",
+   "id": "P24",
    "evento": "gara.revocata",
    "da": "ogni stato aperto",
    "a": "chiusa[gara_revocata]",
@@ -563,7 +503,7 @@
    "legale": []
   },
   {
-   "id": "P28",
+   "id": "P25",
    "evento": "risposta.tardiva",
    "da": "chiusa[silenzio]",
    "a": "chiusa[risposta_tardiva]",
@@ -571,11 +511,11 @@
    "guardia": "risposta dopo S_off",
    "effetti": "il contenuto si estrae comunque",
    "legale": [
-    "L-07"
+    "L-05"
    ]
   },
   {
-   "id": "P29",
+   "id": "P26",
    "evento": "ritiro",
    "da": "ogni stato aperto",
    "a": "chiusa[ritirata]",
@@ -583,11 +523,11 @@
    "guardia": "—",
    "effetti": "se già consegnata, comunicazione all'ente",
    "legale": [
-    "L-14"
+    "L-12"
    ]
   },
   {
-   "id": "P30",
+   "id": "P27",
    "evento": "pubblicazione.verificata",
    "da": "chiusa, seguito_da_decidere",
    "a": "stesso stato",
@@ -595,12 +535,12 @@
    "guardia": "—",
    "effetti": "pubblicazione = pubblicata | non_pubblicata | non_verificabile",
    "legale": [
-    "L-09",
-    "L-15"
+    "L-07",
+    "L-13"
    ]
   },
   {
-   "id": "P31",
+   "id": "P28",
    "evento": "aggiudicazione.trovata",
    "da": "chiusa",
    "a": "stesso stato",
@@ -608,7 +548,7 @@
    "guardia": "ogni mese fino a S_agg",
    "effetti": "aggiudicatario, soluzione libera sì/no, offerta di un aderente sì/no",
    "legale": [
-    "L-15"
+    "L-13"
    ]
   }
  ],
@@ -679,7 +619,7 @@
   },
   {
    "codice": "documenti_non_accessibili",
-   "descrizione": "Documenti di gara non leggibili senza registrazione e nessun aderente registrato."
+   "descrizione": "Documenti di gara non leggibili senza registrazione alla piattaforma: non si può preparare la richiesta."
   },
   {
    "codice": "duplicata",
@@ -728,7 +668,7 @@
    "fase": "2-4",
    "transizioni": [
     "P03",
-    "P06"
+    "P07"
    ],
    "facciamo": "La capofila (ASSOLI) invia la richiesta di chiarimenti in nome e per conto delle imprese aderenti, con procura, anche se nessuna di loro ha ancora presentato offerta o manifestazione di interesse.",
    "base": "Codice dei contratti pubblici (d.lgs. 36/2023): disciplina delle informazioni supplementari e dei chiarimenti ai concorrenti [da verificare, articolo da individuare].",
@@ -765,18 +705,19 @@
   },
   {
    "id": "L-03",
-   "titolo": "Approvazione per regole e in blocco",
+   "titolo": "Approvazione umana solo nella fase di avvio, poi automatica per regole",
    "fase": "3",
    "transizioni": [
     "P04",
-    "P05"
+    "P05",
+    "P06"
    ],
-   "facciamo": "Una persona approva le regole della campagna e legge un campione; le richieste che rispettano le regole partono senza essere lette una per una.",
+   "facciamo": "Nella fase di avvio una persona approva ogni blocco di richieste leggendo un campione. A regime le richieste che rispettano le regole della campagna partono senza approvazione umana; un campione si rivede dopo l'invio (D-14).",
    "base": "Responsabilità della capofila verso le imprese (procura) e verso gli enti [da verificare].",
    "base_url": null,
-   "rischi": "Una richiesta sbagliata (gara non pertinente, prodotto non citato) inviata a nome delle imprese.",
-   "domanda": "Il controllo a campione è sufficiente rispetto agli obblighi del mandatario? Serve un'approvazione espressa delle imprese per categoria o per gara?",
-   "alternative": "Approvazione gara per gara (costosa: circa 4-5 richieste al giorno secondo il backtesting).",
+   "rischi": "Una richiesta sbagliata (gara non pertinente, prodotto non citato) inviata a nome delle imprese senza che una persona l'abbia vista.",
+   "domanda": "L'invio automatico a regime, senza controllo umano della singola richiesta, è compatibile con gli obblighi del mandatario verso le imprese e verso gli enti? Le imprese devono approvare le regole della campagna? Che cosa deve dire la procura?",
+   "alternative": "Approvazione umana sempre, in blocco con campione.",
    "parere": {
     "stato": "da_esaminare",
     "data": null,
@@ -786,19 +727,20 @@
   },
   {
    "id": "L-04",
-   "titolo": "PEC quando il bando non indica il canale",
+   "titolo": "Solo PEC, anche quando la gara si svolge su una piattaforma",
    "fase": "4",
    "transizioni": [
-    "P06",
+    "P07",
     "P11",
-    "P12"
+    "P12",
+    "P17"
    ],
-   "facciamo": "Se il bando non dice come porre i quesiti, la richiesta va per PEC all'indirizzo della stazione appaltante (bando o IndicePA).",
+   "facciamo": "Le richieste partono solo per PEC all'indirizzo della stazione appaltante (bando, disciplinare o IndicePA), anche quando il bando dice di porre i quesiti dalla piattaforma. Non usiamo le piattaforme (D-14). Se l'ente risponde «solo dalla piattaforma», la richiesta si chiude come «canale non accessibile» e si misura (#22).",
    "base": "Digitalizzazione del ciclo di vita dei contratti e uso delle piattaforme di approvvigionamento nel d.lgs. 36/2023 [da verificare, articoli da individuare].",
    "base_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2023-03-31;36",
-   "rischi": "La PEC può essere considerata un canale non ammesso, anche se il bando non lo esclude.",
-   "domanda": "Un quesito inviato per PEC è valido quando la gara si svolge su una piattaforma e il bando non indica il canale? L'ente è tenuto a rispondere o a indicare il canale corretto?",
-   "alternative": "Usare sempre la piattaforma quando la gara si svolge su una piattaforma.",
+   "rischi": "La PEC può essere considerata un canale non ammesso e la richiesta ignorata o dichiarata irricevibile.",
+   "domanda": "Un quesito per PEC è valido o almeno ricevibile quando il disciplinare indica la piattaforma per i quesiti? L'ente è tenuto a rispondere, a girarlo sulla piattaforma o a indicare il canale corretto? Il quadro cambia se la PEC non è una richiesta di chiarimenti del concorrente ma una segnalazione della capofila?",
+   "alternative": "Inviare comunque, con una formula che chieda all'ente di pubblicare il chiarimento per tutti; oppure non inviare quando il disciplinare esclude la PEC (scarto con motivo).",
    "parere": {
     "stato": "da_esaminare",
     "data": null,
@@ -808,55 +750,12 @@
   },
   {
    "id": "L-05",
-   "titolo": "Quesito in piattaforma inviato da un'impresa aderente",
-   "fase": "4",
-   "transizioni": [
-    "P07",
-    "P13",
-    "P19"
-   ],
-   "facciamo": "Se la gara accetta quesiti solo dalla piattaforma, un'impresa aderente registrata invia il testo comune dal proprio account, citando l'iniziativa, e registra l'invio in Accesso Civico Online.",
-   "base": "Regole della piattaforma e del disciplinare; disciplina della concorrenza (L. 287/1990) per il coordinamento fra imprese concorrenti [da verificare].",
-   "base_url": null,
-   "rischi": "L'impresa diventa riconoscibile come possibile concorrente; un'iniziativa comune fra concorrenti potrebbe essere letta come coordinamento.",
-   "domanda": "Un'impresa può porre un quesito «per conto» di un'iniziativa comune? Il testo comune fra più imprese concorrenti crea rischi di intesa o di scambio di informazioni? Quali cautele (nessuno scambio su prezzi e offerte, testo pubblico)?",
-   "alternative": "Solo la capofila, se la piattaforma la ammette come utente; altrimenti esito «canale non accessibile».",
-   "parere": {
-    "stato": "da_esaminare",
-    "data": null,
-    "sintesi": null,
-    "riferimento": null
-   }
-  },
-  {
-   "id": "L-06",
-   "titolo": "Canale non ammesso: chiedere comunque la pubblicazione",
-   "fase": "4-5",
-   "transizioni": [
-    "P18",
-    "P20"
-   ],
-   "facciamo": "Se nessuno può usare la piattaforma, la PEC chiede all'ente di accettare il quesito o di pubblicare comunque il chiarimento per tutti.",
-   "base": "Parità di trattamento fra concorrenti e trasparenza degli atti di gara [da verificare].",
-   "base_url": null,
-   "rischi": "L'ente non è tenuto a farlo; il messaggio può sembrare una pressione.",
-   "domanda": "È opportuno inviare questa PEC? Con quale formula?",
-   "alternative": "Chiudere con «canale non accessibile» e solo misurarlo.",
-   "parere": {
-    "stato": "da_esaminare",
-    "data": null,
-    "sintesi": null,
-    "riferimento": null
-   }
-  },
-  {
-   "id": "L-07",
    "titolo": "Termini: invio, risposta, risposta tardiva",
    "fase": "4-5",
    "transizioni": [
-    "P14",
-    "P23",
-    "P28"
+    "P13",
+    "P20",
+    "P25"
    ],
    "facciamo": "Ultimo invio 1 giorno lavorativo prima del termine dei quesiti del bando (10 giorni prima delle offerte se il termine manca); senza risposta entro la scadenza delle offerte l'esito è «silenzio»; una risposta dopo la scadenza è «tardiva».",
    "base": "Termini per le richieste e per le risposte ai chiarimenti nel d.lgs. 36/2023 e nel disciplinare [da verificare].",
@@ -872,11 +771,11 @@
    }
   },
   {
-   "id": "L-08",
+   "id": "L-06",
    "titolo": "Sollecito",
    "fase": "5",
    "transizioni": [
-    "P15"
+    "P14"
    ],
    "facciamo": "Un solo sollecito, automatico, sullo stesso canale, 5 giorni lavorativi dopo l'invio se mancano almeno 4 giorni alle offerte.",
    "base": "Nessun obbligo specifico; prassi [da verificare].",
@@ -892,12 +791,12 @@
    }
   },
   {
-   "id": "L-09",
+   "id": "L-07",
    "titolo": "Pubblicazione delle risposte e informazione agli aderenti",
    "fase": "5-6",
    "transizioni": [
-    "P21",
-    "P30"
+    "P18",
+    "P27"
    ],
    "facciamo": "Controlliamo ogni giorno se la risposta è pubblicata nella pagina della gara; se è favorevole avvisiamo le imprese aderenti della categoria; se non è pubblicata possiamo chiedere la pubblicazione.",
    "base": "Parità di trattamento fra concorrenti; obbligo di rendere noti i chiarimenti a tutti [da verificare].",
@@ -913,11 +812,11 @@
    }
   },
   {
-   "id": "L-10",
+   "id": "L-08",
    "titolo": "Irricevibilità e risposta generica",
    "fase": "5",
    "transizioni": [
-    "P22"
+    "P19"
    ],
    "facciamo": "Registriamo il motivo; una persona decide il seguito (di solito chiudere).",
    "base": "[da verificare]",
@@ -933,14 +832,14 @@
    }
   },
   {
-   "id": "L-11",
+   "id": "L-09",
    "titolo": "Secondo quesito dopo un rifiuto",
    "fase": "5",
    "transizioni": [
-    "P24"
+    "P21"
    ],
    "facciamo": "Se c'è tempo, un secondo quesito più preciso (per esempio sulla valutazione comparativa o sulle ragioni tecniche del no).",
-   "base": "Come L-01 e L-07.",
+   "base": "Come L-01 e L-05.",
    "base_url": null,
    "rischi": "Aggravio per l'ente; percezione di insistenza.",
    "domanda": "Un secondo quesito è ammissibile e opportuno? Entro quali limiti?",
@@ -953,11 +852,11 @@
    }
   },
   {
-   "id": "L-12",
+   "id": "L-10",
    "titolo": "Accesso civico alla valutazione comparativa (art. 68 CAD)",
    "fase": "5",
    "transizioni": [
-    "P24"
+    "P21"
    ],
    "facciamo": "Se l'ente dice di aver fatto la valutazione comparativa, chiediamo l'atto con un accesso civico generalizzato, come nuova pratica di Accesso Civico Online collegata, con Valutazione Comparativa.",
    "base": "Art. 68 CAD; art. 5, comma 2, d.lgs. 33/2013 (accesso civico generalizzato); accesso agli atti di gara nel d.lgs. 36/2023 durante la procedura [da verificare].",
@@ -973,11 +872,11 @@
    }
   },
   {
-   "id": "L-13",
+   "id": "L-11",
    "titolo": "Segnalazioni ad ANAC o AgID",
    "fase": "5",
    "transizioni": [
-    "P24"
+    "P21"
    ],
    "facciamo": "Mai automatica: solo con il parere dei legali e l'approvazione di Fabio, caso per caso (come in ACO, WF-R05).",
    "base": "Poteri di vigilanza di ANAC sui contratti pubblici e di AgID sull'attuazione del CAD [da verificare].",
@@ -993,11 +892,11 @@
    }
   },
   {
-   "id": "L-14",
+   "id": "L-12",
    "titolo": "Ritiro della procura e della richiesta",
    "fase": "tutte",
    "transizioni": [
-    "P29"
+    "P26"
    ],
    "facciamo": "Un'impresa può ritirare l'adesione in ogni momento; se non restano aderenti per la categoria, la richiesta si ritira e, se già consegnata, lo si comunica all'ente.",
    "base": "Disciplina del mandato con rappresentanza (codice civile) [da verificare].",
@@ -1013,12 +912,12 @@
    }
   },
   {
-   "id": "L-15",
+   "id": "L-13",
    "titolo": "Dati pubblicati nel cruscotto",
    "fase": "6",
    "transizioni": [
-    "P30",
-    "P31"
+    "P27",
+    "P28"
    ],
    "facciamo": "Pubblichiamo ogni richiesta con ente, gara, esito, testo della risposta e link; i nomi presenti negli atti di gara sono pubblici (D-08).",
    "base": "Regolamento (UE) 2016/679 (minimizzazione); pubblicità degli atti di gara [da verificare].",
@@ -1034,15 +933,15 @@
    }
   },
   {
-   "id": "L-16",
+   "id": "L-14",
    "titolo": "Lettura delle risposte con un LLM",
    "fase": "5",
    "transizioni": [
-    "P16",
-    "P21",
-    "P22"
+    "P15",
+    "P18",
+    "P19"
    ],
-   "facciamo": "Un LLM propone esito e campi con citazioni letterali; il software li controlla; una persona conferma sotto la soglia di confidenza. Lo stato non cambia mai per decisione del solo LLM.",
+   "facciamo": "Un LLM propone esito e campi con citazioni letterali; il software li controlla. Nella fase di avvio una persona conferma ogni esito; a regime solo quelli sotto la soglia di confidenza. Lo stato non cambia mai per decisione del solo LLM senza controlli.",
    "base": "Responsabilità della capofila sulle decisioni prese [da verificare]; trattamento dei dati nelle risposte.",
    "base_url": null,
    "rischi": "Un esito sbagliato pubblicato nel cruscotto.",
@@ -1062,5 +961,10 @@
   "ammesso_con_modifiche": "ammesso con le modifiche indicate",
   "non_ammesso": "non ammesso: va tolto o cambiato",
   "serve_approfondimento": "serve un approfondimento"
+ },
+ "fasi_controllo": {
+  "avvio": "Fase di avvio (prime campagne, durata decisa da Fabio): una persona approva ogni blocco di richieste leggendo un campione e conferma ogni esito letto dall'LLM.",
+  "regime": "A regime: approvazione automatica per regole della campagna già approvate; esiti confermati da una persona solo sotto la soglia di confidenza; campione rivisto a posteriori. Restano sempre umani i seguiti verso terzi (secondo quesito, accesso civico, segnalazioni).",
+  "decisione": "D-14 (Fabio, 14/12/2026)"
  }
 }

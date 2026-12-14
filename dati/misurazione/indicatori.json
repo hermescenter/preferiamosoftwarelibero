@@ -1,6 +1,6 @@
 {
  "formato": "Indicatori di Preferiamo Software Libero nel formato dei KPI dichiarativi di Accesso Civico Online (spec 20 § 5, aco.risposte.kpi.calcola). Campi di ACO: codice, nome, misura, su, filtro, numeratore, valore, divisore, per, unita. Campi solo di questo progetto (ACO li ignora): famiglia, descrizione, perche, fonte, viste (gruppi da mostrare nel cruscotto). Ticket #19.",
- "versione": "0.2",
+ "versione": "0.3",
  "data": "2026-12-14",
  "famiglie": {
   "risultato": "Che cosa cambia negli acquisti: soluzioni equivalenti ammesse, bandi rettificati, gare vinte con software libero o in riuso.",
@@ -143,7 +143,7 @@
      "mese_invio"
     ],
     [
-     "canale"
+     "canale_bando"
     ]
    ]
   },
@@ -168,7 +168,7 @@
      "tipo_ente"
     ],
     [
-     "canale"
+     "canale_bando"
     ]
    ]
   },
@@ -305,14 +305,17 @@
     "esito_chiarimento": "canale_non_accessibile"
    },
    "unita": "%",
-   "descrizione": "Richieste preparate che non si possono inviare o che l'ente non accetta: quesiti solo dalla piattaforma e nessun aderente registrato.",
-   "perche": "Misura la barriera delle piattaforme per chi non è già registrato.",
-   "fonte": "Accesso Civico Online (stato canale_da_cambiare) e documenti di gara",
+   "descrizione": "Richieste inviate per PEC a cui l'ente risponde che accetta quesiti solo dalla piattaforma di approvvigionamento (che non usiamo, D-14).",
+   "perche": "Misura quante gare si chiudono alla PEC: serve all'analisi delle piattaforme (#22).",
+   "fonte": "Accesso Civico Online (campo canale_richiesto dello schema di estrazione) e disciplinari (#22)",
    "viste": [
     [
      "canale_bando"
     ]
-   ]
+   ],
+   "filtro": {
+    "inviata": true
+   }
   },
   {
    "codice": "inviate_in_tempo",
@@ -324,15 +327,12 @@
     "inviata": true
    },
    "unita": "%",
-   "descrizione": "Richieste inviate (PEC o piattaforma) su tutte quelle preparate: le altre scadono prima dell'invio o non hanno un canale accessibile.",
+   "descrizione": "Richieste inviate per PEC su tutte quelle preparate: le altre scadono prima dell'invio.",
    "perche": "Il backtesting mostra finestre brevi: misura quante gare perdiamo per i tempi.",
    "fonte": "Questo progetto (preparazione) e Accesso Civico Online (invio)",
    "viste": [
     [
      "tipo_procedura"
-    ],
-    [
-     "canale_bando"
     ]
    ]
   },
@@ -363,7 +363,7 @@
    },
    "valore": "minuti_umani",
    "unita": "minuti",
-   "descrizione": "Minuti di controllo e approvazione umana per richiesta inviata, media.",
+   "descrizione": "Minuti di lavoro umano per richiesta inviata, media: approvazione nella fase di avvio, conferme sotto soglia, seguiti.",
    "perche": "Dice quante richieste può reggere la capofila.",
    "fonte": "Accesso Civico Online: registro delle approvazioni",
    "viste": [
@@ -418,8 +418,8 @@
     "approvazione_con_modifiche": true
    },
    "unita": "%",
-   "descrizione": "Richieste che la persona che approva ha dovuto correggere prima dell'invio.",
-   "perche": "Misura la qualità della preparazione automatica.",
+   "descrizione": "Richieste che la persona che approva ha dovuto correggere prima dell'invio, nella fase di avvio (D-14).",
+   "perche": "Misura la qualità della preparazione automatica: decide quando passare all'approvazione automatica.",
    "fonte": "Accesso Civico Online: registro delle approvazioni",
    "viste": [
     [

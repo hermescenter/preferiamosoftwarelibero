@@ -1,14 +1,14 @@
 {
  "dimostrazione": true,
  "righe": 180,
- "indicatori_versione": "0.2",
+ "indicatori_versione": "0.3",
  "calcolato_con": "aco.risposte.kpi.calcola",
  "kpi": {
   "equivalenti_ammessi": {
    "totale": {
     "gruppo": {},
-    "valore": 28.6,
-    "n": 105
+    "valore": 40.7,
+    "n": 91
    },
    "viste": [
     {
@@ -20,56 +20,56 @@
        "gruppo": {
         "tipo_ente": "altro ente"
        },
-       "valore": 11.1,
-       "n": 9
+       "valore": 0.0,
+       "n": 4
       },
       {
        "gruppo": {
         "tipo_ente": "azienda sanitaria"
        },
-       "valore": 45.5,
-       "n": 22
+       "valore": 28.6,
+       "n": 21
       },
       {
        "gruppo": {
         "tipo_ente": "centrale di committenza"
        },
-       "valore": 27.3,
-       "n": 11
+       "valore": 75.0,
+       "n": 4
       },
       {
        "gruppo": {
         "tipo_ente": "comune"
        },
-       "valore": 20.7,
-       "n": 29
+       "valore": 35.3,
+       "n": 34
       },
       {
        "gruppo": {
         "tipo_ente": "ministero o ente nazionale"
        },
-       "valore": 28.6,
+       "valore": 71.4,
        "n": 7
       },
       {
        "gruppo": {
         "tipo_ente": "regione o ente regionale"
        },
-       "valore": 25.0,
-       "n": 8
+       "valore": 80.0,
+       "n": 5
       },
       {
        "gruppo": {
         "tipo_ente": "scuola"
        },
-       "valore": 16.7,
-       "n": 6
+       "valore": 33.3,
+       "n": 3
       },
       {
        "gruppo": {
         "tipo_ente": "università o ricerca"
        },
-       "valore": 38.5,
+       "valore": 46.2,
        "n": 13
       }
      ]
@@ -83,71 +83,71 @@
        "gruppo": {
         "categoria": "GIS e territorio"
        },
-       "valore": 0.0,
-       "n": 7
+       "valore": 36.4,
+       "n": 11
       },
       {
        "gruppo": {
         "categoria": "contabilità ed ERP"
        },
-       "valore": 20.0,
-       "n": 10
+       "valore": 11.1,
+       "n": 9
       },
       {
        "gruppo": {
         "categoria": "gestione documentale e protocollo"
        },
-       "valore": 25.0,
-       "n": 8
+       "valore": 33.3,
+       "n": 15
       },
       {
        "gruppo": {
         "categoria": "infrastruttura e cloud"
        },
-       "valore": 25.0,
-       "n": 12
+       "valore": 33.3,
+       "n": 9
       },
       {
        "gruppo": {
         "categoria": "posta e collaborazione"
        },
-       "valore": 18.2,
-       "n": 11
+       "valore": 57.1,
+       "n": 7
       },
       {
        "gruppo": {
         "categoria": "sanità: cartella clinica"
        },
-       "valore": 18.8,
-       "n": 16
+       "valore": 42.9,
+       "n": 7
       },
       {
        "gruppo": {
         "categoria": "servizi online al cittadino"
        },
-       "valore": 27.3,
-       "n": 11
+       "valore": 40.0,
+       "n": 10
       },
       {
        "gruppo": {
         "categoria": "sicurezza informatica"
+       },
+       "valore": 55.6,
+       "n": 9
+      },
+      {
+       "gruppo": {
+        "categoria": "sito web e CMS"
        },
        "valore": 50.0,
        "n": 8
       },
       {
        "gruppo": {
-        "categoria": "sito web e CMS"
-       },
-       "valore": 54.5,
-       "n": 11
-      },
-      {
-       "gruppo": {
         "categoria": "suite per l'ufficio"
        },
-       "valore": 45.5,
-       "n": 11
+       "valore": 66.7,
+       "n": 6
       }
      ]
     }
@@ -156,8 +156,8 @@
   "bandi_rettificati": {
    "totale": {
     "gruppo": {},
-    "valore": 3.4,
-    "n": 148
+    "valore": 5.0,
+    "n": 159
    },
    "viste": [
     {
@@ -170,55 +170,55 @@
         "tipo_ente": "altro ente"
        },
        "valore": 0.0,
-       "n": 9
+       "n": 7
       },
       {
        "gruppo": {
         "tipo_ente": "azienda sanitaria"
        },
-       "valore": 10.3,
-       "n": 29
+       "valore": 0.0,
+       "n": 31
       },
       {
        "gruppo": {
         "tipo_ente": "centrale di committenza"
        },
-       "valore": 0.0,
-       "n": 12
+       "valore": 16.7,
+       "n": 6
       },
       {
        "gruppo": {
         "tipo_ente": "comune"
        },
-       "valore": 2.0,
-       "n": 51
+       "valore": 4.2,
+       "n": 71
       },
       {
        "gruppo": {
         "tipo_ente": "ministero o ente nazionale"
        },
-       "valore": 0.0,
-       "n": 12
+       "valore": 5.9,
+       "n": 17
       },
       {
        "gruppo": {
         "tipo_ente": "regione o ente regionale"
        },
-       "valore": 9.1,
-       "n": 11
+       "valore": 12.5,
+       "n": 8
       },
       {
        "gruppo": {
         "tipo_ente": "scuola"
        },
        "valore": 0.0,
-       "n": 10
+       "n": 5
       },
       {
        "gruppo": {
         "tipo_ente": "università o ricerca"
        },
-       "valore": 0.0,
+       "valore": 14.3,
        "n": 14
       }
      ]
@@ -228,8 +228,8 @@
   "aggiudicate_software_libero": {
    "totale": {
     "gruppo": {},
-    "valore": 9.0,
-    "n": 100
+    "valore": 6.1,
+    "n": 82
    },
    "viste": [
     {
@@ -242,70 +242,70 @@
         "categoria": "GIS e territorio"
        },
        "valore": 0.0,
-       "n": 5
-      },
-      {
-       "gruppo": {
-        "categoria": "contabilità ed ERP"
-       },
-       "valore": 14.3,
-       "n": 7
-      },
-      {
-       "gruppo": {
-        "categoria": "gestione documentale e protocollo"
-       },
-       "valore": 0.0,
-       "n": 8
-      },
-      {
-       "gruppo": {
-        "categoria": "infrastruttura e cloud"
-       },
-       "valore": 18.2,
        "n": 11
       },
       {
        "gruppo": {
-        "categoria": "posta e collaborazione"
-       },
-       "valore": 8.3,
-       "n": 12
-      },
-      {
-       "gruppo": {
-        "categoria": "sanità: cartella clinica"
-       },
-       "valore": 0.0,
-       "n": 17
-      },
-      {
-       "gruppo": {
-        "categoria": "servizi online al cittadino"
-       },
-       "valore": 11.1,
-       "n": 9
-      },
-      {
-       "gruppo": {
-        "categoria": "sicurezza informatica"
+        "categoria": "contabilità ed ERP"
        },
        "valore": 12.5,
        "n": 8
       },
       {
        "gruppo": {
+        "categoria": "gestione documentale e protocollo"
+       },
+       "valore": 7.1,
+       "n": 14
+      },
+      {
+       "gruppo": {
+        "categoria": "infrastruttura e cloud"
+       },
+       "valore": 12.5,
+       "n": 8
+      },
+      {
+       "gruppo": {
+        "categoria": "posta e collaborazione"
+       },
+       "valore": 14.3,
+       "n": 7
+      },
+      {
+       "gruppo": {
+        "categoria": "sanità: cartella clinica"
+       },
+       "valore": 0.0,
+       "n": 5
+      },
+      {
+       "gruppo": {
+        "categoria": "servizi online al cittadino"
+       },
+       "valore": 0.0,
+       "n": 5
+      },
+      {
+       "gruppo": {
+        "categoria": "sicurezza informatica"
+       },
+       "valore": 9.1,
+       "n": 11
+      },
+      {
+       "gruppo": {
         "categoria": "sito web e CMS"
        },
-       "valore": 16.7,
-       "n": 12
+       "valore": 0.0,
+       "n": 4
       },
       {
        "gruppo": {
         "categoria": "suite per l'ufficio"
        },
-       "valore": 9.1,
-       "n": 11
+       "valore": 0.0,
+       "n": 9
       }
      ]
     }
@@ -314,16 +314,16 @@
   "offerte_aderenti": {
    "totale": {
     "gruppo": {},
-    "valore": 29.7,
-    "n": 148
+    "valore": 24.5,
+    "n": 159
    },
    "viste": []
   },
   "importo_con_equivalenti": {
    "totale": {
     "gruppo": {},
-    "valore": 6979900.0,
-    "n": 30
+    "valore": 10199400.0,
+    "n": 37
    },
    "viste": [
     {
@@ -333,59 +333,52 @@
      "gruppi": [
       {
        "gruppo": {
-        "tipo_ente": "altro ente"
-       },
-       "valore": 125800.0,
-       "n": 1
-      },
-      {
-       "gruppo": {
         "tipo_ente": "azienda sanitaria"
        },
-       "valore": 2821200.0,
-       "n": 10
+       "valore": 815200.0,
+       "n": 6
       },
       {
        "gruppo": {
         "tipo_ente": "centrale di committenza"
        },
-       "valore": 920800.0,
+       "valore": 362300.0,
        "n": 3
       },
       {
        "gruppo": {
         "tipo_ente": "comune"
        },
-       "valore": 1322200.0,
-       "n": 6
+       "valore": 4049000.0,
+       "n": 12
       },
       {
        "gruppo": {
         "tipo_ente": "ministero o ente nazionale"
        },
-       "valore": 199100.0,
-       "n": 2
+       "valore": 745100.0,
+       "n": 5
       },
       {
        "gruppo": {
         "tipo_ente": "regione o ente regionale"
        },
-       "valore": 144300.0,
-       "n": 2
+       "valore": 1574900.0,
+       "n": 4
       },
       {
        "gruppo": {
         "tipo_ente": "scuola"
        },
-       "valore": 151700.0,
+       "valore": 60300.0,
        "n": 1
       },
       {
        "gruppo": {
         "tipo_ente": "università o ricerca"
        },
-       "valore": 1294800.0,
-       "n": 5
+       "valore": 2592600.0,
+       "n": 6
       }
      ]
     }
@@ -394,8 +387,8 @@
   "richieste_inviate": {
    "totale": {
     "gruppo": {},
-    "valore": 148,
-    "n": 148
+    "valore": 159,
+    "n": 159
    },
    "viste": [
     {
@@ -407,15 +400,15 @@
        "gruppo": {
         "mese_invio": "2026-01"
        },
-       "valore": 13,
-       "n": 13
+       "valore": 9,
+       "n": 9
       },
       {
        "gruppo": {
         "mese_invio": "2026-02"
        },
-       "valore": 9,
-       "n": 9
+       "valore": 12,
+       "n": 12
       },
       {
        "gruppo": {
@@ -428,8 +421,8 @@
        "gruppo": {
         "mese_invio": "2026-04"
        },
-       "valore": 17,
-       "n": 17
+       "valore": 15,
+       "n": 15
       },
       {
        "gruppo": {
@@ -442,64 +435,71 @@
        "gruppo": {
         "mese_invio": "2026-06"
        },
-       "valore": 10,
-       "n": 10
+       "valore": 9,
+       "n": 9
       },
       {
        "gruppo": {
         "mese_invio": "2026-07"
        },
-       "valore": 16,
-       "n": 16
+       "valore": 20,
+       "n": 20
       },
       {
        "gruppo": {
         "mese_invio": "2026-08"
        },
-       "valore": 16,
-       "n": 16
+       "valore": 9,
+       "n": 9
       },
       {
        "gruppo": {
         "mese_invio": "2026-09"
        },
-       "valore": 19,
-       "n": 19
+       "valore": 26,
+       "n": 26
       },
       {
        "gruppo": {
         "mese_invio": "2026-10"
+       },
+       "valore": 20,
+       "n": 20
+      },
+      {
+       "gruppo": {
+        "mese_invio": "2026-11"
+       },
+       "valore": 13,
+       "n": 13
+      }
+     ]
+    },
+    {
+     "per": [
+      "canale_bando"
+     ],
+     "gruppi": [
+      {
+       "gruppo": {
+        "canale_bando": "non_indicato"
+       },
+       "valore": 97,
+       "n": 97
+      },
+      {
+       "gruppo": {
+        "canale_bando": "pec"
        },
        "valore": 15,
        "n": 15
       },
       {
        "gruppo": {
-        "mese_invio": "2026-11"
+        "canale_bando": "piattaforma"
        },
-       "valore": 7,
-       "n": 7
-      }
-     ]
-    },
-    {
-     "per": [
-      "canale"
-     ],
-     "gruppi": [
-      {
-       "gruppo": {
-        "canale": "pec"
-       },
-       "valore": 99,
-       "n": 99
-      },
-      {
-       "gruppo": {
-        "canale": "piattaforma"
-       },
-       "valore": 49,
-       "n": 49
+       "valore": 47,
+       "n": 47
       }
      ]
     }
@@ -508,8 +508,8 @@
   "risposte_entro_termine": {
    "totale": {
     "gruppo": {},
-    "valore": 68.2,
-    "n": 148
+    "valore": 55.3,
+    "n": 159
    },
    "viste": [
     {
@@ -521,50 +521,50 @@
        "gruppo": {
         "tipo_ente": "altro ente"
        },
-       "valore": 100.0,
-       "n": 9
+       "valore": 42.9,
+       "n": 7
       },
       {
        "gruppo": {
         "tipo_ente": "azienda sanitaria"
        },
-       "valore": 75.9,
-       "n": 29
+       "valore": 67.7,
+       "n": 31
       },
       {
        "gruppo": {
         "tipo_ente": "centrale di committenza"
        },
-       "valore": 91.7,
-       "n": 12
+       "valore": 66.7,
+       "n": 6
       },
       {
        "gruppo": {
         "tipo_ente": "comune"
        },
-       "valore": 54.9,
-       "n": 51
+       "valore": 46.5,
+       "n": 71
       },
       {
        "gruppo": {
         "tipo_ente": "ministero o ente nazionale"
        },
-       "valore": 58.3,
-       "n": 12
+       "valore": 41.2,
+       "n": 17
       },
       {
        "gruppo": {
         "tipo_ente": "regione o ente regionale"
        },
-       "valore": 54.5,
-       "n": 11
+       "valore": 62.5,
+       "n": 8
       },
       {
        "gruppo": {
         "tipo_ente": "scuola"
        },
        "valore": 60.0,
-       "n": 10
+       "n": 5
       },
       {
        "gruppo": {
@@ -577,22 +577,29 @@
     },
     {
      "per": [
-      "canale"
+      "canale_bando"
      ],
      "gruppi": [
       {
        "gruppo": {
-        "canale": "pec"
+        "canale_bando": "non_indicato"
        },
-       "valore": 67.7,
-       "n": 99
+       "valore": 66.0,
+       "n": 97
       },
       {
        "gruppo": {
-        "canale": "piattaforma"
+        "canale_bando": "pec"
        },
-       "valore": 69.4,
-       "n": 49
+       "valore": 53.3,
+       "n": 15
+      },
+      {
+       "gruppo": {
+        "canale_bando": "piattaforma"
+       },
+       "valore": 34.0,
+       "n": 47
       }
      ]
     }
@@ -601,8 +608,8 @@
   "sollecitate": {
    "totale": {
     "gruppo": {},
-    "valore": 35.1,
-    "n": 148
+    "valore": 34.6,
+    "n": 159
    },
    "viste": [
     {
@@ -614,56 +621,56 @@
        "gruppo": {
         "tipo_ente": "altro ente"
        },
-       "valore": 22.2,
-       "n": 9
+       "valore": 28.6,
+       "n": 7
       },
       {
        "gruppo": {
         "tipo_ente": "azienda sanitaria"
        },
-       "valore": 31.0,
-       "n": 29
+       "valore": 32.3,
+       "n": 31
       },
       {
        "gruppo": {
         "tipo_ente": "centrale di committenza"
        },
-       "valore": 25.0,
-       "n": 12
+       "valore": 33.3,
+       "n": 6
       },
       {
        "gruppo": {
         "tipo_ente": "comune"
        },
-       "valore": 43.1,
-       "n": 51
+       "valore": 39.4,
+       "n": 71
       },
       {
        "gruppo": {
         "tipo_ente": "ministero o ente nazionale"
        },
-       "valore": 33.3,
-       "n": 12
+       "valore": 41.2,
+       "n": 17
       },
       {
        "gruppo": {
         "tipo_ente": "regione o ente regionale"
        },
-       "valore": 36.4,
-       "n": 11
+       "valore": 25.0,
+       "n": 8
       },
       {
        "gruppo": {
         "tipo_ente": "scuola"
        },
-       "valore": 50.0,
-       "n": 10
+       "valore": 40.0,
+       "n": 5
       },
       {
        "gruppo": {
         "tipo_ente": "università o ricerca"
        },
-       "valore": 21.4,
+       "valore": 14.3,
        "n": 14
       }
      ]
@@ -673,8 +680,8 @@
   "risposte_pubblicate": {
    "totale": {
     "gruppo": {},
-    "valore": 51.4,
-    "n": 105
+    "valore": 54.9,
+    "n": 91
    },
    "viste": [
     {
@@ -686,56 +693,56 @@
        "gruppo": {
         "tipo_ente": "altro ente"
        },
-       "valore": 66.7,
-       "n": 9
+       "valore": 75.0,
+       "n": 4
       },
       {
        "gruppo": {
         "tipo_ente": "azienda sanitaria"
        },
-       "valore": 50.0,
-       "n": 22
+       "valore": 61.9,
+       "n": 21
       },
       {
        "gruppo": {
         "tipo_ente": "centrale di committenza"
        },
-       "valore": 63.6,
-       "n": 11
+       "valore": 50.0,
+       "n": 4
       },
       {
        "gruppo": {
         "tipo_ente": "comune"
        },
-       "valore": 48.3,
-       "n": 29
+       "valore": 44.1,
+       "n": 34
       },
       {
        "gruppo": {
         "tipo_ente": "ministero o ente nazionale"
        },
-       "valore": 57.1,
+       "valore": 42.9,
        "n": 7
       },
       {
        "gruppo": {
         "tipo_ente": "regione o ente regionale"
        },
-       "valore": 87.5,
-       "n": 8
+       "valore": 60.0,
+       "n": 5
       },
       {
        "gruppo": {
         "tipo_ente": "scuola"
        },
-       "valore": 33.3,
-       "n": 6
+       "valore": 100.0,
+       "n": 3
       },
       {
        "gruppo": {
         "tipo_ente": "università o ricerca"
        },
-       "valore": 23.1,
+       "valore": 61.5,
        "n": 13
       }
      ]
@@ -746,7 +753,7 @@
    "totale": {
     "gruppo": {},
     "valore": 5.0,
-    "n": 105
+    "n": 91
    },
    "viste": [
     {
@@ -758,56 +765,56 @@
        "gruppo": {
         "tipo_ente": "altro ente"
        },
-       "valore": 4.0,
-       "n": 9
+       "valore": 5.0,
+       "n": 4
       },
       {
        "gruppo": {
         "tipo_ente": "azienda sanitaria"
        },
        "valore": 5.0,
-       "n": 22
+       "n": 21
       },
       {
        "gruppo": {
         "tipo_ente": "centrale di committenza"
        },
-       "valore": 5.0,
-       "n": 11
+       "valore": 4.5,
+       "n": 4
       },
       {
        "gruppo": {
         "tipo_ente": "comune"
        },
-       "valore": 5.0,
-       "n": 29
+       "valore": 6.0,
+       "n": 34
       },
       {
        "gruppo": {
         "tipo_ente": "ministero o ente nazionale"
        },
-       "valore": 5.0,
+       "valore": 6.0,
        "n": 7
       },
       {
        "gruppo": {
         "tipo_ente": "regione o ente regionale"
        },
-       "valore": 7.5,
-       "n": 8
+       "valore": 6.0,
+       "n": 5
       },
       {
        "gruppo": {
         "tipo_ente": "scuola"
        },
-       "valore": 7.5,
-       "n": 6
+       "valore": 5.0,
+       "n": 3
       },
       {
        "gruppo": {
         "tipo_ente": "università o ricerca"
        },
-       "valore": 6.0,
+       "valore": 5.0,
        "n": 13
       }
      ]
@@ -817,8 +824,8 @@
   "esiti": {
    "totale": {
     "gruppo": {},
-    "valore": 148,
-    "n": 148
+    "valore": 159,
+    "n": 159
    },
    "viste": [
     {
@@ -830,36 +837,36 @@
        "gruppo": {
         "esito_chiarimento": "bando_rettificato"
        },
-       "valore": 5,
-       "n": 5
+       "valore": 8,
+       "n": 8
       },
       {
        "gruppo": {
         "esito_chiarimento": "canale_non_accessibile"
        },
-       "valore": 7,
-       "n": 7
+       "valore": 28,
+       "n": 28
       },
       {
        "gruppo": {
         "esito_chiarimento": "equivalenti_ammessi"
        },
-       "valore": 25,
-       "n": 25
+       "valore": 29,
+       "n": 29
       },
       {
        "gruppo": {
         "esito_chiarimento": "gia_ammessi"
        },
-       "valore": 9,
-       "n": 9
+       "valore": 8,
+       "n": 8
       },
       {
        "gruppo": {
         "esito_chiarimento": "irricevibile"
        },
-       "valore": 11,
-       "n": 11
+       "valore": 4,
+       "n": 4
       },
       {
        "gruppo": {
@@ -879,22 +886,22 @@
        "gruppo": {
         "esito_chiarimento": "risposta_generica"
        },
-       "valore": 30,
-       "n": 30
+       "valore": 18,
+       "n": 18
       },
       {
        "gruppo": {
         "esito_chiarimento": "risposta_tardiva"
        },
-       "valore": 4,
-       "n": 4
+       "valore": 3,
+       "n": 3
       },
       {
        "gruppo": {
         "esito_chiarimento": "silenzio"
        },
-       "valore": 36,
-       "n": 36
+       "valore": 40,
+       "n": 40
       }
      ]
     }
@@ -916,15 +923,22 @@
        "gruppo": {
         "motivo_rifiuto": "altro"
        },
-       "valore": 2,
-       "n": 2
+       "valore": 1,
+       "n": 1
       },
       {
        "gruppo": {
         "motivo_rifiuto": "continuita_migrazione"
        },
-       "valore": 5,
-       "n": 5
+       "valore": 4,
+       "n": 4
+      },
+      {
+       "gruppo": {
+        "motivo_rifiuto": "convenzione_accordo_quadro"
+       },
+       "valore": 1,
+       "n": 1
       },
       {
        "gruppo": {
@@ -937,8 +951,8 @@
        "gruppo": {
         "motivo_rifiuto": "requisiti_certificazioni"
        },
-       "valore": 2,
-       "n": 2
+       "valore": 3,
+       "n": 3
       },
       {
        "gruppo": {
@@ -954,8 +968,8 @@
   "seguiti": {
    "totale": {
     "gruppo": {},
-    "valore": 98,
-    "n": 98
+    "valore": 83,
+    "n": 83
    },
    "viste": [
     {
@@ -974,22 +988,22 @@
        "gruppo": {
         "seguito": "chiudere"
        },
-       "valore": 60,
-       "n": 60
+       "valore": 51,
+       "n": 51
       },
       {
        "gruppo": {
         "seguito": "informare_impresa"
        },
-       "valore": 22,
-       "n": 22
+       "valore": 16,
+       "n": 16
       },
       {
        "gruppo": {
         "seguito": "richiesta_pubblicazione"
        },
-       "valore": 7,
-       "n": 7
+       "valore": 6,
+       "n": 6
       },
       {
        "gruppo": {
@@ -1002,8 +1016,8 @@
        "gruppo": {
         "seguito": "segnalazione"
        },
-       "valore": 1,
-       "n": 1
+       "valore": 2,
+       "n": 2
       }
      ]
     }
@@ -1012,8 +1026,8 @@
   "canale_non_accessibile": {
    "totale": {
     "gruppo": {},
-    "valore": 11.7,
-    "n": 180
+    "valore": 17.6,
+    "n": 159
    },
    "viste": [
     {
@@ -1025,22 +1039,22 @@
        "gruppo": {
         "canale_bando": "non_indicato"
        },
-       "valore": 5.6,
-       "n": 108
+       "valore": 6.2,
+       "n": 97
       },
       {
        "gruppo": {
         "canale_bando": "pec"
        },
-       "valore": 10.0,
-       "n": 10
+       "valore": 0.0,
+       "n": 15
       },
       {
        "gruppo": {
         "canale_bando": "piattaforma"
        },
-       "valore": 22.6,
-       "n": 62
+       "valore": 46.8,
+       "n": 47
       }
      ]
     }
@@ -1049,7 +1063,7 @@
   "inviate_in_tempo": {
    "totale": {
     "gruppo": {},
-    "valore": 82.2,
+    "valore": 88.3,
     "n": 180
    },
    "viste": [
@@ -1062,57 +1076,29 @@
        "gruppo": {
         "tipo_procedura": "aperta"
        },
-       "valore": 89.4,
-       "n": 85
+       "valore": 95.3,
+       "n": 86
       },
       {
        "gruppo": {
         "tipo_procedura": "indagine_di_mercato"
        },
-       "valore": 39.1,
-       "n": 23
+       "valore": 41.7,
+       "n": 24
       },
       {
        "gruppo": {
         "tipo_procedura": "negoziata"
        },
-       "valore": 86.8,
-       "n": 53
+       "valore": 93.9,
+       "n": 49
       },
       {
        "gruppo": {
         "tipo_procedura": "ristretta"
        },
-       "valore": 89.5,
-       "n": 19
-      }
-     ]
-    },
-    {
-     "per": [
-      "canale_bando"
-     ],
-     "gruppi": [
-      {
-       "gruppo": {
-        "canale_bando": "non_indicato"
-       },
-       "valore": 91.7,
-       "n": 108
-      },
-      {
-       "gruppo": {
-        "canale_bando": "pec"
-       },
-       "valore": 80.0,
-       "n": 10
-      },
-      {
-       "gruppo": {
-        "canale_bando": "piattaforma"
-       },
-       "valore": 66.1,
-       "n": 62
+       "valore": 100.0,
+       "n": 21
       }
      ]
     }
@@ -1121,16 +1107,16 @@
   "giorni_pubblicazione_invio": {
    "totale": {
     "gruppo": {},
-    "valore": 4.0,
-    "n": 148
+    "valore": 3.0,
+    "n": 159
    },
    "viste": []
   },
   "minuti_umani": {
    "totale": {
     "gruppo": {},
-    "valore": 28.095,
-    "n": 148
+    "valore": 26.66,
+    "n": 159
    },
    "viste": [
     {
@@ -1142,71 +1128,71 @@
        "gruppo": {
         "categoria": "GIS e territorio"
        },
-       "valore": 30.167,
-       "n": 12
+       "valore": 26.381,
+       "n": 21
       },
       {
        "gruppo": {
         "categoria": "contabilità ed ERP"
        },
-       "valore": 28.714,
+       "valore": 25.786,
        "n": 14
       },
       {
        "gruppo": {
         "categoria": "gestione documentale e protocollo"
        },
-       "valore": 24.545,
-       "n": 11
+       "valore": 24.429,
+       "n": 21
       },
       {
        "gruppo": {
         "categoria": "infrastruttura e cloud"
        },
-       "valore": 29.789,
-       "n": 19
+       "valore": 26.062,
+       "n": 16
       },
       {
        "gruppo": {
         "categoria": "posta e collaborazione"
        },
-       "valore": 27.438,
-       "n": 16
+       "valore": 27.4,
+       "n": 15
       },
       {
        "gruppo": {
         "categoria": "sanità: cartella clinica"
        },
-       "valore": 28.227,
-       "n": 22
+       "valore": 28.6,
+       "n": 15
       },
       {
        "gruppo": {
         "categoria": "servizi online al cittadino"
        },
-       "valore": 30.308,
-       "n": 13
+       "valore": 27.5,
+       "n": 14
       },
       {
        "gruppo": {
         "categoria": "sicurezza informatica"
        },
-       "valore": 25.545,
-       "n": 11
+       "valore": 28.111,
+       "n": 18
       },
       {
        "gruppo": {
         "categoria": "sito web e CMS"
        },
-       "valore": 26.143,
-       "n": 14
+       "valore": 26.833,
+       "n": 12
       },
       {
        "gruppo": {
         "categoria": "suite per l'ufficio"
        },
-       "valore": 28.562,
-       "n": 16
+       "valore": 26.231,
+       "n": 13
       }
      ]
     }
@@ -1215,24 +1201,24 @@
   "minuti_per_esito_favorevole": {
    "totale": {
     "gruppo": {},
-    "valore": 138.6,
-    "n": 148
+    "valore": 114.567568,
+    "n": 159
    },
    "viste": []
   },
   "costo_llm_medio": {
    "totale": {
     "gruppo": {},
-    "valore": 0.183,
-    "n": 148
+    "valore": 0.187,
+    "n": 159
    },
    "viste": []
   },
   "approvate_con_modifiche": {
    "totale": {
     "gruppo": {},
-    "valore": 20.9,
-    "n": 148
+    "valore": 20.8,
+    "n": 159
    },
    "viste": [
     {
@@ -1244,71 +1230,71 @@
        "gruppo": {
         "categoria": "GIS e territorio"
        },
-       "valore": 16.7,
-       "n": 12
+       "valore": 9.5,
+       "n": 21
       },
       {
        "gruppo": {
         "categoria": "contabilità ed ERP"
        },
-       "valore": 7.1,
+       "valore": 0.0,
        "n": 14
       },
       {
        "gruppo": {
         "categoria": "gestione documentale e protocollo"
        },
-       "valore": 18.2,
-       "n": 11
+       "valore": 9.5,
+       "n": 21
       },
       {
        "gruppo": {
         "categoria": "infrastruttura e cloud"
        },
-       "valore": 21.1,
-       "n": 19
+       "valore": 18.8,
+       "n": 16
       },
       {
        "gruppo": {
         "categoria": "posta e collaborazione"
        },
-       "valore": 12.5,
-       "n": 16
+       "valore": 33.3,
+       "n": 15
       },
       {
        "gruppo": {
         "categoria": "sanità: cartella clinica"
        },
-       "valore": 31.8,
-       "n": 22
+       "valore": 26.7,
+       "n": 15
       },
       {
        "gruppo": {
         "categoria": "servizi online al cittadino"
        },
-       "valore": 30.8,
-       "n": 13
+       "valore": 28.6,
+       "n": 14
       },
       {
        "gruppo": {
         "categoria": "sicurezza informatica"
        },
-       "valore": 9.1,
-       "n": 11
+       "valore": 27.8,
+       "n": 18
       },
       {
        "gruppo": {
         "categoria": "sito web e CMS"
        },
-       "valore": 21.4,
-       "n": 14
+       "valore": 16.7,
+       "n": 12
       },
       {
        "gruppo": {
         "categoria": "suite per l'ufficio"
        },
-       "valore": 31.2,
-       "n": 16
+       "valore": 46.2,
+       "n": 13
       }
      ]
     }
@@ -1317,8 +1303,8 @@
   "richieste_inutili": {
    "totale": {
     "gruppo": {},
-    "valore": 8.6,
-    "n": 105
+    "valore": 8.8,
+    "n": 91
    },
    "viste": []
   }

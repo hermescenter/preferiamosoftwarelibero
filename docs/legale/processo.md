@@ -26,8 +26,8 @@ Stato al **{{ p.data | date: "%d/%m/%Y" }}**, versione {{ p.versione }} del proc
 ## Gli schemi da tenere sotto mano
 
 <figure class="vc-diagramma">{% include processo/flusso.svg %}<figcaption>Il flusso in sei fasi (dettagli in <a href="../processo.html#flusso">Il processo</a>).</figcaption></figure>
-<figure class="vc-diagramma">{% include processo/canale.svg %}<figcaption>Il canale: PEC o piattaforma (punti L-04, L-05, L-06).</figcaption></figure>
-<figure class="vc-diagramma">{% include processo/dopo-risposta.svg %}<figcaption>Dopo la risposta (punti L-09…L-13).</figcaption></figure>
+<figure class="vc-diagramma">{% include processo/canale.svg %}<figcaption>Solo PEC (punto L-04).</figcaption></figure>
+<figure class="vc-diagramma">{% include processo/dopo-risposta.svg %}<figcaption>Dopo la risposta (punti L-07…L-11).</figcaption></figure>
 
 ## I punti
 

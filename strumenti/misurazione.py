@@ -69,39 +69,33 @@ def genera_demo(n, seme=2026):
         attesa = r.randint(1, 6)
         invio = pub + dt.timedelta(days=attesa)
         canale_bando = pesa({"piattaforma": 33, "pec": 5, "non_indicato": 62})  # 14/12/2026: 32, 0 e 64 su 96 gare
-        aderente_registrato = r.random() < .7
         in_tempo = invio < t_chiar and r.random() < .96
         importo = round(min(5e6, max(8000, r.lognormvariate(11.9, 1.1))), -2)
         x = {"codice": f"DEMO-{i:04d}", "ente": f"Ente di prova {r.randint(1, 130):03d}", "tipo_ente": tipo,
              "regione": r.choice(regioni), "categoria": r.choice(categorie), "tipo_procedura": proc,
              "importo_euro": importo, "data_pubblicazione_bando": pub.isoformat(), "termine_chiarimenti": t_chiar.isoformat(),
              "termine_offerte": scad.isoformat(), "canale_bando": canale_bando, "inviata": False, "canale": None,
-             "cambio_canale": False, "data_invio": None, "mese_invio": None, "giorni_pubblicazione_invio": None,
+             "data_invio": None, "mese_invio": None, "giorni_pubblicazione_invio": None,
              "sollecitata": False, "risposto": False, "giorni_prima_risposta": None, "risposta_entro_termine": False,
              "risposta_pubblicata": False, "esito_chiarimento": None, "motivo_rifiuto": None, "seguito": None, "rettifica_bando": False,
              "esito_favorevole": 0, "gara_aggiudicata": False, "aggiudicata_soluzione_libera": False, "offerta_aderente": False,
              "costo_llm_usd": round(r.uniform(.06, .18), 3), "minuti_umani": r.randint(6, 14), "approvazione_con_modifiche": False}
         if not in_tempo:
             x["esito_chiarimento"] = "scaduta_prima_dell_invio"
-        elif canale_bando == "piattaforma" and not aderente_registrato:
-            x["esito_chiarimento"] = "canale_non_accessibile"
-        else:
-            x.update(inviata=True, canale="piattaforma" if canale_bando == "piattaforma" else "pec", data_invio=invio.isoformat(),
+        else:  # solo PEC, anche quando il bando indica la piattaforma (D-14)
+            x.update(inviata=True, canale="pec", data_invio=invio.isoformat(),
                      mese_invio=invio.strftime("%Y-%m"), giorni_pubblicazione_invio=attesa, approvazione_con_modifiche=r.random() < .18)
             x["minuti_umani"] += r.randint(4, 12) + (8 if x["approvazione_con_modifiche"] else 0)
             x["costo_llm_usd"] = round(x["costo_llm_usd"] + r.uniform(.02, .12), 3)
-            solo_piattaforma = x["canale"] == "pec" and r.random() < .15  # l'ente risponde «solo dalla piattaforma»
-            if solo_piattaforma and not (aderente_registrato and r.random() < .6):
+            # l'ente risponde «solo dalla piattaforma»: più spesso se il bando la indica per i quesiti
+            if r.random() < (.35 if canale_bando == "piattaforma" else .05):
                 x["esito_chiarimento"] = "canale_non_accessibile"
             else:
-                if solo_piattaforma:
-                    x.update(canale="piattaforma", cambio_canale=True)
-                    x["minuti_umani"] += r.randint(8, 15)
                 if r.random() < p_risposta[tipo]:
                     g = max(1, round(r.lognormvariate(1.6, .6)))
                     entro = invio + dt.timedelta(days=g) < scad
                     x.update(risposto=True, giorni_prima_risposta=g, risposta_entro_termine=entro, sollecitata=g > 7 and r.random() < .8,
-                             risposta_pubblicata=r.random() < (.8 if x["canale"] == "piattaforma" else .45))
+                             risposta_pubblicata=r.random() < (.8 if canale_bando == "piattaforma" else .5))
                     x["esito_chiarimento"] = "risposta_tardiva" if not entro else pesa(
                         {"equivalenti_ammessi": 27, "bando_rettificato": 7, "gia_ammessi": 8, "risposta_generica": 25,
                          "rifiuto_motivato": 20, "rifiuto_non_motivato": 6, "irricevibile": 7})

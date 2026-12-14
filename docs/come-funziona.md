@@ -27,9 +27,9 @@ Stato al **14/12/2026**: progetto in avvio. **Nessuna richiesta è stata inviata
 
 1. **Gare aperte di software.** Ogni giorno prendiamo dai dati dell'[Osservatorio nazionale sulla sovranità digitale](https://osservatorio.mxmap.it/) le procedure di gara pubblicate per acquistare software, con il termine per le offerte non ancora scaduto: CIG, ente, oggetto, importo, scadenza, link ai documenti di gara ([#7]({{ site.repo }}/issues/7)). La fonte è la Pubblicità a valore legale di ANAC; al 14/12/2026 i lotti di software con il termine aperto sono 122 ([dati]({{ site.repo }}/tree/main/dati/gare)).
 2. **Categoria e soluzioni equivalenti.** Assegniamo una categoria di software con la stessa tassonomia di [Valutazione Comparativa](https://valutazionecomparativa.it/) e dell'[EU Reuse Software Catalogue](https://hermescenter.github.io/eu-reuse-software-catalogue/) ([#9]({{ site.repo }}/issues/9)). Cerchiamo le soluzioni libere o in riuso della stessa categoria e le imprese aderenti che le offrono ([#10]({{ site.repo }}/issues/10)).
-3. **Controllo umano.** Una persona controlla la gara, la categoria e le soluzioni proposte. Se la richiesta non ha senso (per esempio il bando chiede già funzioni e non un prodotto e ammette soluzioni libere), non si invia.
+3. **Approvazione.** Nella fase di avvio una persona controlla le richieste in blocco, leggendone un campione: gara, categoria, soluzioni proposte. Se una richiesta non ha senso (per esempio il bando chiede già funzioni e non un prodotto e ammette soluzioni libere), non si invia. A regime l'approvazione è automatica per le regole della campagna già approvate (D-14).
 4. **Richiesta di chiarimenti.** L'associazione capofila, [ASSOLI](https://www.softwarelibero.it/), con la procura delle imprese aderenti, invia all'ente una richiesta di chiarimenti nei termini e nei modi previsti dalla gara: chiede se sono ammesse offerte di soluzioni funzionalmente equivalenti libere o in riuso e, se il bando indica un marchio o un prodotto, se vale «o equivalente». Il testo lo definiscono i legali ([#4]({{ site.repo }}/issues/4)).
-5. **Invio e ricevute.** Gli invii via PEC passano da [Accesso Civico Online](https://accessociviconline.it/), che gestisce già campagne, ricevute, termini e solleciti. Se la gara accetta i chiarimenti solo sulla piattaforma telematica, si usa la piattaforma ([#8]({{ site.repo }}/issues/8)).
+5. **Invio e ricevute.** Le richieste partono solo per PEC, con [Accesso Civico Online](https://accessociviconline.it/), che gestisce già campagne, ricevute, termini e solleciti. Le piattaforme di approvvigionamento non si usano (D-14); quanto spesso la PEC basta lo misura l'analisi dei disciplinari ([#22]({{ site.repo }}/issues/22)).
 6. **Seguito.** Controlliamo la risposta, la sua pubblicazione nella pagina della gara (le risposte ai chiarimenti servono a tutti i partecipanti) e l'esito della gara. Le risposte si leggono con un LLM e si controllano a campione ([#11]({{ site.repo }}/issues/11)).
 7. **Cruscotto pubblico.** Ogni richiesta e il suo stato sono nel [cruscotto](cruscotto.html), con i dati scaricabili ([#12]({{ site.repo }}/issues/12)), insieme agli indicatori di risultato, misurazione ed efficienza ([#19]({{ site.repo }}/issues/19); oggi in dimostrazione con dati finti).
 
@@ -43,7 +43,7 @@ Stato al **14/12/2026**: progetto in avvio. **Nessuna richiesta è stata inviata
 
 {% include faq.html %}
 
-Il processo completo, con gli schemi, gli stati, i canali (PEC o piattaforma) e che cosa succede se l'ente non risponde, accetta solo la piattaforma o rifiuta, è in **[Il processo, passo per passo](processo.html)** ([#21]({{ site.repo }}/issues/21)).
+Il processo completo, con gli schemi, gli stati, l'invio per PEC, il controllo umano nella fase di avvio e che cosa succede se l'ente non risponde, accetta solo la piattaforma o rifiuta, è in **[Il processo, passo per passo](processo.html)** ([#21]({{ site.repo }}/issues/21)).
 
 ## Versioni successive
 

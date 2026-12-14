@@ -1,26 +1,26 @@
-%% Il processo in sei fasi, dalla gara alla misura del risultato
+%% Il processo in sei fasi, dalla gara alla misura del risultato (solo PEC; controllo umano solo nella fase di avvio)
 flowchart TD
   subgraph F1["1 · Gare, ogni mattina"]
     A["Nuove gare nella PVL di ANAC"] --> B["Gare di software con termine aperto"]
-    B --> C["Pagina del bando, documenti,<br/>termine e canale dei quesiti"]
+    B --> C["Pagina del bando, documenti,<br/>termine dei quesiti, indirizzo PEC"]
   end
   subgraph F2["2 · Scelta e abbinamento"]
     C --> D{"Gara idonea?"}
     D -- "sì" --> E["Categoria di software,<br/>equivalenti liberi o in riuso,<br/>imprese aderenti"]
     E --> G["Bozza della richiesta<br/>dal modello dei legali"]
   end
-  subgraph F3["3 · Controllo umano"]
-    G --> H{"Approvata?"}
+  subgraph F3["3 · Approvazione"]
+    G --> H{"Fase di avvio?"}
+    H -- "sì" --> U{"Approvata da<br/>una persona?"}
+    H -- "no, a regime" --> R["Approvazione automatica:<br/>regole della campagna già approvate"]
   end
   subgraph F4["4 · Invio con ACO"]
-    H -- "sì" --> I{"Canale dei quesiti"}
-    I -- "PEC" --> J["PEC della capofila,<br/>con le ricevute"]
-    I -- "solo piattaforma" --> K["Quesito dalla piattaforma,<br/>inviato da un'impresa aderente"]
+    U -- "sì" --> J["PEC della capofila,<br/>con le ricevute"]
+    R --> J
   end
   subgraph F5["5 · Seguito"]
-    J --> L["Attesa della risposta:<br/>casella PEC, pagina della gara,<br/>piattaforma"]
-    K --> L
-    L --> M["Lettura della risposta:<br/>LLM con citazioni e controllo umano"]
+    J --> L["Attesa della risposta:<br/>casella PEC e pagina della gara"]
+    L --> M["Lettura della risposta: LLM con citazioni;<br/>persona in fase di avvio o sotto soglia"]
     M --> N{"Esito"}
   end
   subgraph F6["6 · Misura"]
@@ -28,5 +28,7 @@ flowchart TD
     O --> P["Aggiudicazione e offerte<br/>delle imprese aderenti"]
   end
   D -- "no" --> X["Scartata, con il motivo"]
-  H -- "no" --> X
+  U -- "no" --> X
   X --> O
+  classDef umano fill:#fff8e6,stroke:#a66300,color:#17324d
+  class U umano
