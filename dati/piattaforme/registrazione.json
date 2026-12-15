@@ -1,0 +1,712 @@
+{
+ "generato": "2026-12-15",
+ "metodo": "Schede da manuali, regolamenti, disciplinari e pagine pubbliche lette il 15/12/2026; nessun account, nessun login, nessun modulo inviato. Punteggi da 1 (facile) a 5 (molto difficile o impraticabile).",
+ "schede": [
+  {
+   "software": "PortaleAppalti",
+   "registrazione_unica": "no",
+   "chi_puo_registrarsi": "Persona fisica che entra con SPID (tipo 1, 3 o 4), CIE o eIDAS e registra uno o più operatori economici collegati al proprio codice fiscale. I cittadini extra-UE usano credenziali. Ogni portale dell'ente è un'istanza a sé: l'anagrafica si può esportare in M-XML e reimportare su un altro portale.",
+   "associazioni_ammesse": "non_detto",
+   "requisiti": {
+    "partita_iva": "non_detto",
+    "pec": "Obbligatoria per gli operatori italiani (campo INI-PEC); gli stranieri senza PEC usano un'email ordinaria.",
+    "firma_digitale": "Non serve per registrarsi. Serve per presentare l'offerta e per le dichiarazioni del legale rappresentante.",
+    "spid_cie_cns": "Obbligatori: dal 01/07/2026 si accede solo con SSO (SPID/CIE/eIDAS). Il manuale cita anche la CNS.",
+    "documenti": "Nessun upload per registrarsi. Si compilano anagrafica, sedi, soggetti con poteri, campo «Iscritto alla Camera di Commercio?», poi si accettano le Regole di utilizzo."
+   },
+   "passi": "Accesso SSO → «Registra un nuovo operatore economico» → schede (dati principali, indirizzi, soggetti, utenza, regole, riepilogo) → email di verifica → «Invia» → i dati sono acquisiti in automatico oppure dopo l'accettazione di un utente della stazione appaltante (dipende dall'ente) → email di attivazione con link. Tempi non indicati.",
+   "approvazione_manuale": "non_detto",
+   "quesiti": "Dopo il login, nella scheda della gara, sezione «Comunicazioni riservate al concorrente» → «Invia una nuova comunicazione» → oggetto e testo, allegati facoltativi, riepilogo, invio. Le guide degli enti chiedono come oggetto «Richiesta di chiarimenti». Non ho verificato se serva aver già avviato la partecipazione.",
+   "quesiti_richiedono_registrazione": "si",
+   "quesiti_firma_digitale": "no",
+   "pubblicazione_risposte": "Nella scheda pubblica della gara, sezione «Comunicazioni dell'amministrazione» (procedure aperte). Nelle procedure ristrette le vedono solo gli invitati.",
+   "ostacoli_automazione": {
+    "captcha": "Friendly Captcha (proof-of-work) su tutto il sito (form allowCaptcha.action, sitekey FCMV995O03V7RIMQ). Lo script gestisce uno stato «HEADLESS_ERROR». A un client senza JavaScript le schede gara arrivano vuote.",
+    "autenticazione_forte": "SPID/CIE obbligatori per gli italiani dal 01/07/2026. Il livello SPID richiesto non è indicato nel manuale.",
+    "condizioni_uso": "Regole di utilizzo, art. 5 c. 6: «costituisce utilizzo improprio dell'Account il ricorso a sistemi automatici di interrogazione dei dati pubblicati tali da determinare un decremento dell'operatività del Sistema» (pena sospensione o revoca). robots.txt (MIT): Disallow / per tutti, salvo alcuni bot ammessi sugli elenchi.",
+    "api": "Nessuna API pubblica per gli operatori economici trovata."
+   },
+   "complessita_registrazione": 4,
+   "motivazione_complessita": "Servono SPID/CIE e un'anagrafica lunga, da ripetere su ognuna delle 401 istanze (l'M-XML aiuta). Su alcuni enti può servire l'accettazione della stazione appaltante.",
+   "fattibilita_automazione": 4,
+   "motivazione_fattibilita": "Login SPID a ogni sessione, captcha anti-headless e clausola esplicita contro gli accessi automatici. Al massimo è fattibile un sistema semi-automatico: una persona entra con SPID e lo script compila il quesito. Rischio di sospensione dell'account.",
+   "fonti": [
+    {
+     "url": "https://portaleappalti.mit.gov.it/PortaleAppalti/it/ppgare_auth.wp",
+     "cosa": "Avviso: dal 1/7/2026 accesso solo SSO SPID/CIE/eIDAS; SPID professionale"
+    },
+    {
+     "url": "https://bellizzi-appalti.maggiolicloud.it/PortaleAppalti/it/ppgare_auth.wp",
+     "cosa": "Stesso avviso su una seconda istanza"
+    },
+    {
+     "url": "https://appalti.provincia.foggia.it/PortaleAppalti/resources/cms/documents/Manuale_accesso_SSO.pdf",
+     "cosa": "Manuale SSO ott. 2026: registrazione OE collegata al CF di chi accede"
+    },
+    {
+     "url": "https://portaleappalti.mit.gov.it/PortaleAppalti/resources/cms/documents/Modalita_tecniche_utilizzo_piattaforma_e_accesso_Area_Riservata.pdf",
+     "cosa": "Passi di registrazione, PEC, firma digitale, approvazione SA facoltativa, M-XML, flag CCIAA"
+    },
+    {
+     "url": "https://portaleappalti.mit.gov.it/PortaleAppalti/resources/cms/documents/Regole_utilizzo_piattaforma_telematica.pdf",
+     "cosa": "Art. 5 c. 6 clausola sui sistemi automatici; art. 10 comunicazioni e chiarimenti via Area Comunicazioni"
+    },
+    {
+     "url": "https://portaleappalti.mit.gov.it/PortaleAppalti/resources/cms/documents/Presentazione_Offerte_Telematiche.pdf",
+     "cosa": "Cap. 3: «Invia una nuova comunicazione» nella scheda della procedura"
+    },
+    {
+     "url": "https://www.centralecommittenzatito.it/PortaleAppalti/resources/cms/documents/Presentazione_Offerte_Telematiche.pdf",
+     "cosa": "Guida di un ente (2019): oggetto «Richiesta di chiarimenti»; risposte pubbliche in «Comunicazioni dell'amministrazione»"
+    },
+    {
+     "url": "https://portaleappalti.mit.gov.it/robots.txt",
+     "cosa": "Disallow / per User-agent *"
+    }
+   ],
+   "nome_completo": "PortaleAppalti (Maggioli, Appalti&Contratti e-Procurement)",
+   "base_dati": {
+    "istanze": 401,
+    "avvisi": 5140,
+    "quota_avvisi": 13.7,
+    "avvisi_software": 222,
+    "enti": 524
+   }
+  },
+  {
+   "software": "TuttoGare",
+   "registrazione_unica": "si",
+   "chi_puo_registrarsi": "Nel modulo il campo «Tipo» offre solo «Impresa» o «Professionista». Si indica un referente (persona fisica con codice fiscale). È uguale su 3 istanze.",
+   "associazioni_ammesse": "non_detto",
+   "requisiti": {
+    "partita_iva": "no",
+    "pec": "Obbligatoria nel modulo («Indirizzo PEC *»), tranne per gli stranieri senza PEC.",
+    "firma_digitale": "Non serve per registrarsi. Serve per gli atti che la richiedono («L'uso dell'Account non esonera… dall'utilizzo della Firma Digitale»).",
+    "spid_cie_cns": "Facoltativi: login con CIE, SPID, CNS oppure credenziali («Le credenziali… possono essere utilizzate in alternativa a SPID, CIE», visto il 15/12/2026 su 3 istanze). Va verificato se resta così con le Regole AgID 2.0.",
+    "documenti": "Nessuno. Servono email ordinaria, password, nome, cognome e CF del referente, denominazione, CF dell'impresa, PEC e categorie CPV. Il profilo si completa dopo."
+   },
+   "passi": "Modulo «Registrati» (con ALTCHA) → link di conferma inviato alla PEC, da cliccare entro 48 ore → login. Nessuna approvazione indicata. La registrazione vale per tutti gli enti che usano TuttoGare. Password di almeno 12 caratteri da cambiare ogni 3 mesi; account disattivato dopo 6 mesi senza uso.",
+   "approvazione_manuale": "no",
+   "quesiti": "Dopo il login, nel dettaglio dell'avviso, comando «Richiedi chiarimento» con testo ed eventuali documenti. La sezione la attiva l'ente: se non c'è un termine per i chiarimenti, il comando non compare. Nelle consultazioni c'è «Nuovo quesito» → «Invia quesito».",
+   "quesiti_richiedono_registrazione": "si",
+   "quesiti_firma_digitale": "no",
+   "pubblicazione_risposte": "La risposta arriva al richiedente in «Comunicazioni» e via email/PEC. Se di interesse pubblico, è pubblicata nell'area pubblica del dettaglio della gara. La scheda pubblica mostra la scadenza «Richiesta chiarimenti».",
+   "ostacoli_automazione": {
+    "captcha": "ALTCHA (proof-of-work, servito da captcha.studioamica.it) nel modulo di registrazione. Non l'ho visto nella scheda gara pubblica. Non ho verificato il login, il cui modulo si carica con JavaScript.",
+    "autenticazione_forte": "Non obbligatoria: email e password sono ancora ammesse. Blocco dopo 5 tentativi sbagliati.",
+    "condizioni_uso": "Nessun divieto esplicito di automazione trovato. C'è solo «Gli Utenti sono tenuti ad utilizzare il Sistema stesso secondo buona fede ed esclusivamente per i fini ammessi». Il robots.txt blocca i crawler AI (tra cui ClaudeBot) e mette Crawl-delay 5 per gli altri.",
+    "api": "Non trovate."
+   },
+   "complessita_registrazione": 2,
+   "motivazione_complessita": "Account unico per 441 istanze, modulo breve, conferma via PEC, nessuna approvazione e nessuno SPID obbligatorio. Unico dubbio: il tipo prevede solo Impresa o Professionista.",
+   "fattibilita_automazione": 2,
+   "motivazione_fattibilita": "Login con credenziali, un solo account e captcha solo in registrazione (che si fa una volta, a mano). Rischi: il pulsante del quesito c'è solo se l'ente l'ha attivato; la password scade ogni 3 mesi; il robots.txt vieta i bot AI; lo SPID potrebbe diventare obbligatorio (AgID 2.0).",
+   "fonti": [
+    {
+     "url": "https://gare.provincia.fr.it/register.php",
+     "cosa": "Modulo: Tipo Impresa/Professionista, PEC obbligatoria, P.IVA senza asterisco, link di conferma via PEC, ALTCHA"
+    },
+    {
+     "url": "https://larioreti.tuttogare.it/register.php",
+     "cosa": "Stesso modulo su un'altra istanza"
+    },
+    {
+     "url": "https://cucversanteionico.tuttogare.it/register.php",
+     "cosa": "Stesso modulo su una terza istanza"
+    },
+    {
+     "url": "https://gare.provincia.fr.it/norme_tecniche.php",
+     "cosa": "Norme tecniche: registrazione valida per tutti gli enti, link entro 48 ore, SPID non vincolante, Richiedi chiarimento, pubblicazione risposte, regole di condotta"
+    },
+    {
+     "url": "https://gare.provincia.fr.it/",
+     "cosa": "Login: CIE, SPID, CNS o credenziali"
+    },
+    {
+     "url": "https://sogesid.tuttogare.it/gare/dettaglio.php?codice=1787",
+     "cosa": "Scheda pubblica: «Accedi o registrati per interagire», scadenza Richiesta chiarimenti"
+    },
+    {
+     "url": "https://gare.provincia.fr.it/robots.txt",
+     "cosa": "Blocca i crawler AI; Crawl-delay 5"
+    }
+   ],
+   "nome_completo": "TuttoGare (Studio Amica)",
+   "base_dati": {
+    "istanze": 441,
+    "avvisi": 4105,
+    "quota_avvisi": 10.9,
+    "avvisi_software": 90,
+    "enti": 1017
+   }
+  },
+  {
+   "software": "Sintel",
+   "registrazione_unica": "si",
+   "chi_puo_registrarsi": "Operatori economici, compresi liberi professionisti (anche senza partita IVA), studi associati, società di professionisti e operatori esteri. Si registra il legale rappresentante o un procuratore. Consorzi stabili e reti di imprese fanno una registrazione a parte.",
+   "associazioni_ammesse": "non_detto",
+   "requisiti": {
+    "partita_iva": "no",
+    "pec": "Obbligatoria: una PEC commerciale. Il manuale sconsiglia le caselle gov.it/CEC-PAC, che non possono scrivere ad altri soggetti.",
+    "firma_digitale": "Obbligatoria già per registrarsi: il riepilogo PDF va firmato digitalmente e ricaricato. Serve anche per tutti i documenti di offerta.",
+    "spid_cie_cns": "Prima della registrazione bisogna autenticarsi con SPID (anche per uso professionale), CIE, CNS/CRS, oppure con IdPC (nome utente e password rilasciati via email ordinaria). Resta quindi una strada senza SPID.",
+    "documenti": "Nessuna visura da caricare. Si carica solo il PDF di riepilogo firmato. Servono i dati dell'operatore, della sede legale e del legale rappresentante (email PEO e PEC)."
+   },
+   "passi": "1) Autenticazione (SPID/CIE/CNS/IdPC). 2) Modulo: dati dell'operatore (Nazione, Lingua, Tipo di società), sede legale, legale rappresentante, scelta NSO, consenso privacy. 3) Scarico del PDF, firma digitale, caricamento, «Registra». 4) Email di avvenuta registrazione alla PEC. Il manuale dice che la registrazione è automatica, rapida e gratuita.",
+   "approvazione_manuale": "no",
+   "quesiti": "Si inviano con la funzione «Comunicazioni procedura» nella pagina «Dettaglio» della singola gara (area riservata). Allegati fino a 30 MB in tutto. I disciplinari rifiutano i quesiti arrivati per altre vie. La risposta arriva nello stesso canale e anche alla PEC.",
+   "quesiti_richiedono_registrazione": "si",
+   "quesiti_firma_digitale": "non_detto",
+   "pubblicazione_risposte": "Al singolo richiedente con «Comunicazioni procedura». Se la stazione appaltante le ritiene sostanziali, anche in forma anonima a tutti, nella «Documentazione di gara» del Dettaglio. Alcuni enti, per esempio ARERA, le ripubblicano in Amministrazione trasparente.",
+   "ostacoli_automazione": {
+    "captcha": "non_trovato",
+    "autenticazione_forte": "SPID L2 (OTP), CIE (PIN e lettore o app CieID) e CNS (smart card e PIN) sono forti. IdPC usa nome utente e password, con domanda segreta dopo un periodo di inutilizzo: è l'unico accesso automatizzabile.",
+    "condizioni_uso": "«Modalità tecniche di utilizzo» M-1CRSS-000-02, § 2: «qualsivoglia loro intervento avente come fine e/o effetto quello di turbare, alterare, sospendere o impedire indebitamente il normale funzionamento di Sintel [...] può determinare la revoca della registrazione». § 6.1: chiavi di accesso «strettamente personali». Nessun divieto esplicito di robot.",
+    "api": "non_trovato: nessuna API pubblica per gli operatori economici."
+   },
+   "complessita_registrazione": 3,
+   "motivazione_complessita": "Il modulo è breve e l'approvazione è automatica. Ma la firma digitale serve già per registrarsi e la PEC è obbligatoria.",
+   "fattibilita_automazione": 3,
+   "motivazione_fattibilita": "Con le credenziali IdPC il login non richiede OTP e il quesito è un messaggio di testo. Rischi: (1) bisogna verificare che IdPC basti davvero per un operatore già registrato; (2) ogni azione è imputata all'operatore (§ 6.1); (3) la clausola sul «turbare» il sistema va interpretata con prudenza; (4) l'interfaccia può cambiare a ogni release (oggi R5.57.x).",
+   "fonti": [
+    {
+     "url": "https://www.arera.it/fileadmin/allegati/gare/2025/negoziatasanitaria26/B911D884FA_M-1CRSS-000-02_Modalita_tecniche_utilizzo_5_57_7_0_signed.pdf",
+     "cosa": "Modalità tecniche Sintel (10/10/2025): dotazione, PEC, registrazione, liberi professionisti, esteri, Comunicazioni procedura, clausola sul turbare il sistema"
+    },
+    {
+     "url": "https://www.aifa.gov.it/documents/20142/2962184/Istruzioni_Registrazione_accesso.pdf",
+     "cosa": "Manuale ARIA M-1CRSS-2OE-01 «Registrazione e accesso» (31/07/2025): SPID/eIDup/CIE/CNS/IdPC, fasi del modulo, firma del PDF, PEC di conferma"
+    },
+    {
+     "url": "https://www.arera.it/fileadmin/allegati/gare/2025/2025garaweb25/B8B3485154_Disciplinare_di_gara_signed.pdf",
+     "cosa": "Disciplinare su Sintel § 2.2: quesiti solo con Comunicazioni procedura, risposte anonime in Documentazione di gara"
+    }
+   ],
+   "nome_completo": "Sintel (ARIA S.p.A., Regione Lombardia)",
+   "base_dati": {
+    "istanze": 26,
+    "avvisi": 2691,
+    "quota_avvisi": 7.2,
+    "avvisi_software": 240,
+    "enti": 344
+   }
+  },
+  {
+   "software": "MEPA / Acquisti in rete",
+   "registrazione_unica": "parziale",
+   "chi_puo_registrarsi": "Persone fisiche che agiscono per una PA o per un operatore economico. La registrazione è personale. Le gare (Convenzioni, Accordi quadro, «Altri bandi»/ASP) bastano anche da utente registrato. MePA e SDAPA richiedono invece l'abilitazione dell'operatore, fatta dal legale rappresentante.",
+   "associazioni_ammesse": "non_detto",
+   "requisiti": {
+    "partita_iva": "no",
+    "pec": "Richiesta al legale rappresentante per l'abilitazione e la partecipazione alle gare (dotazione richiesta dalla wiki e dalle Regole, art. 12).",
+    "firma_digitale": "Non serve per la registrazione base. Serve per la domanda di abilitazione (CAdES/PAdES, art. 27 delle Regole) e per le offerte.",
+    "spid_cie_cns": "Obbligatori dal 01/01/2024 per gli utenti italiani: SPID almeno livello 2 (tipi 1, 3 e 4), CIE almeno livello 2, oppure CNS. eIDAS per gli altri Stati UE. Nome utente e password con video-riconoscimento e 2FA solo per utenti extra-UE o UE non eIDAS.",
+    "documenti": "Registrazione: nessun documento. Abilitazione: dati e dichiarazioni dell'impresa (precompilati da Infocamere) e documento generato da firmare e ricaricare."
+   },
+   "passi": "Registrazione: ACCEDI O REGISTRATI, poi SPID/CIE/CNS, poi modulo precompilato (email, cellulare, preferenze), poi «completa registrazione». Abilitazione MePA/SDAPA (solo il legale rappresentante): scelta del bando e delle categorie, dati e dichiarazioni, generazione del PDF, firma digitale, caricamento, «Termina». Lo stato si segue in «Gestione abilitazioni».",
+   "approvazione_manuale": "si",
+   "quesiti": "Gare (Altri bandi/ASP, AQ): sezione «RICHIESTA CHIARIMENTI», «NUOVO CHIARIMENTO», testo fino a 30.000 caratteri. RdO, Trattativa diretta e Confronto di preventivi hanno la stessa sezione, ma sono visibili solo agli operatori abilitati o invitati. Nell'«Area Comunicazioni» l'operatore può solo rispondere a scambi avviati dalla stazione appaltante.",
+   "quesiti_richiedono_registrazione": "si",
+   "quesiti_firma_digitale": "no",
+   "pubblicazione_risposte": "Le risposte stanno nella sezione chiarimenti fino alla scadenza delle offerte. Per i bandi Consip non si risponde al singolo: Consip pubblica un documento «Risposte ai chiarimenti» tra la documentazione di gara. Il manuale del 2019 dice che le risposte sono pubblicate dalla stazione appaltante tra la documentazione di gara.",
+   "ostacoli_automazione": {
+    "captcha": "non_trovato",
+    "autenticazione_forte": "Sì: SPID L2 (OTP via SMS o app) o CIE L2 a ogni accesso. Il fascicolo virtuale con dati giudiziari richiede LoA4.",
+    "condizioni_uso": "Regole v1.2 (ottobre 2025), art. 8: atti «giuridicamente vincolanti e direttamente imputabili» all'operatore; art. 13: sanzioni per violazione. La vecchia v7.0 (2018), art. 13 c. 6, considerava uso improprio «il ricorso a sistemi automatici di interrogazione dei dati relativi ai Cataloghi [...] tali da determinare un decremento dell'operatività del Sistema». Nella v1.2 non ho trovato la stessa clausola.",
+    "api": "Nessuna API per gli operatori. Esistono gli open data dati.consip.it (sola lettura) e l'integrazione con la Piattaforma contratti pubblici (PCP) ANAC lato PA."
+   },
+   "complessita_registrazione": 3,
+   "motivazione_complessita": "La registrazione base è facile (2) se si ha SPID L2. L'abilitazione MePA (4) richiede legale rappresentante, firma digitale, dichiarazioni e verifica Consip, ma serve solo per le RdO, non per le gare «Altri bandi».",
+   "fattibilita_automazione": 4,
+   "motivazione_fattibilita": "Ogni login richiede SPID o CIE con secondo fattore, quindi un robot non entra da solo. Al massimo può riusare una sessione aperta da una persona (semi-automazione), con il rischio di scadenza della sessione. Il modulo chiarimenti è semplice, ma le RdO non sono visibili a chi non è abilitato o invitato.",
+   "fonti": [
+    {
+     "url": "https://wiki.acquistinretepa.it/index.php/Registrazione_e_autenticazione",
+     "cosa": "Registrazione personale, SPID/CIE L2, CNS, eIDAS, extra-UE con video-riconoscimento e 2FA, gare anche da utente solo registrato"
+    },
+    {
+     "url": "https://wiki.acquistinretepa.it/index.php/Partecipazione_ad_una_Gara",
+     "cosa": "Richiesta chiarimenti fino a 30.000 caratteri, risposte Consip pubblicate in documentazione, Area Comunicazioni, nessuna abilitazione preventiva"
+    },
+    {
+     "url": "https://wiki.acquistinretepa.it/index.php/Abilitazione_ai_Mercati_Telematici",
+     "cosa": "Abilitazione: firma digitale e PEC, solo legale rappresentante, opzione «Altro codice» senza partita IVA, rifiuto o riassegnazione"
+    },
+    {
+     "url": "https://wiki.acquistinretepa.it/index.php/Risposta_RdO_MePA",
+     "cosa": "Sezione Richiesta di chiarimenti in RdO, TD e Confronto di preventivi"
+    },
+    {
+     "url": "https://www.acquistinretepa.it/opencms/export/sites/acquistinrete/documenti/airpa/documentazione/Regole-Sistema-eProcurement-D.-Lgs.-36_v1.2-signed.pdf",
+     "cosa": "Regole del Sistema v1.2 (ottobre 2025), artt. 7, 8, 12, 13, 27"
+    },
+    {
+     "url": "https://www.lavoro.gov.it/sites/default/files/Amministrazione-Trasparente/Bandi-gara-e-contratti/Documents/IMM-ATG-Allegato-06-al-disciplinare-Regole-Del-Sistema-Di-E-Procurement-Della-Pa-Consip-Spa.pdf",
+     "cosa": "Regole v7.0 (2018), clausola sui sistemi automatici di interrogazione"
+    },
+    {
+     "url": "https://comufficio.it/wp-content/uploads/2024/05/NI_84_Nuove_Modalita_Autenticazione_Acquisti_In_Rete_-7.pdf",
+     "cosa": "Dal 01/01/2024 solo SPID/CIE/eIDAS (fonte secondaria)"
+    },
+    {
+     "url": "https://prefettura.interno.gov.it/sites/default/files/77/2024-09/guida_per_partecipanti_alle_gare_asp.pdf",
+     "cosa": "Manuale Consip «Partecipazione a una gara di altre P.A.» (04/02/2019): chiarimenti con allegati fino a 6 MB, risposte nella documentazione di gara"
+    }
+   ],
+   "nome_completo": "MePA / Acquisti in rete PA (Consip)",
+   "base_dati": {
+    "istanze": 9,
+    "avvisi": 2633,
+    "quota_avvisi": 7.0,
+    "avvisi_software": 132,
+    "enti": 822
+   }
+  },
+  {
+   "software": "DigitalPA acquistitelematici",
+   "registrazione_unica": "parziale",
+   "chi_puo_registrarsi": "Utenti italiani identificati con SPID o CIE, che creano un «nuovo fornitore» o chiedono di associarsi a uno esistente (lo approva il Manager del fornitore). La scelta si fa al primo accesso «sulla specifica piattaforma», quindi va ripetuta per ogni istanza. NetworkPA (gratuito) permette di compilare i dati una volta e replicarli sulle piattaforme DigitalPA.",
+   "associazioni_ammesse": "non_detto",
+   "requisiti": {
+    "partita_iva": "non_detto",
+    "pec": "Obbligatoria: almeno una PEC principale, più email, telefono e cellulare.",
+    "firma_digitale": "Non serve per registrarsi. Il regolamento chiede di avere un dispositivo di firma digitale per usare il sistema.",
+    "spid_cie_cns": "Obbligatori SPID o CIE per gli italiani dopo l'aggiornamento del 27-31/07/2026. Le credenziali restano solo per extra-UE, UE non eIDAS e italiani residenti all'estero. Configurazione uguale su 2 istanze.",
+    "documenti": "Nessun upload per la registrazione preliminare. Servono tipologia, ragione sociale, CF, P.IVA, email, contatti e sedi. L'eventuale iscrizione all'albo è una fase separata."
+   },
+   "passi": "Accesso SPID/CIE → «Crea nuovo fornitore» → dati → «Modifica profilo» (contatti e sedi) → operativo subito. La registrazione è «automatica e avviene rapidamente». Approvazione manuale solo se ci si associa a un fornitore già presente.",
+   "approvazione_manuale": "no",
+   "quesiti": "Funzione «Invia quesito» nei «Dettagli» della procedura, «previa registrazione», entro il termine indicato. La scheda pubblica mostra «Termine ultimo per la presentazione di quesiti» ed «Effettua il login per partecipare».",
+   "quesiti_richiedono_registrazione": "si",
+   "quesiti_firma_digitale": "non_detto",
+   "pubblicazione_risposte": "Pubblicate e numerate nell'«Elenco chiarimenti» della scheda pubblica (esempio CRUI: Chiarimento n. 1, 2, 3…), se di interesse generale.",
+   "ostacoli_automazione": {
+    "captcha": "Nessun captcha trovato nelle pagine pubbliche (home, register_2, manuali, FAQ, regolamento).",
+    "autenticazione_forte": "SPID/CIE obbligatori per gli italiani da fine luglio 2026, quindi niente login senza una persona davanti.",
+    "condizioni_uso": "Nessun divieto esplicito di automazione. C'è solo una clausola generica: «l'uso improprio o abusivo dell'Account può comportare la Sospensione o Revoca della registrazione».",
+    "api": "Non trovate. Il front-end è in parte Vue, con configurazione in base64 nella pagina."
+   },
+   "complessita_registrazione": 3,
+   "motivazione_complessita": "Serve lo SPID ma il modulo è breve e senza approvazione. Va però ripetuto il primo accesso su ognuna delle 309 istanze (NetworkPA aiuta).",
+   "fattibilita_automazione": 3,
+   "motivazione_fattibilita": "Né captcha né clausola anti-bot, e le risposte sono pubbliche e facili da leggere. Il vincolo è lo SPID/CIE a ogni sessione: è realistico solo un sistema semi-automatico con login umano. Non è chiaro se serva la firma sul quesito.",
+   "fonti": [
+    {
+     "url": "https://helpcenter.digitalpa.net/acquisti-telematici/v11-0/it/frontend/elenco-fornitori/guida-alla-registrazione-preliminare.html?culture=it",
+     "cosa": "Guida: aggiornamento 27-31/07/2026, SPID/CIE, Crea nuovo fornitore, PEC obbligatoria, Manager"
+    },
+    {
+     "url": "https://sua-mbcmm.acquistitelematici.it/manuali",
+     "cosa": "Configurazione login: le credenziali valgono solo per extra-UE e residenti all'estero"
+    },
+    {
+     "url": "https://comoacqua.acquistitelematici.it/manuali",
+     "cosa": "Stessa configurazione su una seconda istanza"
+    },
+    {
+     "url": "https://sua-mbcmm.acquistitelematici.it/regolamento-eprocurement",
+     "cosa": "Termini e condizioni: dotazioni (firma, PEC), uso abusivo dell'account"
+    },
+    {
+     "url": "https://www.cnpadc.it/sites/default/files/allegati/2026/07/Disciplinare%20telematico.pdf",
+     "cosa": "Disciplinare telematico DigitalPA: Invia quesito previa registrazione, risposte pubbliche nei Dettagli"
+    },
+    {
+     "url": "https://crui.acquistitelematici.it/tender/182",
+     "cosa": "Scheda pubblica con Elenco chiarimenti e termine per i quesiti"
+    },
+    {
+     "url": "https://sua-mbcmm.acquistitelematici.it/tender/438",
+     "cosa": "Scheda: chiarimenti solo dal canale «Quesiti»"
+    }
+   ],
+   "nome_completo": "DigitalPA Acquisti Telematici (acquistitelematici.it)",
+   "base_dati": {
+    "istanze": 309,
+    "avvisi": 2186,
+    "quota_avvisi": 5.8,
+    "avvisi_software": 85,
+    "enti": 371
+   }
+  },
+  {
+   "software": "Aflink",
+   "registrazione_unica": "no",
+   "chi_puo_registrarsi": "Operatori economici, anche senza partita IVA: il modulo ha la casella «Sono Professionista\\Onlus\\Associazione – Spuntare se il Soggetto non è in possesso di Partita Iva (es. Onlus, Associazione, Prestatore d'opera occasionale)». Deve registrarsi il legale rappresentante o un procuratore con i poteri necessari (SardegnaCAT, art. 4 c.4).",
+   "associazioni_ammesse": "si",
+   "requisiti": {
+    "partita_iva": "no",
+    "pec": "Obbligatoria. Il campo «Email (PEC)» è nella scheda Azienda (SIAPS); SardegnaCAT verifica in automatico che la PEC sia valida e la richiede tra le dotazioni (Disciplina art. 9 c.2).",
+    "firma_digitale": "Serve per la registrazione su SardegnaCAT e SIAPS: lo step «Firma Documento» chiede di scaricare il PDF di riepilogo, firmarlo digitalmente e ricaricarlo. Su SardegnaCAT la firma deve essere dell'utente che si registra. Per GIADA e VdA il manuale per gli operatori sulla registrazione non l'ho trovato: non_trovato.",
+    "spid_cie_cns": "Non servono per registrarsi. Si possono usare per entrare, in alternativa alla terna codice di accesso + nome utente + password (SardegnaCAT, SIAPS, VdA, CER). Solo dopo una registrazione completata.",
+    "documenti": "Nessuna visura. Si carica solo il PDF di riepilogo firmato. Chi è all'estero e firma a mano allega una scansione e un documento d'identità."
+   },
+   "passi": "Modulo online in 5-6 step: Area geografica (Stato, CF, P.IVA), Azienda, Utente, Trattamento dati con codice antispam, Firma documento, Riepilogo. Le credenziali (codice di accesso, nome utente, password) arrivano subito per email e PEC. Al primo accesso il cambio password è obbligatorio. Nessun tempo di attesa indicato.",
+   "approvazione_manuale": "no",
+   "quesiti": "Dopo il login: Avvisi/Bandi → Bandi pubblicati → dettaglio → sezione «Chiarimenti» → «Per inviare un quesito sulla procedura clicca qui». Campi: testo del quesito, telefono (8-20 caratteri), fax. La piattaforma dà un numero di protocollo («Registro di Sistema») e manda email di conferma. Il quesito resta nei «Documenti collegati → Miei quesiti». Si può inviare solo fino al «Termine Richiesta Quesiti». Non serve premere prima «Partecipa». La pagina pubblica dice: «Per partecipare al bando o richiedere chiarimenti è necessaria la registrazione al Portale».",
+   "quesiti_richiedono_registrazione": "si",
+   "quesiti_firma_digitale": "no",
+   "pubblicazione_risposte": "Le risposte che l'ente decide di pubblicare compaiono anche nella pagina pubblica del bando, sotto «Chiarimenti Pubblicati», con ricerca e feed RSS (rss_quesiti.asp). Ogni gara ha i suoi parametri nell'URL: RicQ = si possono fare quesiti, VisQ = quesiti visibili. Il 15/12 su SardegnaCAT, nelle pagine 1, 2, 3 e 6 dell'elenco, ho contato VisQ=SI in 5 casi su 80. La risposta al singolo richiedente arriva per email e in «Miei quesiti».",
+   "ostacoli_automazione": {
+    "captcha": "In registrazione: operazione aritmetica o codice alfanumerico «antispam» fatto in casa, non reCAPTCHA. Lo stesso nel recupero password, «necessaria per prevenire gli accessi automatici fraudolenti». Nei manuali l'invio del quesito non ha captcha.",
+    "autenticazione_forte": "Non obbligatoria: il login con la terna di credenziali resta disponibile. SPID/CIE/CNS/eIDAS sono un'alternativa.",
+    "condizioni_uso": "SardegnaCAT, Disciplina art. 11 c.3: «È vietato tentare accessi non autorizzati, manomettere, alterare o interferire con il funzionamento del Sistema, nonché introdurre software o strumenti atti a rallentarne le prestazioni». c.4: vietato «inviare comunicazioni di carattere commerciale, promozionale o pubblicitario alle Stazioni Appaltanti». Nessun divieto esplicito di robot o browser automatizzati.",
+    "api": "Nessuna API pubblica per gli operatori trovata. Ci sono solo feed RSS pubblici dei bandi e dei quesiti pubblicati."
+   },
+   "complessita_registrazione": 3,
+   "motivazione_complessita": "Il modulo è autonomo e l'attivazione è immediata, ma servono PEC e firma digitale del legale rappresentante (SardegnaCAT, SIAPS) e c'è il codice antispam. Soprattutto la registrazione va ripetuta per ognuna delle 16 istanze.",
+   "fattibilita_automazione": 2,
+   "motivazione_fattibilita": "Il form del quesito è semplice (testo + telefono), senza firma, senza manifestazione d'interesse e senza captcha. Il login con password non ha OTP. L'interfaccia è classica (ASP) con URL stabili. Rischi: la registrazione resta manuale (firma e antispam, 16 volte); possibili cambi grafici tra istanze; la clausola anti-interferenza va rispettata con pochi invii lenti; il quesito non deve sembrare una comunicazione promozionale.",
+   "fonti": [
+    {
+     "url": "https://place-vda.aflink.it/portale/index.asp",
+     "cosa": "«Powered by A.F. Soluzioni srl»; login con terna o CIE/eIDAS"
+    },
+    {
+     "url": "https://place-vda.aflink.it/application/portale/registrazione_oe.asp",
+     "cosa": "Step del modulo, casella Onlus/Associazione senza P.IVA, credenziali via email"
+    },
+    {
+     "url": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/registrazione",
+     "cosa": "Stesso modulo su SardegnaCAT (registrazione separata)"
+    },
+    {
+     "url": "https://crc.regione.sardegna.it/api/assets/cc3b0875-7404-4f58-8a38-63aef4ceb837",
+     "cosa": "Guida registrazione OE SardegnaCAT (1/7/2026): firma digitale dell'utente, antispam, PEC verificata, attivazione immediata, revisione manuale solo per esteri con firma olografa"
+    },
+    {
+     "url": "https://crc.regione.sardegna.it/api/assets/d7b7da69-1d23-4b34-9649-5dba15ebe8f7",
+     "cosa": "Manuale «Invio di un chiarimento»: area riservata, campi, Miei quesiti, risposte pubbliche"
+    },
+    {
+     "url": "https://crc.regione.sardegna.it/api/assets/735cf3f6-7142-4d36-9d24-58206c6730db",
+     "cosa": "Disciplina e-procurement RAS (DGR 63/13 del 3/12/2025): art. 4-5 registrazione e SPID/CIE/CNS, art. 9 PEC e firma, art. 11 divieti"
+    },
+    {
+     "url": "https://portale.soresa.it/sites/default/files/2026-09/20260929_A3_Manuale_PA_Registrazione%20OE_Primo%20Accesso_Funzioni%20base_A01_0.pdf",
+     "cosa": "SIAPS: step Firma Documento, Email (PEC), codice antispam, credenziali a email e PEC"
+    },
+    {
+     "url": "https://portale.soresa.it/sites/default/files/2026-07/20260630_A3_Manuale%20OE_Formulazione%20dell%27Offerta_A04.pdf",
+     "cosa": "SIAPS: «Invia una richiesta di Chiarimento», termine quesiti, risposte pubbliche"
+    },
+    {
+     "url": "https://areacom.eu/sites/default/files/manuale-giada-formulazione-offerta.pdf",
+     "cosa": "GIADA: sezione Chiarimenti, campi del quesito, protocollo, email di notifica"
+    },
+    {
+     "url": "https://areacom.eu/sites/default/files/manuale_giada_-_registrazione_ed_accesso.pdf",
+     "cosa": "GIADA (registrazione utenti PA): codice alfanumerico di controllo nello step privacy"
+    },
+    {
+     "url": "https://giada.areacom.eu/portalegare/index.php/bandi?getdettaglio=yes&bando=368419&tipobando=Bando&RicQ=YES&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-29T12:00:00&jk=",
+     "cosa": "Dettaglio pubblico: «Per partecipare al bando o richiedere chiarimenti è necessaria la registrazione»; Chiarimenti Pubblicati; RSS quesiti"
+    },
+    {
+     "url": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi",
+     "cosa": "Elenco pubblico con i parametri RicQ/VisQ per gara"
+    },
+    {
+     "url": "https://consorziocerportalegare.aflink.it/portale/index.asp",
+     "cosa": "Istanza CER: registrazione propria, login con terna o SPID/CIE"
+    }
+   ],
+   "nome_completo": "Aflink (A.F. Soluzioni srl)",
+   "base_dati": {
+    "istanze": 16,
+    "avvisi": 2049,
+    "quota_avvisi": 5.4,
+    "avvisi_software": 48,
+    "enti": 433
+   }
+  },
+  {
+   "software": "Traspare",
+   "registrazione_unica": "parziale",
+   "chi_puo_registrarsi": "Persone che si registrano come Azienda o Libero Professionista: account personale con nome, cognome, data e luogo di nascita, CF ed email ordinaria (non PEC). Poi si passa all'abilitazione dell'operatore. Esiste anche un «Accesso Cittadino». La registrazione si fa per singola stazione appaltante; l'iscrizione unificata a tutto il circuito passa da AppaltiOK, a pagamento (90-225 € l'anno).",
+   "associazioni_ammesse": "non_detto",
+   "requisiti": {
+    "partita_iva": "non_detto",
+    "pec": "Non serve per creare l'account. La PEC si verifica poi nell'abilitazione all'albo (pulsante «VERIFICA PEC»). I disciplinari chiedono un domicilio digitale.",
+    "firma_digitale": "Non serve per registrarsi. È richiesta per l'offerta (disciplinari).",
+    "spid_cie_cns": "Un disciplinare (Beinasco, nov. 2025) chiede che l'identificazione avvenga con SPID, CIE o CNS. La pagina di login statica però mostra solo email e password; le FAQ dicono che SPID/CIE/CNS sono disponibili tramite servizi esterni.",
+    "documenti": "Nessun upload per creare l'account."
+   },
+   "passi": "ACCEDI → Accesso Azienda → «Clicca qui» → modulo con reCAPTCHA → «ISCRIVITI» → link di attivazione via email → nuovo login → abilitazione (dati azienda, verifica PEC). Tempi non indicati. Sull'abilitazione all'albo decide l'ente.",
+   "approvazione_manuale": "non_detto",
+   "quesiti": "Funzione «RICHIESTA CHIARIMENTI» nell'area riservata (login), entro i termini. Possono partecipare «tutti i soggetti abilitati al Portale».",
+   "quesiti_richiedono_registrazione": "si",
+   "quesiti_firma_digitale": "non_detto",
+   "pubblicazione_risposte": "Notificate alla PEC del richiedente e visibili nella scheda «chiarimenti» dei dettagli della gara. Un disciplinare indica pubblicazione anonima sulla piattaforma.",
+   "ostacoli_automazione": {
+    "captcha": "Google reCAPTCHA (via recaptcha.net, sitekey 6LdfzpMUAAAAAHbcZ5IZ4BgWdu3A8yyeCAYYBQJX) nella registrazione. Nessun captcha visto nel login.",
+    "autenticazione_forte": "Non verificata: i disciplinari chiedono SPID/CIE/CNS, ma il login con email e password risulta ancora presente.",
+    "condizioni_uso": "Note legali: «Il presente Portale ed i relativi Servizi sono destinati ad un uso personale e non commerciale. Non è permesso modificare, copiare, distribuire… qualsiasi informazione… ottenuti tramite il presente Portale». Nessun divieto specifico sui robot. robots.txt aperto.",
+    "api": "Non trovate."
+   },
+   "complessita_registrazione": 3,
+   "motivazione_complessita": "reCAPTCHA, molti dati personali e due fasi (account, poi abilitazione con PEC). Va ripetuta su ognuna delle 344 istanze, salvo pagare AppaltiOK.",
+   "fattibilita_automazione": 3,
+   "motivazione_fattibilita": "Il login con email e password sembra possibile e il captcha c'è solo in registrazione. Pesano però la clausola «uso personale e non commerciale», la registrazione per singolo ente e il probabile passaggio allo SPID obbligatorio.",
+   "fonti": [
+    {
+     "url": "https://suaprovinciacosenza.traspare.com/employees/sign_up",
+     "cosa": "Modulo di registrazione: dati personali, email non PEC, reCAPTCHA"
+    },
+    {
+     "url": "https://civitasvalletrompia.traspare.com/employees/sign_up",
+     "cosa": "Stesso modulo su una seconda istanza"
+    },
+    {
+     "url": "https://suaprovinciacosenza.traspare.com/employees/sign_in",
+     "cosa": "Login email e password"
+    },
+    {
+     "url": "https://suaprovinciacosenza.traspare.com/public_tutorial_and_manual",
+     "cosa": "FAQ: attivazione, VERIFICA PEC, SPID/CIE/CNS, iscrizione per singola SA o tramite AppaltiOK"
+    },
+    {
+     "url": "https://suaprovinciacosenza.traspare.com/fs_public_action?do=download_tutorial_and_manual&id=182",
+     "cosa": "Note operative per la registrazione"
+    },
+    {
+     "url": "https://suaprovinciacosenza.traspare.com/fs_public_action?do=download_tutorial_and_manual&id=163",
+     "cosa": "Scheda AppaltiOK: abbonamento annuo 90-225 €"
+    },
+    {
+     "url": "https://suaprovinciacosenza.traspare.com/legal_notices",
+     "cosa": "Note legali: uso personale e non commerciale"
+    },
+    {
+     "url": "https://www.esteri.it/wp-content/uploads/2025/11/istruzioni-operative-piattaforma.pdf",
+     "cosa": "Manuale gara Traspare (MAECI): RICHIESTA CHIARIMENTI, risposte via PEC e nella scheda chiarimenti"
+    },
+    {
+     "url": "https://comune.beinasco.to.it/wp-content/uploads/sites/78/2025/11/Disciplinare-gara.pdf",
+     "cosa": "Disciplinare Traspare: identificazione SPID/CIE/CNS, chiarimenti previa registrazione, pubblicazione anonima"
+    }
+   ],
+   "nome_completo": "Traspare (L&G Solution)",
+   "base_dati": {
+    "istanze": 344,
+    "avvisi": 1873,
+    "quota_avvisi": 5.0,
+    "avvisi_software": 43,
+    "enti": 427
+   }
+  },
+  {
+   "software": "Jaggaer (ex BravoSolution)",
+   "registrazione_unica": "no",
+   "chi_puo_registrarsi": "Operatori economici, tramite legale rappresentante o procuratore (Invitalia art. 4.1). Banca d'Italia: servizio rivolto ai soggetti degli artt. 65-66 d.lgs. 36/2023. Acea: chi non ha partita IVA ripete il codice fiscale. Snam: registrazione legata alla candidatura di qualifica, con due finestre all'anno, ma per le procedure pubbliche si registra in ogni momento.",
+   "associazioni_ammesse": "non_detto",
+   "requisiti": {
+    "partita_iva": "si",
+    "pec": "Obbligatoria. Banca d'Italia: domicilio eletto. Invitalia: «presupposto per conseguire l'abilitazione». FS Sud Est: credenziali inviate via PEC.",
+    "firma_digitale": "Varia per istanza. Banca d'Italia: Moduli 1 e 1bis firmati digitalmente per l'abilitazione. FS Sud Est: modulo di adesione firmato digitalmente dal legale rappresentante. Invitalia e Acea: non per la registrazione, ma serve per partecipare alle gare.",
+    "spid_cie_cns": "Non servono per registrarsi. Invitalia permette l'accesso con SPID/CIE/CNS in alternativa all'utenza.",
+    "documenti": "Banca d'Italia: Moduli 1 e 1bis ed eventuale procura firmata digitalmente. FS Sud Est: modulo di adesione (.doc). Acea: modello IBAN da compilare e questionario supplementare. Nessuna visura richiesta esplicitamente."
+   },
+   "passi": "Accettazione privacy e regolamento, form «Dati di registrazione», password provvisoria per email/PEC, cambio password al primo accesso. Invitalia: abilitazione subito dopo. Acea: «abilitazione automatica» se i dati supplementari sono completi. Banca d'Italia: verifica dei moduli e abilitazione «entro 16 giorni lavorativi». FS Sud Est: caricamento del modulo firmato (approvazione non esplicitata). Snam: processo di qualifica.",
+   "approvazione_manuale": "si",
+   "quesiti": "Dopo il login: Area Negoziazioni → RDO → «RdO per tutti» → aprire la RDO → «Esprimi interesse» o «Partecipa» (la RDO passa in «Mie RDO») → «Messaggi» → «Crea messaggio»: oggetto, testo, allegati facoltativi → «Invia messaggio». Banca d'Italia: i non ancora abilitati possono chiedere chiarimenti via PEC (dain.procedure@pec.bancaditalia.it, disciplinare G012/26). Invitalia: chiarimenti nell'area Comunicazioni/Messaggi.",
+   "quesiti_richiedono_registrazione": "si",
+   "quesiti_firma_digitale": "no",
+   "pubblicazione_risposte": "Banca d'Italia: le risposte di interesse generale sono pubblicate sul Portale, e la pagina pubblica della gara 1434 mostra i PDF «Chiarimenti n. 1» e «Rettifica n.1 e Chiarimenti n. 2». Invitalia, regolamento art. 10: comunicazioni tramite l'«Area Comunicazioni» della piattaforma, cioè solo a chi ha manifestato interesse. Cambia per ente.",
+   "ostacoli_automazione": {
+    "captcha": "non_trovato come obbligo. Il foglio di stile della pagina di registrazione (Banca d'Italia, Invitalia) contiene un blocco «CAPTCHA PAGE», quindi la funzione esiste nel toolkit: [da verificare].",
+    "autenticazione_forte": "Nessun OTP obbligatorio documentato. Login con username e password. SPID/CIE/CNS opzionali (Invitalia).",
+    "condizioni_uso": "Invitalia, regolamento art. 5.5: «È espressamente vietato all'Utente esterno abilitato l'impiego di meccanismi, apparecchiature o software che alterino il corretto funzionamento della Piattaforma… vietata… qualunque azione che dia luogo ad un irragionevole onere o a un carico informatico eccessivo». Banca d'Italia, condizioni art. 8.8: divieto di «azioni che possano danneggiare, disattivare, sovraccaricare il Portale». Snam, art. 6.2: divieto di «scaricare, riprodurre, trasmettere… il contenuto e le informazioni» senza autorizzazione scritta di JAGGAER, rilevante per lo scraping.",
+    "api": "Nessuna API pubblica per i fornitori trovata. Le pagine pubbliche richiedono JavaScript: con curl si ottengono «browser non supportato» o una pagina che si carica in background."
+   },
+   "complessita_registrazione": 4,
+   "motivazione_complessita": "Ci sono 48 registrazioni separate con regole diverse: dalla più semplice (Invitalia, autonoma) alla più pesante (Banca d'Italia: moduli firmati e fino a 16 giorni lavorativi; FS Sud Est: modulo firmato; Snam: qualifica). PEC e partita IVA quasi sempre richieste.",
+   "fattibilita_automazione": 3,
+   "motivazione_fattibilita": "Il messaggio non richiede firma né captcha documentati, ma prima serve «Esprimi interesse» sulla RDO. È un atto visibile alla stazione appaltante, da valutare con i legali indicati da Fabio. L'interfaccia è molto dinamica (JSP/JS, controllo del browser, identificativi di sessione _ncp), quindi gli script sono fragili. Le condizioni vietano il sovraccarico e, per Snam, la riproduzione dei contenuti. Alternativa: dove il disciplinare lo prevede (Banca d'Italia per i non abilitati), il quesito via PEC evita la piattaforma.",
+   "fonti": [
+    {
+     "url": "https://gareappalti.bancaditalia.it/esop/bdi-host/public/document/condizioni_generali_utilizzo.pdf",
+     "cosa": "Condizioni Banca d'Italia: piattaforma del RTI BravoSolution, PEC, firma CAdES/PAdES, Moduli 1/1bis, abilitazione entro 16 giorni lavorativi, art. 8.8 divieti"
+    },
+    {
+     "url": "https://gareappalti.bancaditalia.it/esop/bdi-host/public/document/nuove_istruzioni_utilizzo_portale.pdf",
+     "cosa": "Istruzioni Banca d'Italia: 4 fasi di accreditamento, «Partecipa» → Mie RDO, chiarimenti tramite «Messaggi»"
+    },
+    {
+     "url": "https://gareappalti.bancaditalia.it/esop/guest/go/opportunity/detail?opportunityId=1434",
+     "cosa": "Gara G012/26: PDF Chiarimenti pubblici; il disciplinare ammette la PEC per i non abilitati"
+    },
+    {
+     "url": "https://gareappalti.bancaditalia.it/esop/toolkit/DownloadProxy/582006?verify=15&oid=1105931&fileId=508340",
+     "cosa": "Disciplinare G012/26, §10 Comunicazioni e chiarimenti"
+    },
+    {
+     "url": "https://ingate.invitalia.it/esop/tle-host/public/invitalia/attach/guida_alla_registrazione.pdf",
+     "cosa": "Invitalia: passi di registrazione, password provvisoria via PEC"
+    },
+    {
+     "url": "https://ingate.invitalia.it/esop/tle-host/public/invitalia/attach/regolamento.pdf",
+     "cosa": "Invitalia: art. 4 (solo legali rappresentanti, PEC, firma), art. 5.5 (divieto di software che alterano o sovraccaricano), art. 10 (messaggistica)"
+    },
+    {
+     "url": "https://ingate.invitalia.it/esop/tle-host/public/invitalia/web/login.jst",
+     "cosa": "Accesso con SPID/CIE/CNS o utenza Invitalia"
+    },
+    {
+     "url": "https://procurement-gruppoacea.app.jaggaer.com/esop/tle-host/public/procurement-gruppoacea/web/pre-registrazione.jst",
+     "cosa": "Acea: autoregistrazione, CF se manca la P.IVA, «Powered by JAGGAER»"
+    },
+    {
+     "url": "https://procurement-gruppoacea.app.jaggaer.com/esop/tle-host/public/procurement-gruppoacea/attach/guida-registrazione-abilitazione.pdf",
+     "cosa": "Acea: dati supplementari, modello IBAN, abilitazione automatica"
+    },
+    {
+     "url": "https://supplier.snam.it/attach/condizioni_generali.pdf",
+     "cosa": "Snam: piattaforma di proprietà JAGGAER in SaaS, art. 6.2 divieto di riproduzione"
+    },
+    {
+     "url": "https://supplier.snam.it/web/login.html",
+     "cosa": "Snam: candidatura con finestre temporali, eccezione per le procedure pubbliche"
+    },
+    {
+     "url": "https://portaleacquisti.fssudest.it/attach/regolamento_accesso_portale_fse.pdf",
+     "cosa": "FS Sud Est: modulo di adesione firmato, firma digitale, PEC, credenziali via PEC, Area Messaggi"
+    },
+    {
+     "url": "https://www.gruppoveritas.it/sites/default/files/2026-06/Istruzioni%20Operative_0.pdf",
+     "cosa": "Istanza Jaggaer: «Esprimi interesse» → Mie RDO; Messaggi → Crea messaggio → Invia messaggio"
+    }
+   ],
+   "nome_completo": "Jaggaer (ex BravoSolution), piattaforma SaaS di proprietà del gruppo JAGGAER",
+   "base_dati": {
+    "istanze": 48,
+    "avvisi": 1453,
+    "quota_avvisi": 3.9,
+    "avvisi_software": 121,
+    "enti": 127
+   }
+  },
+  {
+   "software": "SATER",
+   "registrazione_unica": "parziale",
+   "chi_puo_registrarsi": "Qualsiasi operatore italiano o estero, anche senza partita IVA. Il manuale cita espressamente «Onlus, Associazione, Prestatore d'opera occasionale». Si registra una persona fisica con i poteri necessari (Regolamento, art. 5). Per Mercato elettronico (MERER) e SDA serve un'abilitazione separata, da rinnovare ogni sei mesi.",
+   "associazioni_ammesse": "si",
+   "requisiti": {
+    "partita_iva": "no",
+    "pec": "Sì: le credenziali sono inviate all'email dell'utente e alla PEC dell'operatore. Le comunicazioni valgono se fatte alla PEC in anagrafica (Regolamento, art. 5 c. 6).",
+    "firma_digitale": "Fonti in contrasto. Il manuale di registrazione v1.2 (22/06/2023) prevede uno step 5 di firma digitale del PDF. La FAQ del 16/07/2025 dice che la firma «non è richiesta per ottenere le credenziali di accesso». [da verificare] La firma serve comunque per offerte, DGUE, abilitazione MERER e variazioni dei dati.",
+    "spid_cie_cns": "Non obbligatori per gli operatori. Si entra con Codice di accesso, Nome utente e Password. SPID (livello «Alto»), CIE e CNS sono facoltativi e solo per utenti già registrati. L'obbligo SPID/CIE del Regolamento (art. 4) riguarda i RUP delle stazioni appaltanti.",
+    "documenti": "Dati dell'azienda (precompilati dal Registro imprese se c'è la partita IVA) e dati dell'utente. Il PDF firmato è chiesto nel manuale 2023."
+   },
+   "passi": "6 step: Area geografica (codice fiscale, eventuale «senza partita IVA»), Azienda, Utente, Trattamento dati con operazione aritmetica anti-spam, Firma documento, Riepilogo. Le credenziali arrivano per email e PEC. Attivazione «immediata». Al primo accesso il cambio password è obbligatorio.",
+   "approvazione_manuale": "no",
+   "quesiti": "Nell'area riservata: dettaglio del bando, link «Per inviare un quesito sulla procedura clicca qui». Nome, telefono ed email sono precompilati; si scrive il testo e si invia. Arriva un'email di notifica all'invio e alla risposta. Il quesito resta in «Miei quesiti» e «Documenti collegati». Vale anche per inviti, consultazioni preliminari e bandi MERER/SDA.",
+   "quesiti_richiedono_registrazione": "si",
+   "quesiti_firma_digitale": "no",
+   "pubblicazione_risposte": "Risposta al richiedente. Pubblicarla è facoltativo per la stazione appaltante. Se la pubblica, compare con il quesito nell'area CHIARIMENTI del bando, «anche nell'area pubblica del Portale Intercent-ER», con un PDF scaricabile di tutti i quesiti e risposte.",
+   "ostacoli_automazione": {
+    "captcha": "Operazione aritmetica «anti-spam» nella registrazione (step 4) e nel recupero di password o codice. Il manuale non la cita nel login o nell'invio del quesito.",
+    "autenticazione_forte": "Nessuna obbligatoria per gli operatori: codice di accesso, nome utente e password. È ammessa una sola sessione attiva per utente (avviso «utenza già attiva»). Blocco automatico se il sistema vede operazioni sospette o password errate ripetute. Le utenze inattive a lungo possono essere cancellate.",
+    "condizioni_uso": "Regolamento di utilizzo SATER v1.0 (12/03/2025), art. 5 c. 5: chiavi personali da usare «con modalità tali da non recare pregiudizio al Sistema SATER». Art. 11 c. 3: «Qualsiasi violazione delle norme del presente Regolamento determina la cessazione della registrazione». Nessun divieto esplicito di robot.",
+    "api": "non_trovato per bandi e quesiti. C'è Peppol, ma solo per ordini e fatture."
+   },
+   "complessita_registrazione": 2,
+   "motivazione_complessita": "Il modulo è guidato, l'attivazione immediata, non servono partita IVA né SPID. Resta il dubbio sulla firma digitale in registrazione (manuale 2023 contro FAQ 2025).",
+   "fattibilita_automazione": 2,
+   "motivazione_fattibilita": "Login con credenziali statiche e quesito di solo testo, senza firma e senza dover iniziare la partecipazione. Rischi: la sessione singola, il blocco per attività sospetta, la clausola sul «pregiudizio al Sistema». La pagina «Lista attività» può bloccare l'accesso finché non si compie un'azione.",
+   "fonti": [
+    {
+     "url": "https://intercenter.regione.emilia-romagna.it/help/guide/manuali-oe/manuale-imprese-registrazione-e-funzioni-base/@@download/file",
+     "cosa": "Manuale OE «Registrazione e accesso» v1.2 (22/06/2023): 6 step, «Onlus, Associazione», anti-spam, firma PDF, attivazione immediata, SPID facoltativo"
+    },
+    {
+     "url": "https://intercenter.regione.emilia-romagna.it/help/risorse-utili/faq/pdf-delle-faq/01_faq_registrazione-a-sater-gestione-utenza-problemi-di-accesso.pdf/@@download/file",
+     "cosa": "FAQ 1 (16/07/2025): firma non richiesta per le credenziali, sessione unica, blocco utenze"
+    },
+    {
+     "url": "https://intercenter.regione.emilia-romagna.it/help/guide/manuali-oe/11_sater_manualeoe_invio-di-un-chiarimento/@@download/file",
+     "cosa": "Manuale OE «Invio di un chiarimento» v1.0 (25/05/2023)"
+    },
+    {
+     "url": "https://intercenter.regione.emilia-romagna.it/help/guide/manuali-pa/16_sater_manualepa_gestione-quesiti-e-chiarimenti_20190416.pdf/@@download/file/16_SATER_ManualePA_Gestione%20quesiti%20e%20chiarimenti.pdf",
+     "cosa": "Manuale PA: pubblicazione facoltativa, visibile anche nell'area pubblica"
+    },
+    {
+     "url": "https://intercenter.regione.emilia-romagna.it/sistema-acquisti-sater/regolamenti/regolamento-duso-del-sistema/@@download/file/Regolamento%20di%20utilizzo%20SATER_2024_V1.0.pdf",
+     "cosa": "Regolamento di utilizzo SATER (12/03/2025), artt. 4, 5, 11, 12"
+    }
+   ],
+   "nome_completo": "SATER (Intercent-ER, Emilia-Romagna)",
+   "base_dati": {
+    "istanze": 1,
+    "avvisi": 1156,
+    "quota_avvisi": 3.1,
+    "avvisi_software": 15,
+    "enti": 357
+   }
+  },
+  {
+   "software": "START",
+   "registrazione_unica": "si",
+   "chi_puo_registrarsi": "Operatori economici, con l'«Iscrizione all'Indirizzario» unica per tutte le istanze START. Si registra una persona fisica con i poteri necessari. Categorie merceologiche scelte durante l'iscrizione.",
+   "associazioni_ammesse": "non_detto",
+   "requisiti": {
+    "partita_iva": "non_detto",
+    "pec": "Sì: recapiti email e PEC da tenere aggiornati (Norme tecniche, art. 4). I disciplinari 2024-2025 chiedono un domicilio digitale negli indici INI-PEC/IPA.",
+    "firma_digitale": "Non serve per l'iscrizione secondo il manuale d'uso. Serve per la domanda di partecipazione e le offerte.",
+    "spid_cie_cns": "[da verificare] Il manuale d'uso descrive nome utente e password scelti dall'utente. Regione Toscana (avviso dell'08/01/2024) annunciava lo stop a nome utente e password «a tutti». I disciplinari 2024-2025 indicano SPID o eIDAS (UniFi) oppure SPID, «specifiche credenziali», CIE, CNS o eIDAS (Fondazione Sistema Toscana).",
+    "documenti": "Dati dell'utente, dell'impresa, dati aggiuntivi (organi, soci, direttori tecnici), referente, categorie merceologiche. Nessun documento da caricare."
+   },
+   "passi": "Home, «Registrazione indirizzario», «Iscrizione all'Indirizzario», nome utente e password (8-16 caratteri), dati utente e impresa (i campi mancanti si compilano con «ND», «0» o «assente»), categorie (servizi, beni, lavori), riepilogo, «Procedi», poi login.",
+   "approvazione_manuale": "non_detto",
+   "quesiti": "Nel dettaglio gara, sezione «Chiarimenti», pulsante «Richiedi chiarimenti». I disciplinari chiedono di inviare i quesiti «previa registrazione alla Piattaforma» entro 7-10 giorni prima della scadenza. Non risulta necessario aver iniziato l'offerta.",
+   "quesiti_richiedono_registrazione": "si",
+   "quesiti_firma_digitale": "non_detto",
+   "pubblicazione_risposte": "Nella sezione «Chiarimenti» della gara, con le richieste in forma anonima e le risposte. La piattaforma invia un avviso. Non ho verificato se la sezione sia visibile senza login (FST parla di «area riservata alla presente gara»).",
+   "ostacoli_automazione": {
+    "captcha": "non_trovato",
+    "autenticazione_forte": "Probabile SPID, CIE o CNS dal gennaio 2024 [da verificare per gli operatori economici].",
+    "condizioni_uso": "Norme tecniche START (DD 3631 del 06/08/2015), art. 12: manleva per «utilizzo scorretto od improprio del Sistema». Art. 4 f: codici di accesso personali. Il robots.txt di start.toscana.it chiede di visitare solo «tra le 00:00 e le 5:00 (CET)» (Visit-time 2300-0400) e vieta i download degli allegati.",
+    "api": "Nessuna API documentata. Il sito è un'app Angular che usa un backend «/tendering-api/» (visto nella sitemap), pubblico in lettura ma non documentato. Integrazione con BDNCP/PCP ANAC via PDND lato PA dal gennaio 2024."
+   },
+   "complessita_registrazione": 2,
+   "motivazione_complessita": "Modulo online senza firma e senza documenti. Sale a 3 se per gli operatori serve davvero SPID o CIE.",
+   "fattibilita_automazione": 4,
+   "motivazione_fattibilita": "Se, come sembra dal 2024, il login richiede SPID, CIE o CNS, l'automazione del login è impraticabile, come su MePA. Se restano credenziali statiche per gli operatori il punteggio scende a 2-3. Ostacoli in più: app Angular molto dinamica e preferenza esplicita per accessi automatici solo di notte.",
+   "fonti": [
+    {
+     "url": "https://start.toscana.it/pleiade/comune/start/documenti/istruzioni/Manuale_d_uso_per_gli_Operatori_Economici_per_l_utilizzo_della_piattaforma_START.pdf",
+     "cosa": "Manuale d'uso OE (piattaforma IFABER): iscrizione, login, sezione Chiarimenti, «Richiedi chiarimenti»"
+    },
+    {
+     "url": "https://start.toscana.it/pleiade/comune/start/documenti/normetecniche.pdf",
+     "cosa": "Norme tecniche START (2015), artt. 4, 5, 12"
+    },
+    {
+     "url": "https://www.regione.toscana.it/it/-/digitalizzazione-del-ciclo-di-vita-dei-contratti-pubblici-l-aggiornamento-start-e-sitat",
+     "cosa": "Avviso dell'08/01/2024: stop a nome utente e password, invito a SPID/CIE/CNS, certificazione AgID, integrazione PCP/BDNCP"
+    },
+    {
+     "url": "https://fondazionesistematoscana.it/wp-content/uploads/Disciplinare-di-gara-9.pdf",
+     "cosa": "Disciplinare FST su START: identificazione, chiarimenti previa registrazione, risposte anonime nella sezione Chiarimenti"
+    },
+    {
+     "url": "https://amministrazionetrasparente.unifi.it/upload/sub/gareservizio/2025/g033_2024_certificazione_rendicontazione_finanziaria_progetti_ricerca_disciplinare_gara.pdf",
+     "cosa": "Disciplinare UniFi 2025: identificazione con SPID o eIDAS, chiarimenti previa registrazione"
+    },
+    {
+     "url": "https://start.toscana.it/robots.txt",
+     "cosa": "Visit-time 23:00-04:00 UTC e divieti di download"
+    }
+   ],
+   "nome_completo": "START (Regione Toscana, piattaforma i-Faber/«Pleiade», gestore Accenture)",
+   "base_dati": {
+    "istanze": 4,
+    "avvisi": 970,
+    "quota_avvisi": 2.6,
+    "avvisi_software": 28,
+    "enti": 149
+   }
+  }
+ ]
+}

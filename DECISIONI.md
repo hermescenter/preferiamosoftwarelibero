@@ -28,6 +28,7 @@
 | A-04 | Avvio del lavoro con i legali sullo schema della richiesta e della procura | [#4](https://github.com/hermescenter/preferiamosoftwarelibero/issues/4) |
 | A-05 | Criteri di adesione delle imprese: quali prove chiedere | [#6](https://github.com/hermescenter/preferiamosoftwarelibero/issues/6) |
 | A-07 | Regole del processo (proposta 0.1 del 14/12/2026, `docs/_data/processo.json`): un solo sollecito dopo 5 giorni lavorativi se mancano almeno 4 giorni alle offerte; ultimo invio utile 1 giorno lavorativo prima del termine dei quesiti (10 giorni prima delle offerte se il termine non c'è); seguiti dopo rifiuto o silenzio (secondo quesito, richiesta di pubblicazione, accesso civico alla valutazione comparativa, segnalazione solo con i legali) | [#21](https://github.com/hermescenter/preferiamosoftwarelibero/issues/21), [#4](https://github.com/hermescenter/preferiamosoftwarelibero/issues/4) |
+| A-09 | Piattaforme di gara (#23): oltre alla PEC, (a) leggere in automatico le risposte pubblicate nelle schede pubbliche delle gare, senza account (proposta: sì, in #11); (b) registrare la capofila su SATER e Aflink, che ammettono associazioni, e provare l'invio automatico dei quesiti; (c) invio semi-automatico (login umano con SPID/CIE) su TuttoGare, Sintel, DigitalPA, Traspare. Nessuna registrazione né prototipo prima del parere su L-15 e della decisione di Fabio | [#23](https://github.com/hermescenter/preferiamosoftwarelibero/issues/23), [#4](https://github.com/hermescenter/preferiamosoftwarelibero/issues/4) |
 
 ## Da fare per Fabio
 

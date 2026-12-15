@@ -29,6 +29,7 @@ Stato al **14/12/2026**. Ogni voce ha un ticket su GitHub; ogni versione è una 
 - Cruscotto pubblico ([#12]({{ site.repo }}/issues/12)) {:.da}
 - Processo: flusso, stati, solo PEC, controllo umano nella fase di avvio, esiti e seguiti, con schemi; punti per i legali; proposta per Accesso Civico Online e schema di estrazione delle risposte ([#21]({{ site.repo }}/issues/21)) {:.corso}
 - Piattaforme e PEC nei disciplinari delle gare di software ([#22]({{ site.repo }}/issues/22)) {:.corso}
+- Software delle gare: base dati, registrazione e automazioni per i top-10 ([#23]({{ site.repo }}/issues/23)) {:.corso}
 - Cruscotto di misurazione: indicatori definiti, dimostrazione con dati finti ([#19]({{ site.repo }}/issues/19)) {:.corso}
 - Comunicazione integrata: registro dell'Osservatorio, Telegram, GitHub ([#13]({{ site.repo }}/issues/13)) {:.corso}
 - Dashboard delle gare aperte: pagina del bando, chiarimenti, documenti, prompt LLM ([#16]({{ site.repo }}/issues/16)) {:.corso}
