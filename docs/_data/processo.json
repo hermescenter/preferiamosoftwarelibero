@@ -2,7 +2,7 @@
  "formato": "psl.processo-chiarimento-gara/1",
  "versione": "0.2",
  "data": "2026-12-14",
- "stato_documento": "proposta (A-07): regole di sollecito, seguiti e segnalazioni da decidere con Fabio e i legali (#4). Decise da Fabio (D-14): solo PEC, niente piattaforme; controllo umano solo nella fase di avvio.",
+ "stato_documento": "proposta (A-07): regole di sollecito, seguiti e segnalazioni da decidere con Fabio e i legali (#4). Decise da Fabio (D-14): solo PEC, niente piattaforme, PEC anche quando il disciplinare la esclude (D-15); controllo umano solo nella fase di avvio.",
  "ticket": "#21",
  "nota": "Una sola fonte per la pagina processo.html, per la proposta in Accesso Civico Online (ACO#25) e per i campi del cruscotto (#19). Stati ed esiti seguono il modello a due assi di ACO (spec 03, WF-R01): «stato» dice dove si trova la richiesta, «esito» com'è finita. «aco» indica lo stato o l'esito di ACO uguale, oppure «nuovo» (da aggiungere in ACO per il tipo di richiesta «chiarimenti in gara»), oppure «prima di ACO» (vive solo in questo progetto).",
  "stati": [
@@ -735,12 +735,12 @@
     "P12",
     "P17"
    ],
-   "facciamo": "Le richieste partono solo per PEC all'indirizzo della stazione appaltante (bando, disciplinare o IndicePA), anche quando il bando dice di porre i quesiti dalla piattaforma. Non usiamo le piattaforme (D-14). Se l'ente risponde «solo dalla piattaforma», la richiesta si chiude come «canale non accessibile» e si misura (#22).",
+   "facciamo": "Le richieste partono solo per PEC all'indirizzo della stazione appaltante (bando, disciplinare o IndicePA), anche quando il disciplinare dice di porre i quesiti dalla piattaforma o esclude altri canali (D-14, D-15). Non usiamo le piattaforme. Se l'ente non risponde o risponde «solo dalla piattaforma», l'esito si misura (#22).",
    "base": "Digitalizzazione del ciclo di vita dei contratti e uso delle piattaforme di approvvigionamento nel d.lgs. 36/2023 [da verificare, articoli da individuare]. Dati: https://preferiamosoftwarelibero.it/piattaforme.html",
    "base_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2023-03-31;36",
    "rischi": "Nelle 99 gare di software con regole sui quesiti analizzate (#22) il disciplinare esclude la PEC o la ammette solo di riserva nel 66% dei casi, spesso con la frase «Non viene fornita risposta alle richieste presentate con modalità diverse da quelle sopra indicate» (45 gare). La PEC rischia di essere ignorata o dichiarata irricevibile.",
    "domanda": "Un quesito per PEC è valido o almeno ricevibile quando il disciplinare indica la piattaforma per i quesiti? L'ente è tenuto a rispondere, a girarlo sulla piattaforma o a indicare il canale corretto? Il quadro cambia se la PEC non è una richiesta di chiarimenti del concorrente ma una segnalazione della capofila?",
-   "alternative": "Inviare comunque, con una formula che chieda all'ente di pubblicare il chiarimento per tutti; oppure non inviare quando il disciplinare esclude la PEC (scarto con motivo).",
+   "alternative": "Non inviare quando il disciplinare esclude la PEC (scartata da Fabio con D-15); oppure inviare con una formula che chieda all'ente di pubblicare comunque il chiarimento per tutti.",
    "parere": {
     "stato": "da_esaminare",
     "data": null,

@@ -350,7 +350,7 @@ last_modified_at: {R['data']}
 
 <h2>Che cosa cambia per il processo</h2>
 <ul>
-<li>Le richieste partono per PEC (D-14). Dove la PEC è esclusa ({pct(no, n)}) l'esito atteso è «canale non accessibile»: il cruscotto lo misura e la gara può essere scartata prima dell'invio, se i legali lo consigliano (<a href="legale/processo.html#l-04">L-04</a>).</li>
+<li>Le richieste partono per PEC anche quando il disciplinare la esclude (D-14, D-15): dove la PEC è esclusa ({pct(no, n)}) l'esito atteso è «silenzio» o «canale non accessibile», e il cruscotto lo misura.</li>
 <li>Dove i documenti indicano la piattaforma ma non escludono la PEC ({pct(imp, n)}) la ricevibilità è il punto da chiarire con i legali.</li>
 <li>Dove i documenti non dicono nulla ({pct(nd, n)}) la PEC alla stazione appaltante è la via naturale.</li>
 </ul>
