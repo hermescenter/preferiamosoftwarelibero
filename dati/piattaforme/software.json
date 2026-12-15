@@ -1,0 +1,492 @@
+{
+ "generato": "2026-12-15",
+ "fonte": "PVL di ANAC, estratto 2026 di analisi-spesa-ict (bandi-2026-12-14.csv)",
+ "avvisi": 37607,
+ "avvisi_software": 1518,
+ "domini": 3931,
+ "domini_aperti": 1068,
+ "soglia_apertura": 5,
+ "top10_eproc": [
+  "PortaleAppalti",
+  "TuttoGare",
+  "Sintel",
+  "MEPA / Acquisti in rete",
+  "DigitalPA acquistitelematici",
+  "Aflink",
+  "Traspare",
+  "Jaggaer (ex BravoSolution)",
+  "SATER",
+  "START"
+ ],
+ "software": [
+  {
+   "software": "sito dell'ente (non riconosciuto)",
+   "produttore": null,
+   "tipo": "albo",
+   "istanze": 2218,
+   "avvisi": 9506,
+   "quota_avvisi": 25.3,
+   "avvisi_software": 362,
+   "enti": 2787,
+   "istanze_principali": [
+    "trasparenza-pa.net",
+    "marina.difesa.it",
+    "esercito.difesa.it",
+    "acquisti.stradeanas.it",
+    "comune.roma.it",
+    "carabinieri.it",
+    "sicopat2.provincia.tn.it",
+    "prefettura.interno.gov.it",
+    "webs.rete.toscana.it",
+    "giustizia.it"
+   ]
+  },
+  {
+   "software": "PortaleAppalti",
+   "produttore": "Maggioli",
+   "tipo": "eproc",
+   "istanze": 401,
+   "avvisi": 5140,
+   "quota_avvisi": 13.7,
+   "avvisi_software": 222,
+   "enti": 524,
+   "istanze_principali": [
+    "portaleappalti.mit.gov.it",
+    "bellizzi-appalti.maggiolicloud.it",
+    "appalti.provincia.foggia.it",
+    "piattaformaacquisti.rai.it",
+    "provinciacomo-appalti.maggiolicloud.it",
+    "provvibovalentia-appalti.maggiolicloud.it",
+    "gtmultie.regione.marche.it",
+    "albofornitori.amaroma.it",
+    "unife.ubuy.cineca.it",
+    "appalti.comune.cagliari.it"
+   ]
+  },
+  {
+   "software": "TuttoGare",
+   "produttore": "Studio Amica",
+   "tipo": "eproc",
+   "istanze": 441,
+   "avvisi": 4105,
+   "quota_avvisi": 10.9,
+   "avvisi_software": 90,
+   "enti": 1017,
+   "istanze_principali": [
+    "piattaforma.asmecomm.it",
+    "fcc.tuttogare.it",
+    "gare.provincia.fr.it",
+    "cucagenziaareanolana.tuttogare.it",
+    "appalti.regionesiciliana.lavoripubblici.sicilia.it",
+    "sua.provincia.crotone.it",
+    "paviaacque.tuttogare.it",
+    "cmdrc.tuttogare.it",
+    "cittametropolitanagenova.tuttogare.it",
+    "liberoconsorzioragusa.tuttogare.it"
+   ]
+  },
+  {
+   "software": "Sintel",
+   "produttore": "ARIA (Regione Lombardia)",
+   "tipo": "eproc",
+   "istanze": 26,
+   "avvisi": 2691,
+   "quota_avvisi": 7.2,
+   "avvisi_software": 240,
+   "enti": 344,
+   "istanze_principali": [
+    "sintel.regione.lombardia.it",
+    "ariaspa.it",
+    "arca.regione.lombardia.it",
+    "cittametropolitana.torino.it",
+    "comune.sestosangiovanni.mi.it",
+    "aler-bg-lc-so.it",
+    "trasparenza.comune.cremona.it",
+    "bandi.arpa.piemonte.it",
+    "cittadellasalute.to.it",
+    "provincia.mantova.it"
+   ]
+  },
+  {
+   "software": "MEPA / Acquisti in rete",
+   "produttore": "Consip",
+   "tipo": "eproc",
+   "istanze": 9,
+   "avvisi": 2633,
+   "quota_avvisi": 7.0,
+   "avvisi_software": 132,
+   "enti": 822,
+   "istanze_principali": [
+    "acquistinretepa.it",
+    "bandi-altoadige.it",
+    "ausschreibungen-suedtirol.it",
+    "consip.it",
+    "bit.ly",
+    "acquistinretepa",
+    "acquistinretepa.com",
+    "acquistinretepa.ir",
+    "wwwacquistinretepa.it"
+   ]
+  },
+  {
+   "software": "DigitalPA acquistitelematici",
+   "produttore": "DigitalPA",
+   "tipo": "eproc",
+   "istanze": 309,
+   "avvisi": 2186,
+   "quota_avvisi": 5.8,
+   "avvisi_software": 85,
+   "enti": 371,
+   "istanze_principali": [
+    "sua-mbcmm.acquistitelematici.it",
+    "tirrenoecosviluppo.acquistitelematici.it",
+    "associazioneconsortile.acquistitelematici.it",
+    "acquisti.retiambiente.it",
+    "venezia.acquistitelematici.it",
+    "autobrennero.acquistitelematici.it",
+    "amga.acquistitelematici.it",
+    "asianapoli.albofornitori.net",
+    "cucnocerainferioreangri.acquistitelematici.it",
+    "provincia-va.acquistitelematici.it"
+   ]
+  },
+  {
+   "software": "Aflink",
+   "produttore": null,
+   "tipo": "eproc",
+   "istanze": 16,
+   "avvisi": 2049,
+   "quota_avvisi": 5.4,
+   "avvisi_software": 48,
+   "enti": 433,
+   "istanze_principali": [
+    "sardegnacat.regione.sardegna.it",
+    "portale.soresa.it",
+    "place-vda.aflink.it",
+    "giada.areacom.eu",
+    "siaps.soresa.it",
+    "portalegare.cittametropolitanaroma.it",
+    "procurement.sportesalute.eu",
+    "aura.puntozeroscarl.it",
+    "pgt.regione.campania.it",
+    "amagportalegare.aflink.it"
+   ]
+  },
+  {
+   "software": "Traspare",
+   "produttore": null,
+   "tipo": "eproc",
+   "istanze": 344,
+   "avvisi": 1873,
+   "quota_avvisi": 5.0,
+   "avvisi_software": 43,
+   "enti": 427,
+   "istanze_principali": [
+    "montedoro.traspare.com",
+    "arcapugliacentrale.traspare.com",
+    "suamontidauni.traspare.com",
+    "suaprovinciaavellino.traspare.com",
+    "ice.traspare.com",
+    "maeci.traspare.com",
+    "cucdellagodiocchito.traspare.com",
+    "suaprovinciacosenza.traspare.com",
+    "cucdeltavoliere.traspare.com",
+    "comunitamontagnacarnia.traspare.com"
+   ]
+  },
+  {
+   "software": "Jaggaer (ex BravoSolution)",
+   "produttore": "Jaggaer",
+   "tipo": "eproc",
+   "istanze": 48,
+   "avvisi": 1453,
+   "quota_avvisi": 3.9,
+   "avvisi_software": 121,
+   "enti": 127,
+   "istanze_principali": [
+    "procurement-gruppoacea.app.jaggaer.com",
+    "eprocurement.gruppofs.it",
+    "supplier.snam.it",
+    "ingate.invitalia.it",
+    "acquistionlinerfi.it",
+    "viveracquaprocurement.tlk.app.jaggaer.com",
+    "portalefornitoriprocurement.gruppohera.it",
+    "autostrade.bravosolution.com",
+    "portaleacquisti.cdp.it",
+    "acquisti.gruppocap.it"
+   ]
+  },
+  {
+   "software": "SATER",
+   "produttore": "Intercent-ER (Regione Emilia-Romagna)",
+   "tipo": "eproc",
+   "istanze": 1,
+   "avvisi": 1156,
+   "quota_avvisi": 3.1,
+   "avvisi_software": 15,
+   "enti": 357,
+   "istanze_principali": [
+    "intercenter.regione.emilia-romagna.it"
+   ]
+  },
+  {
+   "software": "START",
+   "produttore": "Regione Toscana",
+   "tipo": "eproc",
+   "istanze": 4,
+   "avvisi": 970,
+   "quota_avvisi": 2.6,
+   "avvisi_software": 28,
+   "enti": 149,
+   "istanze_principali": [
+    "start.toscana.it",
+    "sanita.start.toscana.it",
+    "empolesevaldelsa.trasparenza-valutazione-merito.it",
+    "start.toscana.it."
+   ]
+  },
+  {
+   "software": "Albofornitori.it",
+   "produttore": null,
+   "tipo": "eproc",
+   "istanze": 12,
+   "avvisi": 964,
+   "quota_avvisi": 2.6,
+   "avvisi_software": 31,
+   "enti": 146,
+   "istanze_principali": [
+    "app.albofornitori.it",
+    "comune.montepaone.cz.it",
+    "nucleco.pro-q.it",
+    "comune.sezze.lt.it",
+    "albofornitori.gruppoacinque.it",
+    "direzionemuseistataliroma.pro-q.it",
+    "trasparenza.comune.comiso.rg.it",
+    "sogemi.albofornitori.net",
+    "fer.albofornitori.net",
+    "eav.albofornitori.it"
+   ]
+  },
+  {
+   "software": "STELLA",
+   "produttore": "Regione Lazio",
+   "tipo": "eproc",
+   "istanze": 1,
+   "avvisi": 493,
+   "quota_avvisi": 1.3,
+   "avvisi_software": 21,
+   "enti": 35,
+   "istanze_principali": [
+    "centraleacquisti.regione.lazio.it"
+   ]
+  },
+  {
+   "software": "EmPULIA",
+   "produttore": "InnovaPuglia",
+   "tipo": "eproc",
+   "istanze": 1,
+   "avvisi": 466,
+   "quota_avvisi": 1.2,
+   "avvisi_software": 10,
+   "enti": 44,
+   "istanze_principali": [
+    "empulia.it"
+   ]
+  },
+  {
+   "software": "Banca dati ANAC",
+   "produttore": "ANAC",
+   "tipo": "altro",
+   "istanze": 21,
+   "avvisi": 387,
+   "quota_avvisi": 1.0,
+   "avvisi_software": 7,
+   "enti": 67,
+   "istanze_principali": [
+    "dati.anticorruzione.it",
+    "provincia.pistoia.it",
+    "asufc.sanita.fvg.it",
+    "provincia.treviso.it",
+    "aler.mi.it",
+    "sso.anticorruzione.it",
+    "anticorruzione.it",
+    "docsuite.izsto.it",
+    "trasparenza.tinnvision.cloud",
+    "comune.pisa.it"
+   ]
+  },
+  {
+   "software": "eAppalti FVG",
+   "produttore": "Insiel",
+   "tipo": "eproc",
+   "istanze": 9,
+   "avvisi": 378,
+   "quota_avvisi": 1.0,
+   "avvisi_software": 25,
+   "enti": 46,
+   "istanze_principali": [
+    "eappalti.regione.fvg.it",
+    "eappalti-bandigara.regione.fvg.it",
+    "trasparenza.insiel.it",
+    "udine.edrfvg.it",
+    "gareappalti.web.uniroma1.it",
+    "alervarese.sharepoint.com",
+    "eappalti-bandigara. regione.fvg.it",
+    "eappaltibandigara. regione.fvg.it",
+    "eappalti-bandidigara.regione.fvg.it"
+   ]
+  },
+  {
+   "software": "Halley (albo e trasparenza)",
+   "produttore": "Halley Informatica",
+   "tipo": "albo",
+   "istanze": 37,
+   "avvisi": 356,
+   "quota_avvisi": 0.9,
+   "avvisi_software": 8,
+   "enti": 153,
+   "istanze_principali": [
+    "halleyweb.com",
+    "comune.carugate.mi.it",
+    "comune.varese.it",
+    "sac4.halleysac.it",
+    "halleysac.it",
+    "como.halleyegov.it",
+    "comune.iseo.bs.it",
+    "comune.san-costanzo.pu.it",
+    "comune.castellettodorba.al.it",
+    "comune.casalnuovo.na.it"
+   ]
+  },
+  {
+   "software": "altra piattaforma (non riconosciuta)",
+   "produttore": null,
+   "tipo": "eproc",
+   "istanze": 21,
+   "avvisi": 333,
+   "quota_avvisi": 0.9,
+   "avvisi_software": 15,
+   "enti": 91,
+   "istanze_principali": [
+    "contrattipubblici.provincia.tn.it",
+    "mm.pro-q.it",
+    "servizipubblicaamministrazione.it",
+    "cri.it",
+    "stradeanas.it",
+    "unina.it",
+    "uslumbria2.it",
+    "comune.trentoladucenta.ce.it",
+    "sua.provincia.rovigo.it",
+    "concorsiawn.it"
+   ]
+  },
+  {
+   "software": "senza link",
+   "produttore": null,
+   "tipo": "altro",
+   "istanze": 1,
+   "avvisi": 325,
+   "quota_avvisi": 0.9,
+   "avvisi_software": 14,
+   "enti": 140,
+   "istanze_principali": [
+    "(senza link)"
+   ]
+  },
+  {
+   "software": "Urbi (albo e trasparenza)",
+   "produttore": "PA Digitale",
+   "tipo": "albo",
+   "istanze": 3,
+   "avvisi": 78,
+   "quota_avvisi": 0.2,
+   "avvisi_software": 0,
+   "enti": 37,
+   "istanze_principali": [
+    "cloud.urbi.it",
+    "comune.legnano.mi.it",
+    "asp.urbi.it"
+   ]
+  },
+  {
+   "software": "Madisoft Nuvola (scuole)",
+   "produttore": "Madisoft",
+   "tipo": "albo",
+   "istanze": 2,
+   "avvisi": 55,
+   "quota_avvisi": 0.1,
+   "avvisi_software": 0,
+   "enti": 34,
+   "istanze_principali": [
+    "nuvola.madisoft.it",
+    "isgangale.edu.it"
+   ]
+  },
+  {
+   "software": "SardegnaCAT",
+   "produttore": "Regione Sardegna",
+   "tipo": "eproc",
+   "istanze": 1,
+   "avvisi": 4,
+   "quota_avvisi": 0.0,
+   "avvisi_software": 0,
+   "enti": 3,
+   "istanze_principali": [
+    "sardegnacat.it"
+   ]
+  },
+  {
+   "software": "Garetelematiche.info",
+   "produttore": null,
+   "tipo": "eproc",
+   "istanze": 2,
+   "avvisi": 2,
+   "quota_avvisi": 0.0,
+   "avvisi_software": 1,
+   "enti": 2,
+   "istanze_principali": [
+    "epnalm.garetelematiche.info",
+    "foncoop.garetelematiche.info"
+   ]
+  },
+  {
+   "software": "Net4market",
+   "produttore": "Net4market-CSAmed",
+   "tipo": "eproc",
+   "istanze": 1,
+   "avvisi": 2,
+   "quota_avvisi": 0.0,
+   "avvisi_software": 0,
+   "enti": 1,
+   "istanze_principali": [
+    "net4market.com"
+   ]
+  },
+  {
+   "software": "i-Faber",
+   "produttore": null,
+   "tipo": "eproc",
+   "istanze": 1,
+   "avvisi": 1,
+   "quota_avvisi": 0.0,
+   "avvisi_software": 0,
+   "enti": 1,
+   "istanze_principali": [
+    "gare.i-faber.com"
+   ]
+  },
+  {
+   "software": "Appalti&Contratti e-procurement",
+   "produttore": "Maggioli",
+   "tipo": "eproc",
+   "istanze": 1,
+   "avvisi": 1,
+   "quota_avvisi": 0.0,
+   "avvisi_software": 0,
+   "enti": 1,
+   "istanze_principali": [
+    "intracloud.cittametropolitana.mi.it"
+   ]
+  }
+ ]
+}
