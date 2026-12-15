@@ -79,6 +79,42 @@ def copertina(w, h, scala_logo=None):
     return svg(w, h, "\n".join(corpo))
 
 
+GANCIO = ("Nelle gare pubbliche", "chiediamo di poter offrire", "software libero.")
+SOTTO = ("Richieste di chiarimento agli enti, gara per gara:", "equivalenti liberi e riuso, come vuole l'art. 68 del CAD.")
+ALT = "Preferiamo Software Libero: nelle gare pubbliche chiediamo di poter offrire software libero"
+
+
+def anteprima(w, h):
+    """Anteprima social (#25): messaggio grande a sinistra, simbolo grande a destra, dominio in basso.
+    Disegnata su 1200x630 e scalata (anche per GitHub, 1280x640)."""
+    k = min(w / 1200, h / 630)
+    ox, oy = (w - 1200 * k) / 2, (h - 630 * k) / 2
+    codice = "".join(  # trama di segni di codice, appena visibile
+        f'<text x="{x}" y="{y}" font-family="DejaVu Sans Mono, monospace" font-size="22" fill="#fff" opacity=".05">'
+        f'{t}</text>' for x, y, t in ((690, 70, "&lt;/&gt;"), (1010, 120, "{ }"), (760, 560, "( )"), (1080, 520, "&lt;/&gt;"),
+                                      (1120, 300, ";"), (880, 40, "[ ]"), (960, 600, "//")))
+    righe = []
+    y = 205
+    for i, r in enumerate(GANCIO):
+        col = "#8FE3BE" if i == len(GANCIO) - 1 else "#fff"
+        righe.append(testo(72, y, r, 64, col, 700))
+        y += 76
+    corpo = f"""<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{BLU}"/><stop offset=".62" stop-color="{BLU_SCURO}"/><stop offset="1" stop-color="{NOTTE}"/></linearGradient>
+<radialGradient id="luce" cx=".82" cy=".42" r=".45"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="{w}" height="{h}" fill="url(#g)"/><rect width="{w}" height="{h}" fill="url(#luce)"/>
+<g transform="translate({ox:.1f},{oy:.1f}) scale({k:.4f})">
+{codice}
+<g transform="translate(760,150) rotate(-6 160 150) scale(6.2)">{simbolo("#fff", VERDE, BLU_SCURO)}</g>
+{marchio(72, 64, 0.72, "#fff", BLU)}
+{testo(132, 91, NOME.upper(), 21, "#fff", 700).replace('<text ', '<text letter-spacing="3" ')}
+{''.join(righe)}
+{testo(72, 452, SOTTO[0], 23, AZZURRO, 400)}{testo(72, 484, SOTTO[1], 23, AZZURRO, 400)}
+<rect x="72" y="526" width="{18 + 12.6 * len(SITO):.0f}" height="48" rx="24" fill="#fff"/>
+{testo(72 + (18 + 12.6 * len(SITO)) / 2, 558, SITO, 24, BLU_SCURO, 700, "middle")}
+</g>"""
+    return svg(w, h, corpo, label=ALT)
+
+
 def avatar(bot=False):
     """Avatar quadrato 640: il simbolo sta nel cerchio di ritaglio di Telegram."""
     k = 1.0 if bot else 1.08  # il simbolo (bbox 50x44 su 64) resta dentro il cerchio di Telegram
@@ -112,7 +148,7 @@ def main():
     scrivi("avatar-bot.svg", avatar(True))
     for nome, w, h in COPERTINE:
         scala = {"copertina-youtube": 4.2, "copertina-linkedin": 2.2, "telegram-bot-descrizione": 1.55}.get(nome)
-        scrivi(f"{nome}.svg", copertina(w, h, scala))
+        scrivi(f"{nome}.svg", anteprima(w, h) if nome in ("anteprima-social", "anteprima-github") else copertina(w, h, scala))
 
     # PNG con Titillium Web dalla copia locale
     PNG.mkdir(exist_ok=True)

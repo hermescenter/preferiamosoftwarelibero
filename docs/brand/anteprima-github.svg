@@ -1,11 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Preferiamo Software Libero">
-<rect width="1280" height="640" fill="#007A52"/>
-<rect y="570" width="1280" height="70" fill="#005C3D"/>
-<g transform="translate(91.87096774193549,227.09677419354838) scale(2.903225806451613)"><rect width="64" height="64" rx="14" fill="#fff"/><path d="M12 13h36a4 4 0 0 1 4 4v23a4 4 0 0 1-4 4H29l-10 8.5V44h-7a4 4 0 0 1-4-4V17a4 4 0 0 1 4-4z" fill="#007A52"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Preferiamo Software Libero: nelle gare pubbliche chiediamo di poter offrire software libero">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#007A52"/><stop offset=".62" stop-color="#005C3D"/><stop offset="1" stop-color="#17324D"/></linearGradient>
+<radialGradient id="luce" cx=".82" cy=".42" r=".45"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="1280" height="640" fill="url(#g)"/><rect width="1280" height="640" fill="url(#luce)"/>
+<g transform="translate(30.5,0.0) scale(1.0159)">
+<text x="690" y="70" font-family="DejaVu Sans Mono, monospace" font-size="22" fill="#fff" opacity=".05">&lt;/&gt;</text><text x="1010" y="120" font-family="DejaVu Sans Mono, monospace" font-size="22" fill="#fff" opacity=".05">{ }</text><text x="760" y="560" font-family="DejaVu Sans Mono, monospace" font-size="22" fill="#fff" opacity=".05">( )</text><text x="1080" y="520" font-family="DejaVu Sans Mono, monospace" font-size="22" fill="#fff" opacity=".05">&lt;/&gt;</text><text x="1120" y="300" font-family="DejaVu Sans Mono, monospace" font-size="22" fill="#fff" opacity=".05">;</text><text x="880" y="40" font-family="DejaVu Sans Mono, monospace" font-size="22" fill="#fff" opacity=".05">[ ]</text><text x="960" y="600" font-family="DejaVu Sans Mono, monospace" font-size="22" fill="#fff" opacity=".05">//</text>
+<g transform="translate(760,150) rotate(-6 160 150) scale(6.2)"><path d="M12 13h36a4 4 0 0 1 4 4v23a4 4 0 0 1-4 4H29l-10 8.5V44h-7a4 4 0 0 1-4-4V17a4 4 0 0 1 4-4z" fill="#fff"/>
+<g fill="none" stroke="#005C3D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 22.5l-6 6 6 6M39 22.5l6 6-6 6M33 19.5l-6 18"/></g>
+<circle cx="50" cy="15" r="8.5" fill="#0066CC" stroke="#005C3D" stroke-width="2.2"/>
+<path d="M45.8 15.2l2.8 2.8 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(72,64) scale(0.72)"><rect width="64" height="64" rx="14" fill="#fff"/><path d="M12 13h36a4 4 0 0 1 4 4v23a4 4 0 0 1-4 4H29l-10 8.5V44h-7a4 4 0 0 1-4-4V17a4 4 0 0 1 4-4z" fill="#007A52"/>
 <g fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 22.5l-6 6 6 6M39 22.5l6 6-6 6M33 19.5l-6 18"/></g>
 <circle cx="50" cy="15" r="8.5" fill="#0066CC" stroke="#fff" stroke-width="2.2"/>
 <path d="M45.8 15.2l2.8 2.8 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
-<text x="379.8709677419355" y="316.2838709677419" font-family="Titillium Web, DejaVu Sans, sans-serif" font-size="55.74193548387097" font-weight="700" fill="#fff" text-anchor="start">Preferiamo Software Libero</text>
-<text x="379.8709677419355" y="375.741935483871" font-family="Titillium Web, DejaVu Sans, sans-serif" font-size="24.15483870967742" font-weight="400" fill="#E3F4EC" text-anchor="start">Software libero e riuso negli acquisti delle PA (art. 68 CAD)</text>
-<text x="640.0" y="617.6" font-family="Titillium Web, DejaVu Sans, sans-serif" font-size="28.799999999999997" font-weight="600" fill="#fff" text-anchor="middle">preferiamosoftwarelibero.it</text>
+<text letter-spacing="3" x="132" y="91" font-family="Titillium Web, DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="#fff" text-anchor="start">PREFERIAMO SOFTWARE LIBERO</text>
+<text x="72" y="205" font-family="Titillium Web, DejaVu Sans, sans-serif" font-size="64" font-weight="700" fill="#fff" text-anchor="start">Nelle gare pubbliche</text><text x="72" y="281" font-family="Titillium Web, DejaVu Sans, sans-serif" font-size="64" font-weight="700" fill="#fff" text-anchor="start">chiediamo di poter offrire</text><text x="72" y="357" font-family="Titillium Web, DejaVu Sans, sans-serif" font-size="64" font-weight="700" fill="#8FE3BE" text-anchor="start">software libero.</text>
+<text x="72" y="452" font-family="Titillium Web, DejaVu Sans, sans-serif" font-size="23" font-weight="400" fill="#E3F4EC" text-anchor="start">Richieste di chiarimento agli enti, gara per gara:</text><text x="72" y="484" font-family="Titillium Web, DejaVu Sans, sans-serif" font-size="23" font-weight="400" fill="#E3F4EC" text-anchor="start">equivalenti liberi e riuso, come vuole l'art. 68 del CAD.</text>
+<rect x="72" y="526" width="358" height="48" rx="24" fill="#fff"/>
+<text x="251.1" y="558" font-family="Titillium Web, DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#005C3D" text-anchor="middle">preferiamosoftwarelibero.it</text>
+</g>
 </svg>
