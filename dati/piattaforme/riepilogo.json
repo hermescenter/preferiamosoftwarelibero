@@ -1,5 +1,5 @@
 {
- "data": "2026-12-14",
+ "data": "2026-12-15",
  "insiemi": {
   "aperte": {
    "gare": 100,
@@ -86,7 +86,7 @@
   {
    "piattaforma": "PortaleAppalti (Maggioli)",
    "gare": 29,
-   "enti": 15,
+   "enti": 16,
    "si": 1,
    "non_determinabile": 1,
    "improbabile": 3,
@@ -158,7 +158,7 @@
   {
    "piattaforma": "DigitalPA acquistitelematici",
    "gare": 2,
-   "enti": 1,
+   "enti": 2,
    "si": 0,
    "non_determinabile": 0,
    "improbabile": 0,
@@ -235,10 +235,11 @@
   "Insiel / eAppalti FVG": 2
  },
  "giudizio_per_tipologia": {
+  "?": {},
   "BANDI": {
-   "no": 59,
+   "no": 57,
    "improbabile": 11,
-   "non_determinabile": 7,
+   "non_determinabile": 6,
    "si": 2
   },
   "INDAGINI_DI_MERCATO_PARI_O_SOPRA_SOGLIA": {
@@ -246,7 +247,7 @@
    "improbabile": 1
   },
   "INDAGINI_DI_MERCATO_SOTTO_SOGLIA": {
-   "no": 6,
+   "no": 5,
    "improbabile": 2,
    "non_determinabile": 2,
    "si": 1
