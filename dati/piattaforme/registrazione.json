@@ -23,7 +23,7 @@
    "ostacoli_automazione": {
     "captcha": "Friendly Captcha (proof-of-work) su tutto il sito (form allowCaptcha.action, sitekey FCMV995O03V7RIMQ). Lo script gestisce uno stato «HEADLESS_ERROR». A un client senza JavaScript le schede gara arrivano vuote.",
     "autenticazione_forte": "SPID/CIE obbligatori per gli italiani dal 01/07/2026. Il livello SPID richiesto non è indicato nel manuale.",
-    "condizioni_uso": "Regole di utilizzo, art. 5 c. 6: «costituisce utilizzo improprio dell'Account il ricorso a sistemi automatici di interrogazione dei dati pubblicati tali da determinare un decremento dell'operatività del Sistema» (pena sospensione o revoca). robots.txt (MIT): Disallow / per tutti, salvo alcuni bot ammessi sugli elenchi.",
+    "condizioni_uso": "Regole di utilizzo, art. 7 c. 6: «costituisce utilizzo improprio dell'Account il ricorso a sistemi automatici di interrogazione dei dati pubblicati tali da determinare un decremento dell'operatività del Sistema» (pena sospensione o revoca). robots.txt (MIT): Disallow / per tutti, salvo alcuni bot ammessi sugli elenchi.",
     "api": "Nessuna API pubblica per gli operatori economici trovata."
    },
    "complessita_registrazione": 4,
@@ -49,7 +49,7 @@
     },
     {
      "url": "https://portaleappalti.mit.gov.it/PortaleAppalti/resources/cms/documents/Regole_utilizzo_piattaforma_telematica.pdf",
-     "cosa": "Art. 5 c. 6 clausola sui sistemi automatici; art. 10 comunicazioni e chiarimenti via Area Comunicazioni"
+     "cosa": "Art. 7 c. 6 clausola sui sistemi automatici; art. 10 comunicazioni e chiarimenti via Area Comunicazioni"
     },
     {
      "url": "https://portaleappalti.mit.gov.it/PortaleAppalti/resources/cms/documents/Presentazione_Offerte_Telematiche.pdf",

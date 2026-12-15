@@ -84,11 +84,11 @@ last_modified_at: {dt.date.today().isoformat()}
  <div class="vc-tile"><b>{num(100 * q(dure) / tot, 0)}%</b><span>su software dove è difficile o impraticabile ({e(nomi(dure))})</span></div>
 </div>
 <ul>
-<li><strong>SPID o CIE stanno diventando obbligatori.</strong> PortaleAppalti (dal 1/7/2026) e DigitalPA (da fine luglio 2026) accettano gli operatori italiani solo con SPID o CIE; MEPA dal 2024. La spinta viene dalle Regole tecniche AgID sulle piattaforme di approvvigionamento digitale, versione 2.0 (<a href="https://www.agid.gov.it/sites/agid/files/2026-01/Regole_tecniche_PAD_vers2.pdf">AgID</a>) [da verificare la clausola]. Con SPID o CIE a ogni accesso un invio del tutto automatico non è possibile: al massimo una persona entra e il browser compila il quesito.</li>
+<li><strong>SPID o CIE stanno diventando obbligatori.</strong> PortaleAppalti (dal 1/7/2026) e DigitalPA (da fine luglio 2026) accettano gli operatori italiani solo con SPID o CIE; MEPA dal 2024. Le Regole tecniche AgID sulle piattaforme di approvvigionamento digitale, versione 2.0, chiedono che la piattaforma <em>consenta</em> l'accesso con SPID e CIE (requisito 3.3.1.1-1) e ammettono anche altri meccanismi (3.3.1.1-2) (<a href="https://www.agid.gov.it/sites/agid/files/2026-01/Regole_tecniche_PAD_vers2.pdf">AgID</a>, <a href="https://www.agid.gov.it/sites/agid/files/2026-01/Allegato_2_Regole_PAD_Checklist.pdf">Allegato 2</a>): l'accesso <em>solo</em> con SPID o CIE è una scelta del gestore. Con SPID o CIE a ogni accesso un invio del tutto automatico non è possibile: al massimo una persona entra e il browser compila il quesito.</li>
 <li><strong>Una registrazione per ogni ente.</strong> PortaleAppalti (401 istanze), Traspare (344), DigitalPA (309), Jaggaer (48) e Aflink (16) chiedono una registrazione per istanza. TuttoGare (441 istanze) ha invece un account unico; Sintel, SATER, START e MEPA sono piattaforme uniche.</li>
 <li><strong>Un'associazione può registrarsi?</strong> Lo dicono esplicitamente solo SATER e Aflink («Onlus, Associazione» senza partita IVA). TuttoGare offre solo «Impresa» o «Professionista». Per le altre non è detto: è una domanda per i legali e per i gestori.</li>
 <li><strong>Leggere le risposte è facile.</strong> Quasi tutte le piattaforme pubblicano i chiarimenti di interesse generale nella scheda pubblica della gara (Aflink anche con un feed RSS): il controllo automatico delle risposte non richiede account (#11).</li>
-<li><strong>Condizioni d'uso.</strong> Nessuna vieta i robot in modo esplicito nelle versioni attuali, tranne PortaleAppalti («sistemi automatici di interrogazione dei dati», art. 5 c. 6) e, in passato, MEPA. Tutte imputano ogni azione all'operatore e sanzionano l'uso improprio o il sovraccarico. Nessuna offre API agli operatori economici.</li>
+<li><strong>Condizioni d'uso.</strong> Nessuna vieta i robot in modo esplicito nelle versioni attuali, tranne PortaleAppalti («sistemi automatici di interrogazione dei dati», art. 7 c. 6) e, in passato, MEPA. Tutte imputano ogni azione all'operatore e sanzionano l'uso improprio o il sovraccarico. Nessuna offre API agli operatori economici.</li>
 </ul>
 
 <h2>I 10 software più usati</h2>
@@ -105,6 +105,7 @@ last_modified_at: {dt.date.today().isoformat()}
 <li><strong>Difficile o impraticabile</strong> ({e(nomi(dure))}, {num(100 * q(dure) / tot, 0)}%): SPID o CIE con secondo fattore a ogni accesso, captcha che riconosce i browser automatici, divieti espliciti.</li>
 <li><strong>Per tutte</strong>: lettura automatica delle risposte pubblicate nella scheda della gara, senza account.</li>
 </ul>
+<p>Requisiti giuridici, tecnici e operativi e passi uno per uno, con che cosa resta a una persona: <a href="requisiti-piattaforme.html">Requisiti delle piattaforme</a> (#24).</p>
 <p>Prima di qualunque registrazione o prototipo servono il parere dei legali (L-15) e una decisione di Fabio (A-09). Le schede vanno ricontrollate prima dell'uso: manuali e regole cambiano spesso (alcuni punti sono segnati [da verificare]).</p>
 
 <h2>Tutti i software della base dati</h2>
