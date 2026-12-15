@@ -295,7 +295,170 @@
     "avvisi_software": 222,
     "enti": 524
    },
-   "fattibilita_automazione": 4
+   "fattibilita_automazione": 4,
+   "scenario_assoli": {
+    "terzo_ammesso": "si",
+    "terzo_spiegazione": "La piattaforma prevede «utenti delegati all'accesso», cioè «ulteriori soggetti autorizzati ad operare per conto dell'Operatore Economico», aggiunti dal «Soggetto delegato principale» da «Area personale → Profilo → Gestisci utenti per l'operatore economico» con Cognome e Nome, Codice Fiscale ed email; permessi «Sola lettura», «Compilazione», «Compilazione ed invio» (manuale Modalità tecniche v10.0, par. 2.4.1.1). L'utente è sempre una persona fisica identificata con SPID/CIE/CNS/eIDAS e codice fiscale: l'associazione come persona giuridica non può essere utente; può esserlo una persona di ASSOLI. Il manuale non chiede che il delegato sia dipendente o socio dell'impresa: «non_detto» se possa essere di un'altra organizzazione. Il manuale parla anche di «collaboratore» e di delegato principale che «cessi la collaborazione», termini neutri. Le Regole v6.0 però dicono che la persona fisica opera «in nome e per conto del proprio Operatore Economico di appartenenza» (art. 5 c. 1) e che l'operatore agisce tramite un «Legale Rappresentante dotato dei necessari poteri» (art. 6): non si parla di procuratori esterni né di intermediari. La parola «procuratori» compare solo tra i soggetti che devono avere la firma digitale (manuale, par. 2.1).",
+    "procura": "non_detto. Nessun documento pubblico della piattaforma chiede di caricare una procura per gli utenti delegati: il delegato principale li aggiunge con nome, codice fiscale, email e permesso, e la piattaforma non verifica un atto. Le Regole (art. 6 c. 2) chiedono che i poteri del Legale Rappresentante «risultino dal Registro delle Imprese o comprovati da idonea documentazione», senza dire dove caricarla. Ogni atto fatto con l'Account è «imputato direttamente ed esclusivamente all'Operatore Economico» (art. 6 c. 1) e l'Account vale come firma elettronica (art. 7 c. 10). Forma della procura (generale o speciale, notarile o scrittura privata con firma digitale), chi la firma, durata e rinnovo: non_detto, sono domande per i legali. La procura resterebbe quindi un atto privato tra impresa e ASSOLI, fuori dalla piattaforma.",
+    "multi_impresa": "si",
+    "multi_impresa_spiegazione": "Il manuale dice che il soggetto fisico «potrà registrarsi per più Operatori economici» e che nell'Area personale compare il riquadro «I tuoi operatori economici»; dopo l'accesso l'utente vede «l'Operatore Economico per conto del quale sta operando» (manuale par. 2.4 e cap. 3). Una persona può quindi essere collegata a più imprese, come delegato principale (se registra lei l'impresa) o come utente aggiunto. Come si passa da un'impresa all'altra durante la sessione: non_detto (il manuale non descrive il comando). Ogni ente ha il proprio PortaleAppalti (es. gare.comune.matera.it, portaleappalti.mit.gov.it, appalti.provincia.foggia.it): la registrazione e la delega vanno quindi ripetute su ogni portale, per ogni impresa [da verificare se alcuni portali condividono l'anagrafica].",
+    "mittente_quesito": "Il quesito si invia da «Comunicazioni riservate al concorrente → Invia una nuova comunicazione» nella scheda della gara: oggetto, testo, allegati facoltativi; ricevuta con data, ora e, se previsto, protocollo; notifica all'Operatore economico via email/PEC (guida Presentazione offerte, cap. 3). Mittente formale: l'Operatore economico (art. 6 c. 1 Regole: atti imputati all'operatore). Se l'ente veda anche il nome della persona che ha inviato: non_detto. ASSOLI come tale non compare, salvo che lo si scriva nel testo. La risposta generale è pubblicata come FAQ anonima per tutti in «Comunicazioni della stazione appaltante» (guida cap. 4; disciplinare Matera).",
+    "passi": [
+     {
+      "passo": "L'impresa conferisce la procura (o il mandato) ad ASSOLI e indica la persona fisica di ASSOLI che opererà",
+      "chi": "impresa",
+      "tipo": "umano",
+      "frequenza": "per_impresa",
+      "come_ridurre": "Modello unico di procura preparato dai legali, firmato digitalmente una volta per tutte le gare e tutti gli enti"
+     },
+     {
+      "passo": "L'impresa (suo legale rappresentante) entra con SPID/CIE/CNS nel portale dell'ente e registra l'operatore economico, diventando delegato principale (se non è già registrata)",
+      "chi": "impresa",
+      "tipo": "umano",
+      "frequenza": "per_ente",
+      "come_ridurre": "Usare il file M-XML o DGUE XML per precompilare l'anagrafica; ASSOLI prepara il file per l'impresa"
+     },
+     {
+      "passo": "Il delegato principale aggiunge la persona di ASSOLI in «Gestisci utenti per l'operatore economico» (nome, codice fiscale, email, permesso «Compilazione ed invio»)",
+      "chi": "impresa",
+      "tipo": "umano",
+      "frequenza": "per_ente",
+      "come_ridurre": "Istruzioni passo passo e dati già pronti; si fa una volta per portale"
+     },
+     {
+      "passo": "In alternativa: la persona di ASSOLI registra lei stessa l'impresa e ne diventa delegato principale (manuale cap. 3)",
+      "chi": "assoli",
+      "tipo": "semi",
+      "frequenza": "per_ente",
+      "come_ridurre": "Toglie lavoro all'impresa, ma va chiarito con i legali se è ammesso: le Regole chiedono che chi registra abbia i poteri del Legale Rappresentante (art. 6) e dichiari la veridicità dei dati (art. 9)"
+     },
+     {
+      "passo": "Attivazione dell'utenza tramite link nella email/PEC (se la registrazione è nuova)",
+      "chi": "impresa",
+      "tipo": "semi",
+      "frequenza": "per_ente",
+      "come_ridurre": "Se la PEC indicata è quella dell'impresa, l'impresa deve inoltrare o cliccare il link"
+     },
+     {
+      "passo": "La persona di ASSOLI entra con il proprio SPID/CIE (login umano, nessuna credenziale condivisa)",
+      "chi": "assoli",
+      "tipo": "umano",
+      "frequenza": "per_sessione",
+      "come_ridurre": "Una sessione per più quesiti, se il cambio di impresa in sessione è possibile [da verificare]"
+     },
+     {
+      "passo": "Scelta dell'impresa per cui operare nel riquadro «I tuoi operatori economici»",
+      "chi": "assoli",
+      "tipo": "semi",
+      "frequenza": "per_impresa",
+      "come_ridurre": null
+     },
+     {
+      "passo": "Apertura della gara, «Comunicazioni riservate al concorrente → Invia una nuova comunicazione», oggetto, testo, eventuali allegati, riepilogo, invio",
+      "chi": "assoli",
+      "tipo": "automatizzabile",
+      "frequenza": "per_quesito",
+      "come_ridurre": "Browser automatico dopo il login umano, lento, una sola scheda (Regole par. 2.1); clausola sui sistemi automatici ambigua (art. 7 c. 6)"
+     },
+     {
+      "passo": "Salvataggio della ricevuta (data, ora, protocollo) e della notifica email/PEC che arriva all'impresa",
+      "chi": "assoli",
+      "tipo": "automatizzabile",
+      "frequenza": "per_quesito",
+      "come_ridurre": "Leggere la ricevuta a video; la notifica va all'indirizzo dell'impresa, che può impostare un inoltro"
+     },
+     {
+      "passo": "L'ente risponde (risposta pubblica come FAQ o comunicazione riservata)",
+      "chi": "ente",
+      "tipo": "umano",
+      "frequenza": "per_quesito",
+      "come_ridurre": null
+     },
+     {
+      "passo": "Raccolta della risposta dalla scheda pubblica della gara",
+      "chi": "assoli",
+      "tipo": "automatizzabile",
+      "frequenza": "per_quesito",
+      "come_ridurre": "Le risposte generali sono pubbliche; robots.txt del MIT chiude ai robot, quindi solo letture puntuali"
+     },
+     {
+      "passo": "Revoca o modifica dell'utente ASSOLI quando la procura cessa; sostituzione del delegato principale solo tramite assistenza",
+      "chi": "impresa",
+      "tipo": "umano",
+      "frequenza": "periodica",
+      "come_ridurre": "Scadenza della procura scritta nell'atto e promemoria"
+     }
+    ],
+    "carico_impresa": "Una tantum: firmare la procura; per ogni portale di ente, registrarsi con SPID/CIE (se non già registrata), attivare l'utenza dalla email/PEC e aggiungere la persona di ASSOLI con permesso «Compilazione ed invio». Nel tempo: ricevere le notifiche email/PEC dei quesiti, aggiornare o revocare l'utente ASSOLI, ripetere i passi per ogni nuovo ente. Se ASSOLI registra direttamente l'impresa come delegato principale il carico cala, ma resta il dubbio sui poteri.",
+    "esito": "con_limiti",
+    "esito_spiegazione": "Tecnicamente una persona di ASSOLI può operare per più imprese: il manuale prevede utenti delegati e più operatori per la stessa persona. Ma l'impresa deve agire su ogni portale di ente (registrazione e delega) e le Regole parlano di persona dell'operatore «di appartenenza» e di Legale Rappresentante, senza nominare procuratori esterni. Il quesito risulta dell'impresa, non di ASSOLI.",
+    "ostacoli": [
+     "Una registrazione e una delega per ogni portale di ente e per ogni impresa",
+     "Regole art. 5 c. 1: la persona opera per il «proprio Operatore Economico di appartenenza»; non si parla di terzi esterni",
+     "Regole art. 6: l'operatore agisce tramite il Legale Rappresentante con poteri dal Registro Imprese o «idonea documentazione»",
+     "L'associazione non può essere utente in quanto persona giuridica: serve una persona fisica con SPID/CIE",
+     "Notifiche e attivazione vanno all'email/PEC dell'impresa",
+     "Accesso esclusivo per procedura: se l'impresa e ASSOLI aprono la stessa gara, il primo blocca l'altro (manuale par. 2.4.1.2)",
+     "Permesso «Compilazione ed invio» descritto in modo contraddittorio («incluso non l'invio delle offerte»): non è chiaro se serva per i quesiti",
+     "Clausola sui «sistemi automatici di interrogazione» (art. 7 c. 6) e robots.txt del MIT che chiude tutto ai robot"
+    ],
+    "domande_legali": [
+     "La persona di ASSOLI, non dipendente dell'impresa, può essere «utente delegato» con una procura? Le parole «Operatore Economico di appartenenza» (Regole art. 5 c. 1) lo escludono?",
+     "Che procura serve per inviare quesiti per l'impresa: generale o speciale, notarile o scrittura privata con firma digitale? Va limitata ai chiarimenti, senza poteri di offerta?",
+     "Una procura all'associazione (persona giuridica) basta, con sub-delega alla persona fisica di ASSOLI, o la procura va data direttamente alla persona?",
+     "Se ASSOLI registra l'impresa come delegato principale, rende dichiarazioni di veridicità (art. 9) per conto dell'impresa: è ammesso e con quali rischi?",
+     "Chi risponde degli atti imputati all'impresa (art. 6 c. 1, art. 7 c. 9-10) fatti dalla persona di ASSOLI? Serve un patto di manleva?",
+     "Il quesito inviato dall'impresa tramite ASSOLI conta come chiarimento di un operatore economico interessato ai sensi del Codice dei contratti (art. 88 d.lgs. 36/2023) anche se l'impresa poi non partecipa? [da verificare]",
+     "Va detto all'ente che il quesito è scritto da ASSOLI per conto dell'impresa?"
+    ],
+    "da_verificare": [
+     "Se il delegato aggiunto possa essere di un'altra organizzazione (non detto nei manuali)",
+     "Come si cambia impresa durante la sessione nel riquadro «I tuoi operatori economici»",
+     "Se il permesso «Compilazione» basti per inviare una comunicazione/quesito o serva «Compilazione ed invio»",
+     "Se l'ente veda il nome della persona che ha inviato la comunicazione, oltre all'impresa",
+     "Se alcuni portali di enti condividano l'anagrafica degli operatori (registrazione unica) o se serve sempre una registrazione per portale",
+     "Se un ente senza Partita IVA possa registrarsi (non serve per questo scenario: registra l'impresa)",
+     "Se la piattaforma chieda o accetti in qualche punto il caricamento di una procura"
+    ],
+    "fonti": [
+     {
+      "url": "https://portaleappalti.mit.gov.it/PortaleAppalti/resources/cms/documents/Modalita_tecniche_utilizzo_piattaforma_e_accesso_Area_Riservata.pdf",
+      "cosa": "Manuale v10.0 (29/10/2026): par. 2.1 «titolari o legali rappresentanti o procuratori» con firma digitale; par. 2.4 operatore «per conto del quale sta operando»; par. 2.4.1.1 utenti delegati, permessi, solo il delegato principale gestisce utenti, sostituzione tramite assistenza; par. 2.4.1.2 accesso esclusivo; cap. 3 registrazione per più operatori, «I tuoi operatori economici», delegato principale"
+     },
+     {
+      "url": "https://portaleappalti.mit.gov.it/PortaleAppalti/resources/cms/documents/Regole_utilizzo_piattaforma_telematica.pdf",
+      "cosa": "Regole v6.0 (29/10/2026): glossario «Legale Rappresentante»; art. 5 registrazione della persona fisica per l'«Operatore Economico di appartenenza»; art. 6 Legale Rappresentante e poteri, atti imputati all'operatore; art. 7 Account personale, non cedibile, firma elettronica, uso improprio; art. 10 comunicazioni e chiarimenti"
+     },
+     {
+      "url": "https://appalti.provincia.foggia.it/PortaleAppalti/resources/cms/documents/Manuale_accesso_SSO.pdf",
+      "cosa": "Manuale SSO (ottobre 2026): delegato principale, associazione utenti delegati, accesso esclusivo"
+     },
+     {
+      "url": "https://portaleappalti.mit.gov.it/PortaleAppalti/resources/cms/documents/Presentazione_Offerte_Telematiche.pdf",
+      "cosa": "Guida offerte, cap. 3 «Invia una nuova comunicazione» (oggetto, testo, allegati, ricevuta, notifica all'Operatore economico via email/PEC); cap. 4 comunicazioni pubbliche e riservate della stazione appaltante"
+     },
+     {
+      "url": "https://gare.comune.matera.it/PortaleAppalti/it/procedure/codice/G01753",
+      "cosa": "Esempio di gara 2026: quesiti via «Comunicazioni riservate al concorrente», risposte come FAQ anonime; portale proprio dell'ente"
+     },
+     {
+      "url": "https://portaleappalti.mit.gov.it/PortaleAppalti/it/ppgare_doc_faq.wp",
+      "cosa": "FAQ: l'operatore economico «si identifica con l'impresa»; attivazione con token via email/PEC"
+     },
+     {
+      "url": "https://assistenza.maggioli.it/wp-content/uploads/2023/12/Webinar-Certificazione-eProcuremente-Slide-dicembre-2023.pdf",
+      "cosa": "Webinar Maggioli (dicembre 2023): voce «identificazione di più soggetti per il medesimo Operatore Economico» (dal risultato di ricerca, documento non letto per intero)"
+     },
+     {
+      "url": "https://www.agid.gov.it/sites/agid/files/2026-01/Allegato_2_Regole_PAD_Checklist.pdf",
+      "cosa": "Regole tecniche AgID PAD 2.0: [3.3.1.2-6] profilo legale rappresentante o delegato dell'operatore economico"
+     },
+     {
+      "url": "https://portaleappalti.mit.gov.it/robots.txt",
+      "cosa": "Disallow / per tutti i robot"
+     }
+    ]
+   }
   },
   {
    "software": "TuttoGare",
@@ -520,7 +683,149 @@
     "avvisi_software": 90,
     "enti": 1017
    },
-   "fattibilita_automazione": 2
+   "fattibilita_automazione": 2,
+   "scenario_assoli": {
+    "terzo_ammesso": "non_detto",
+    "terzo_spiegazione": "Le fonti pubbliche non parlano di procuratori, delegati, utenti aggiuntivi o intermediari lato impresa. La registrazione chiede un «referente» persona fisica (nome, cognome, codice fiscale) separato dai dati dell'operatore economico (tipo Impresa o Professionista, denominazione, CF, PEC): il modulo non dice che il referente debba essere il legale rappresentante o un dipendente, ma neppure che possa essere una persona di un'altra organizzazione. Le Norme tecniche dicono che le credenziali «sono personali», non cedibili a terzi, e che gli atti fatti con l'account sono imputati «ai soggetti cui sono state rilasciate, e per essi ai soggetti rappresentati»: la piattaforma prevede quindi una persona che agisce per un soggetto rappresentato. Non c'è un tipo «Associazione» né un profilo per un intermediario: l'associazione come persona giuridica non può registrarsi per conto di altri; può operare solo una persona fisica. Al login c'è l'opzione «SPID Persona Giuridica», ma è comunque un'identità rilasciata a una persona fisica per conto di una persona giuridica e non risulta pensata per un terzo. Le regole tecniche AgID (req. 3.3.1.2-6) chiedono alle piattaforme un profilo «legale rappresentante o suo delegato» per l'operatore economico e permettono profili aggiuntivi; la FAQ AgID 3.5 conferma che l'utente principale dell'OE può attribuire e revocare diritti ai suoi delegati. Studio Amica, nel documento ad AgID, descrive deleghe e permessi granulari solo per le stazioni appaltanti. Le «Anagrafiche incaricati» delle Norme tecniche riguardano solo l'esecuzione del contratto.",
+    "procura": "non_detto per l'accesso e per i quesiti. Nel modulo di registrazione e nelle Norme tecniche non c'è un campo per caricare una procura né una verifica dei poteri del referente da parte del gestore: la conferma avviene solo con il link inviato alla PEC indicata dall'operatore (entro 48 ore). La procura compare solo nei disciplinari, per firmare la domanda e le offerte: Sogesid chiede la firma digitale «del rappresentante legale del concorrente o da un procuratore» e la copia della procura (o la dichiarazione del procuratore se i poteri risultano dalla visura). Per il quesito il disciplinare chiede solo la registrazione e l'uso di «Richiedi chiarimento», senza firma. Forma della procura (generale o speciale, notarile o scrittura privata con firma digitale), durata e rinnovo: non_detto.",
+    "multi_impresa": "non_detto",
+    "multi_impresa_spiegazione": "Il modulo di registrazione lega un indirizzo email (che fa da user-id), una password e un referente a un solo operatore economico (un solo blocco «Dati operatore economico»). Non c'è traccia di una funzione per collegare più imprese allo stesso account o per cambiare impresa dopo il login. Se fosse possibile, una persona di ASSOLI dovrebbe avere un account per ogni impresa, con email diverse e accessi separati (nessun cambio profilo documentato). Che lo stesso codice fiscale del referente possa comparire in più account: non_detto. La registrazione vale per tutti gli enti che usano TuttoGare (basta fare login sul portale dell'ente con le stesse credenziali), quindi non serve una registrazione per ente. Ogni account va usato almeno ogni 6 mesi (altrimenti si disattiva) e la password va cambiata ogni 3 mesi.",
+    "mittente_quesito": "Il quesito parte dall'area riservata dell'operatore economico con «Richiedi chiarimento»; la notifica di invio e la risposta arrivano all'operatore nelle sue Comunicazioni e nella sua casella di posta: per la stazione appaltante il richiedente è l'operatore economico dell'account. Se l'ente veda anche il nome del referente: non_detto. ASSOLI non compare, salvo che lo scriva nel testo. Le risposte sono pubblicate «in forma anonima» nella sezione Chiarimenti della gara (disciplinare Sogesid; per i concorsi il quesito arriva all'ente già anonimo).",
+    "passi": [
+     {
+      "passo": "Firmare la procura (o delega) ad ASSOLI e indicare la persona fisica di ASSOLI che farà da referente",
+      "chi": "impresa",
+      "tipo": "umano",
+      "frequenza": "per_impresa",
+      "come_ridurre": "modello unico di procura preparato dai legali, firmato con firma digitale e raccolto in un solo passaggio"
+     },
+     {
+      "passo": "Scegliere un'email dedicata per l'account dell'impresa (user-id), per esempio un alias gestito da ASSOLI",
+      "chi": "assoli",
+      "tipo": "automatizzabile",
+      "frequenza": "per_impresa",
+      "come_ridurre": "alias email creati in automatico"
+     },
+     {
+      "passo": "Compilare la registrazione: email, password, dati del referente (persona di ASSOLI), dati dell'impresa, PEC dell'impresa, categorie CPV; superare la verifica anti-robot ALTCHA",
+      "chi": "assoli",
+      "tipo": "semi",
+      "frequenza": "per_impresa",
+      "come_ridurre": "compilazione assistita con dati presi dall'adesione; l'anti-robot e l'accettazione delle Norme tecniche restano umane"
+     },
+     {
+      "passo": "Aprire il link di conferma arrivato alla PEC dell'impresa entro 48 ore",
+      "chi": "impresa",
+      "tipo": "umano",
+      "frequenza": "per_impresa",
+      "come_ridurre": "se l'impresa inoltra o dà accesso in lettura alla sua PEC il link può essere aperto da ASSOLI; altrimenti un solo clic dell'impresa"
+     },
+     {
+      "passo": "Completare il profilo aziendale se l'ente lo chiede",
+      "chi": "assoli",
+      "tipo": "semi",
+      "frequenza": "per_impresa",
+      "come_ridurre": "dati dell'adesione riusati"
+     },
+     {
+      "passo": "Fare login sul portale TuttoGare dell'ente con le stesse credenziali (nessuna nuova registrazione)",
+      "chi": "assoli",
+      "tipo": "semi",
+      "frequenza": "per_sessione",
+      "come_ridurre": "browser automatizzato; ma i termini d'uso vanno verificati e ogni account ha 5 tentativi prima del blocco"
+     },
+     {
+      "passo": "Aprire la gara e inviare il quesito con «Richiedi chiarimento», con eventuale allegato",
+      "chi": "assoli",
+      "tipo": "semi",
+      "frequenza": "per_quesito",
+      "come_ridurre": "testo preparato in automatico; invio con browser automatizzato solo se il gestore lo consente"
+     },
+     {
+      "passo": "Ricevere notifica di invio e risposta (Comunicazioni e posta dell'impresa) e controllare la sezione Chiarimenti",
+      "chi": "ente",
+      "tipo": "automatizzabile",
+      "frequenza": "per_quesito",
+      "come_ridurre": "lettura automatica della pagina pubblica dei Chiarimenti; la notifica va alla posta dell'impresa, salvo inoltro"
+     },
+     {
+      "passo": "Mantenere attivo l'account: cambio password ogni 3 mesi, accesso almeno ogni 6 mesi, sblocco via email",
+      "chi": "assoli",
+      "tipo": "semi",
+      "frequenza": "periodica",
+      "come_ridurre": "promemoria e gestore di password per account"
+     },
+     {
+      "passo": "Verificare se l'ente vuole la procura agli atti o se chiede chi ha inviato il quesito",
+      "chi": "ente",
+      "tipo": "umano",
+      "frequenza": "per_ente",
+      "come_ridurre": "procura già pronta da allegare al primo quesito"
+     }
+    ],
+    "carico_impresa": "Una tantum: firmare la procura, dare i propri dati (denominazione, CF, PEC) e aprire il link di conferma che arriva alla sua PEC entro 48 ore. Nel tempo: ricevere nella sua posta notifiche e risposte (o inoltrarle ad ASSOLI) e avvisare ASSOLI se cambia PEC o legale rappresentante. Se l'impresa ha già un account TuttoGare, va capito con il gestore se se ne può aprire un secondo (non_detto).",
+    "esito": "con_limiti",
+    "esito_spiegazione": "Tecnicamente lo schema sembra ricalcare quello dell'impresa: un account per impresa con referente persona fisica, e il referente potrebbe essere una persona di ASSOLI. Ma nessuna fonte pubblica dice che il referente può essere esterno all'impresa, né prevede una procura, utenti aggiuntivi o il passaggio tra imprese; le credenziali sono personali e gli atti sono imputati al titolare e al rappresentato. Serve una conferma scritta di Studio Amica e il parere dei legali.",
+    "ostacoli": [
+     "Nessuna funzione documentata di delega o utente aggiuntivo per l'operatore economico",
+     "Un account per impresa: con molte imprese servono molti account, email e password da mantenere (cambio ogni 3 mesi, disattivazione dopo 6 mesi)",
+     "Il link di conferma arriva alla PEC dell'impresa: serve un'azione dell'impresa o l'accesso alla sua PEC",
+     "Possibile conflitto se l'impresa è già registrata con un proprio referente",
+     "L'associazione non può registrarsi come tale (tipi solo Impresa/Professionista)",
+     "Anti-robot ALTCHA in registrazione e robots.txt che blocca i crawler AI: l'automazione va concordata"
+    ],
+    "domande_legali": [
+     "Un quesito di chiarimento richiede poteri di rappresentanza (procura) o basta un incarico/mandato semplice dell'impresa?",
+     "Una persona di ASSOLI può essere «referente» dell'account di un'impresa che non è sua datrice di lavoro, viste le Norme tecniche (credenziali personali, imputazione al titolare e al rappresentato)?",
+     "Forma della procura: speciale per i soli quesiti o più ampia; scrittura privata con firma digitale del legale rappresentante basta?",
+     "Responsabilità di ASSOLI e del suo referente verso l'impresa, l'ente e il gestore per gli atti fatti con l'account",
+     "Trattamento dei dati personali del referente e dell'impresa: chi è titolare e chi responsabile",
+     "Va detto all'ente, nel testo del quesito, che scrive ASSOLI per conto dell'impresa?"
+    ],
+    "da_verificare": [
+     "Se TuttoGare accetta come referente una persona esterna all'impresa (chiedere a Studio Amica, assistenza@tuttogare.it, solo con l'ok di Fabio)",
+     "Se esistono utenti aggiuntivi o deleghe lato operatore economico (req. AgID 3.3.1.2-6) non descritti nelle Norme tecniche",
+     "Se lo stesso codice fiscale del referente può stare in più account di imprese diverse",
+     "Se un'impresa già registrata può avere un secondo account o cambiare referente",
+     "Se l'ente vede il nome del referente oltre a quello dell'impresa",
+     "Se l'accesso con «SPID Persona Giuridica» è usabile per un operatore economico e da chi",
+     "Il documento Studio Amica ad AgID dice che per lo stesso operatore possono agire «centri decisionali differenti» con propri recapiti: capire se significa più account per la stessa impresa"
+    ],
+    "fonti": [
+     {
+      "url": "https://gare.provincia.fr.it/norme_tecniche.php",
+      "cosa": "Norme tecniche (lette il 15/12/2026): Registrazione dell'operatore economico (link PEC entro 48 ore, registrazione valida per tutti gli enti), Utilizzo delle credenziali (personali, non cedibili a terzi, atti imputati «ai soggetti cui sono state rilasciate, e per essi ai soggetti rappresentati»), Richieste di chiarimenti (notifica e risposta all'operatore), Concorsi (quesito anonimo), RTI, Anagrafiche incaricati (solo contratti)"
+     },
+     {
+      "url": "https://gare.provincia.fr.it/register.php",
+      "cosa": "Modulo di registrazione (15/12/2026): email come user-id, «Dati referente» (nome, cognome, CF), «Dati operatore economico» (Tipo Impresa/Professionista, denominazione, CF, PEC), un solo operatore per modulo, conferma via PEC"
+     },
+     {
+      "url": "https://gare.provincia.fr.it/",
+      "cosa": "Login: CIE, SPID (con «Utilizza SPID Persona Giuridica»), CNS e credenziali"
+     },
+     {
+      "url": "https://sogesid.tuttogare.it/allegati/open.php?codice=12098&filename=ZGlzY2lwbGluYXJlLWRpLWdhcmEucGRm&sourceID=1817&sourceType=Z2FyZS1wdWJsaWM=&general_connection=1",
+      "cosa": "Disciplinare Sogesid su TuttoGare: quesiti con «Richiedi chiarimento» previa registrazione, risposte pubblicate in forma anonima; dichiarazioni e offerte firmate «dal rappresentante legale del concorrente o da un procuratore», con copia della procura"
+     },
+     {
+      "url": "https://www.agid.gov.it/sites/default/files/repository_files/contributo_alla_redazione_delle_regole_tecniche_studio_amica.pdf",
+      "cosa": "Contributo di Studio Amica ad AgID: profilo «Operatore Economico» abilitato a tutte le iniziative; permessi e deleghe granulari descritti per le stazioni appaltanti; più centri decisionali per lo stesso operatore"
+     },
+     {
+      "url": "https://www.agid.gov.it/sites/agid/files/2024-07/regole_tecniche_e-procurement.pdf",
+      "cosa": "Regole tecniche AgID (det. 137/2023), req. 3.3.1.2-6: profilo per «legale rappresentante o suo delegato» dell'operatore economico, profili aggiuntivi facoltativi"
+     },
+     {
+      "url": "https://www.agid.gov.it/sites/default/files/repository_files/regole_tecniche_-_faq_v0.9.pdf",
+      "cosa": "FAQ AgID sulle regole tecniche, punto 3.5: l'utente principale dell'OE (legale rappresentante o delegato) può attribuire e revocare diritti ai suoi delegati"
+     },
+     {
+      "url": "https://www.lavoripubblici.it/news/codice-appalti-nuove-modalita-accesso-portali-telematici-31925",
+      "cosa": "Articolo del 09/10/2023 sulle modalità di accesso degli OE (SPID persona giuridica rilasciato alla persona fisica che rappresenta la persona giuridica); fonte secondaria"
+     }
+    ]
+   }
   },
   {
    "software": "Sintel",
@@ -738,7 +1043,155 @@
     "avvisi_software": 240,
     "enti": 344
    },
-   "fattibilita_automazione": 3
+   "fattibilita_automazione": 3,
+   "scenario_assoli": {
+    "terzo_ammesso": "si",
+    "terzo_spiegazione": "Sintel ha due figure. (1) Utenza «Master»: «utenza unica per ciascun Operatore Economico», creata con la registrazione, abilitata a tutto (manuale ARIA M-1CRSS-2OE-02 «Gestione del Profilo», 30/11/2026, § 2). Secondo le Modalità tecniche (M-1CRSS-000-02, 10/10/2025, § 6.1) l'operatore la ottiene «attraverso il legale rappresentante, ovvero un procuratore (generale o speciale) abilitato a presentare offerta»; le FAQ ARIA dicono invece che per le imprese la registrazione va fatta «dal legale rappresentante dell'azienda». (2) Utenze «Impiegato»: la Master può crearne «fino a un massimo di 4», con «ruoli e deleghe»; in Sintel «sia l'utenza Master che le utenze Impiegato sono sempre abilitate all'intera operatività» (stesso manuale, § 2-3). Quindi una persona di ASSOLI può operare come Impiegato di un'impresa e inviare comunicazioni. Persona di un'altra organizzazione: il manuale parla di impiegati «appartenenti alla struttura dell'Operatore Economico»; non dice se un esterno sia ammesso [da verificare]. Persona giuridica: no. Le utenze sono di persone (nome utente IdPC, codice fiscale personale); anche l'«eIDup per la persona giuridica» è l'identità di un «individuo che operi per conto di un'organizzazione» (M-1CRSS-2OE-01, 30/11/2026, § 2.2). Nessuna figura di «intermediario» o «procuratore» separata nelle fonti lette.",
+    "procura": "Sintel non chiede di caricare una procura né per la registrazione né per creare un Impiegato. Alla registrazione si firma digitalmente il PDF di riepilogo con i dati dell'impresa e del legale rappresentante (M-1CRSS-2OE-01 § 3.6); i dati del legale rappresentante sono «ereditati dal sistema d'autenticazione utilizzato» (§ 3.3), cioè da chi entra. La registrazione è «automatica» (M-1CRSS-000-02 § 6.1): ARIA non verifica i poteri prima. Con la registrazione l'impresa «si obbliga a dare per valido l'operato compiuto dai titolari e/o utilizzatori delle utenze» a lei riconducibili (§ 6.1). Per l'Impiegato non è richiesto alcun atto: lo crea l'utenza Master. Tipo di atto tra impresa e ASSOLI (procura speciale, scrittura privata con firma digitale o atto notarile): non_detto. La procura compare solo nell'offerta (disciplinari: copia della procura se firma un procuratore). Durata: la registrazione va aggiornata ogni 24 mesi per le imprese (FAQ ARIA, sezione operatori economici) ricaricando il PDF firmato; le password IdPC scadono dopo 90 giorni di inutilizzo o vanno cambiate ogni tre mesi.",
+    "multi_impresa": "non_detto",
+    "multi_impresa_spiegazione": "Nessuna fonte pubblica dice se la stessa persona (stesso SPID o stessa IdPC) possa essere Impiegato di più imprese, né descrive un cambio di impresa. Indizi: dopo l'accesso con SPID la pagina offre il pulsante «NUOVA REGISTRAZIONE» (M-1CRSS-2OE-01 § 2.1), il che fa pensare che una persona possa avviare più registrazioni [da verificare]; quando la Master crea un Impiegato, il sistema genera un nuovo nome utente IdPC e manda una password provvisoria all'email dell'impiegato (M-1CRSS-2OE-02 § 3), quindi ogni impresa darebbe ad ASSOLI credenziali IdPC diverse, cioè account distinti per impresa. Non serve una registrazione per ente: tutte le procedure Sintel delle stazioni appaltanti sono nello stesso sistema; le procedure a invito restano visibili solo alle imprese invitate.",
+    "mittente_quesito": "Il quesito si invia con la funzione «Comunicazioni procedura» nella pagina «Dettaglio» della procedura (M-1CRSS-000-02 § 8; FAQ ARIA). La stazione appaltante vede le comunicazioni come «inviate dall'Operatore Economico» e può rispondere con «RISPONDI» (manuale SA M-2SNTL-1SA-04, 30/11/2026, § 2.2). Se la stazione appaltante veda anche il nome dell'Impiegato: non_detto. Tutte le comunicazioni sono inviate anche alla PEC dell'impresa (M-1CRSS-000-02 § 8): l'impresa riceve copia di ogni scambio. Le risposte di interesse generale sono pubblicate in forma anonima nella documentazione di gara (disciplinare ARERA § 2.2). ASSOLI non compare, salvo che lo scriva nel testo.",
+    "passi": [
+     {
+      "passo": "L'impresa firma la procura (o un mandato) per la persona di ASSOLI",
+      "chi": "impresa",
+      "tipo": "umano",
+      "frequenza": "per_impresa",
+      "come_ridurre": "Modello unico dei legali, firmato digitalmente e inviato per PEC"
+     },
+     {
+      "passo": "Se l'impresa non è ancora su Sintel: il legale rappresentante si registra (SPID/CIE/CNS/IdPC, modulo, PDF firmato digitalmente, PEC)",
+      "chi": "impresa",
+      "tipo": "umano",
+      "frequenza": "una_volta",
+      "come_ridurre": "Guida passo passo di ASSOLI; il procuratore potrebbe farlo al posto del legale rappresentante (Modalità tecniche § 6.1) [da verificare]"
+     },
+     {
+      "passo": "L'utenza Master dell'impresa crea un'utenza Impiegato per la persona di ASSOLI (Utenti > Amministrazione > Crea Impiegati: nome utente, codice fiscale, sede, ruoli)",
+      "chi": "impresa",
+      "tipo": "umano",
+      "frequenza": "per_impresa",
+      "come_ridurre": "Istruzioni con schermate; massimo 4 impiegati per impresa"
+     },
+     {
+      "passo": "La persona di ASSOLI riceve per email nome utente IdPC e password provvisoria, la cambia al primo accesso (o usa il proprio SPID/CIE)",
+      "chi": "assoli",
+      "tipo": "semi",
+      "frequenza": "per_impresa",
+      "come_ridurre": "Casella email dedicata, leggibile da un programma"
+     },
+     {
+      "passo": "Accesso a Sintel con l'utenza dell'impresa scelta (IdPC nome utente e password, oppure SPID con conferma sul telefono)",
+      "chi": "assoli",
+      "tipo": "semi",
+      "frequenza": "per_sessione",
+      "come_ridurre": "Con IdPC l'accesso è automatizzabile; con SPID serve la conferma della persona. Sessione chiusa dopo 2 ore di inattività"
+     },
+     {
+      "passo": "Ricerca della procedura (solo procedure non a invito o a cui l'impresa è invitata), apertura di Dettaglio > Comunicazioni procedura, nuova comunicazione con testo e allegati (massimo 30 MB) e invio entro il termine del disciplinare",
+      "chi": "assoli",
+      "tipo": "automatizzabile",
+      "frequenza": "per_quesito",
+      "come_ridurre": "Testo preparato in automatico e controllato da una persona prima dell'invio (D-04)"
+     },
+     {
+      "passo": "Lettura della risposta in Comunicazioni procedura o nella documentazione di gara pubblicata",
+      "chi": "assoli",
+      "tipo": "automatizzabile",
+      "frequenza": "periodica",
+      "come_ridurre": "Lettura automatica della pagina; la copia arriva alla PEC dell'impresa, che può inoltrarla con una regola automatica"
+     },
+     {
+      "passo": "La stazione appaltante risponde al singolo o pubblica la risposta in forma anonima",
+      "chi": "ente",
+      "tipo": "umano",
+      "frequenza": "per_quesito",
+      "come_ridurre": null
+     },
+     {
+      "passo": "Aggiornamento della registrazione dell'impresa ogni 24 mesi con PDF firmato dal legale rappresentante",
+      "chi": "impresa",
+      "tipo": "umano",
+      "frequenza": "periodica",
+      "come_ridurre": "Promemoria di ASSOLI un mese prima (ARIA manda già un'email)"
+     },
+     {
+      "passo": "Cambio password IdPC (ogni tre mesi o dopo 90 giorni di inutilizzo) e domanda segreta dopo 6 mesi di inutilizzo",
+      "chi": "assoli",
+      "tipo": "semi",
+      "frequenza": "periodica",
+      "come_ridurre": "Accesso regolare e cambio programmato"
+     },
+     {
+      "passo": "Gestione delle utenze: modifiche o reset vanno chiesti per email a supportoacquistipa@ariaspa.it con modulo firmato dall'utenza Master",
+      "chi": "gestore",
+      "tipo": "umano",
+      "frequenza": "periodica",
+      "come_ridurre": "Solo in caso di problemi"
+     }
+    ],
+    "carico_impresa": "Una tantum: firmare la procura; essere registrata a Sintel (legale rappresentante con identità digitale, firma digitale, PEC); creare dalla propria utenza Master l'utenza Impiegato per la persona di ASSOLI. Nel tempo: aggiornare la registrazione ogni 24 mesi con il PDF firmato; ricevere in PEC le copie delle comunicazioni (eventualmente inoltrarle); firmare i moduli ARIA se l'utenza va cambiata o resettata.",
+    "esito": "con_limiti",
+    "esito_spiegazione": "Sintel permette a ogni impresa di dare un'utenza Impiegato con piena operatività, quindi una persona di ASSOLI può inviare quesiti come impresa. I limiti: l'utenza è personale e non dell'associazione, ogni impresa deve crearla (massimo 4 impiegati), non è documentato se una persona possa servire più imprese con un solo accesso né se un esterno possa essere «impiegato», e il quesito risulta dell'impresa senza traccia di ASSOLI.",
+    "ostacoli": [
+     "Le utenze sono personali («strettamente personali», Modalità tecniche § 6.1): ASSOLI come ente non può avere un'utenza.",
+     "Il manuale parla di impiegati «appartenenti alla struttura dell'Operatore Economico»: un esterno potrebbe non essere ammesso.",
+     "Nessuna funzione documentata per passare da un'impresa all'altra: probabilmente un account IdPC per impresa.",
+     "Ogni impresa deve fare la registrazione (se non c'è già) e creare l'Impiegato; massimo 4 impiegati per impresa.",
+     "Contraddizione nelle fonti ARIA su chi può registrare l'impresa: legale rappresentante o procuratore (Modalità tecniche) contro solo legale rappresentante (FAQ).",
+     "I dati del legale rappresentante sono presi dall'identità di chi si registra: un procuratore di ASSOLI che registra l'impresa risulterebbe come legale rappresentante.",
+     "Le copie delle comunicazioni vanno alla PEC dell'impresa, non ad ASSOLI.",
+     "Le procedure a invito sono visibili solo alle imprese invitate.",
+     "Clausola sul «turbare» il funzionamento di Sintel (Modalità tecniche § 2): l'automazione va valutata con i legali."
+    ],
+    "domande_legali": [
+     "Un'utenza Impiegato Sintel può essere data a una persona esterna all'impresa (socio o incaricato di ASSOLI) con procura? Il testo «appartenenti alla struttura» lo esclude?",
+     "Che atto deve rilasciare l'impresa: procura speciale per i soli quesiti, mandato, scrittura privata con firma digitale o atto notarile?",
+     "Se una persona di ASSOLI registra l'impresa come procuratore (Modalità tecniche § 6.1), cosa dichiara firmando il PDF in cui compare come legale rappresentante?",
+     "L'impresa risponde di tutto ciò che fa l'Impiegato (§ 6.1): serve un accordo che limiti l'uso dell'utenza ai soli quesiti?",
+     "Uso di credenziali IdPC «strettamente personali» da parte di un programma che invia i quesiti preparati e approvati: compatibile con le Modalità tecniche e la D.G.R. IX/1530?",
+     "Il quesito deve dire nel testo che è scritto da ASSOLI per conto dell'impresa?"
+    ],
+    "da_verificare": [
+     "Se la stessa persona (stesso SPID/CIE) può essere Impiegato o Master di più imprese e come si sceglie l'impresa all'accesso.",
+     "Se il pulsante «NUOVA REGISTRAZIONE» permette alla stessa identità di registrare più imprese.",
+     "Se la stazione appaltante vede il nome dell'Impiegato che ha inviato la comunicazione o solo la ragione sociale.",
+     "Se un'impresa registrata può inviare una comunicazione in una procedura non a invito prima di presentare l'offerta (il manuale SA elenca come destinatari solo chi ha offerto, ma è per i messaggi inviati dall'ente).",
+     "Quali «ruoli» può assegnare la Master all'Impiegato in Sintel (il manuale dice che in Sintel l'operatività è sempre piena).",
+     "Elenco delle voci «Tipo di società» nel modulo (rilevante solo se ASSOLI dovesse registrarsi in proprio).",
+     "Periodicità dell'aggiornamento: le FAQ dicono 24 mesi per gli operatori economici e 12 mesi in un'altra sezione."
+    ],
+    "fonti": [
+     {
+      "url": "https://www.ariaspa.it/wps/wcm/connect/1bbd9276-acd8-4cd5-b6f1-c561bbbc85b9/M-1CRSS-2OE-02+Gestione+del+Profilo+5+58+1+2.pdf?MOD=AJPERES",
+      "cosa": "Manuale ARIA M-1CRSS-2OE-02 «Gestione del Profilo» (30/11/2026, R5.59.2.1): § 2 utenza Master unica per operatore, fino a 4 utenze Impiegato con ruoli e deleghe, operatività piena in Sintel; § 3 Crea Impiegati, impiegati «appartenenti alla struttura dell'Operatore Economico», nome utente IdPC e password provvisoria via email"
+     },
+     {
+      "url": "https://www.ariaspa.it/wps/wcm/connect/82c48411-ca06-4ac2-b7cc-61e4c327831a/M-1CRSS-2OE-01+Registrazione+e+accesso+_42+1+4.pdf?MOD=AJPERES",
+      "cosa": "Manuale ARIA M-1CRSS-2OE-01 «Registrazione e accesso» (30/11/2026): § 2.1 pulsante «NUOVA REGISTRAZIONE» dopo SPID; § 2.2 eIDup per la persona giuridica = individuo che opera per un'organizzazione; § 3.3 dati del legale rappresentante ereditati dall'autenticazione; § 3.6 PDF firmato e PEC"
+     },
+     {
+      "url": "https://www.arera.it/fileadmin/allegati/gare/2025/negoziatasanitaria26/B911D884FA_M-1CRSS-000-02_Modalita_tecniche_utilizzo_5_57_7_0_signed.pdf",
+      "cosa": "Modalità tecniche M-1CRSS-000-02 (10/10/2025): § 2 clausola sul turbare il funzionamento; § 6.1 utenza ottenuta da legale rappresentante o procuratore, chiavi strettamente personali, imputabilità all'impresa, registrazione automatica; § 8 Comunicazioni procedura e copia alla PEC; § 9 inattività 2 ore; § 9.2 allegati 30 MB"
+     },
+     {
+      "url": "https://www.ariaspa.it/wps/portal/Aria/Home/bandi-convenzioni/e-procurement/strumenti-di-supporto/domande-frequenti",
+      "cosa": "FAQ ARIA: registrazione delle imprese da parte del legale rappresentante; cambio utenze Master e Impiegato via supportoacquistipa@ariaspa.it con modulo firmato; aggiornamento ogni 24 mesi; quesiti con «Comunicazioni della procedura»; ARIA non risponde ai singoli concorrenti"
+     },
+     {
+      "url": "https://www.ariaspa.it/wps/wcm/connect/5ec39c50-6ce0-4b33-a2ec-efaf48410fea/M-2SNTL-1SA-04+Gestione+della+Procedura+5+57+3+4.pdf?MOD=AJPERES",
+      "cosa": "Manuale ARIA M-2SNTL-1SA-04 «Gestione della Procedura» lato stazione appaltante (30/11/2026): § 2.2 comunicazioni «inviate dall'Operatore Economico», RISPONDI e conferma di ricezione"
+     },
+     {
+      "url": "https://www.arera.it/fileadmin/allegati/gare/2025/2025garaweb25/B8B3485154_Disciplinare_di_gara_signed.pdf",
+      "cosa": "Disciplinare ARERA CIG B8B3485154 § 2.2: quesiti solo con Comunicazioni procedura; § 15.1 procura per l'istanza firmata da procuratore"
+     },
+     {
+      "url": "https://www.comune.bergamo.it/sites/default/files/2025-12/f%29%20Modalita%20tecniche%20utilizzo%20Sintel.pdf",
+      "cosa": "Manuale M-1SINTEL-2OE-04 «Partecipazione alle Procedure» (2019): procedure a invito e non a invito; § 7.7 Comunicazioni di procedura; «Utenza Master»"
+     }
+    ]
+   }
   },
   {
    "software": "MEPA / Acquisti in rete",
@@ -975,7 +1428,175 @@
     "avvisi_software": 132,
     "enti": 822
    },
-   "fattibilita_automazione": 4
+   "fattibilita_automazione": 4,
+   "scenario_assoli": {
+    "terzo_ammesso": "si",
+    "terzo_spiegazione": "Le Regole del Sistema (v1.2, ottobre 2025, art. 6) prevedono che l'operatore economico agisca tramite i propri Utenti: «Legale Rappresentante, Operatore Delegato o altre figure previste dal Sistema»; il Legale Rappresentante può gestire i «collaboratori» e indicare «le attività che questi possono compiere in nome e per conto» dell'impresa. La figura adatta allo scenario è il «Collaboratore»: un utente già registrato che il Legale Rappresentante cerca per nome, cognome e codice fiscale e nomina «al fine di operare per uno o più OE» (wiki «Collaboratore»). Per il MePA (RdO) il Collaboratore opera solo nelle categorie e attività autorizzate (ordini, RdO, catalogo); i documenti da firmare li firma sempre un Legale Rappresentante. Nelle gare su piattaforma («Altri bandi», gare ASP) esistono i ruoli di compilazione Legale Rappresentante, Procuratore e Compilatore, aggiunti per codice fiscale con un PIN (wiki «Partecipazione ad una Gara»). Persona di un'altra organizzazione: nessuna fonte lo vieta e il wiki non chiede che il Collaboratore sia dipendente; però l'art. 7 delle Regole parla di Utente che opera per l'operatore economico «di appartenenza» [da verificare]. Persona giuridica: no. L'Utente è una «persona fisica registrata al Sistema» (art. 2) con identità digitale personale (SPID, CIE, CNS, eIDAS; art. 7). ASSOLI come ente non può essere utente; lo è una persona di ASSOLI. Non esiste una figura di «intermediario» per le imprese: la parola compare solo nell'art. 4, per dire che Consip non è intermediario.",
+    "procura": "Per il Collaboratore la piattaforma non chiede di caricare una procura: l'autorizzazione è la nomina fatta in piattaforma dal Legale Rappresentante, con categorie e attività (wiki «Collaboratore»). Le Regole (art. 6) dicono però che ogni utente può compiere solo le attività per cui ha «i necessari poteri di agire in nome e per conto» dell'impresa e «deve darne piena prova documentale»: serve quindi un atto scritto da tenere pronto, anche se non va caricato. Che tipo di atto (procura speciale o generale, notarile o scrittura privata con firma digitale): non_detto. Chi firma: il legale rappresentante dell'impresa. Verifica del gestore sul Collaboratore: non_detto; Consip verifica i poteri del Legale Rappresentante solo nell'abilitazione MePA («iscritti nel Registro delle Imprese o comprovati da idonea documentazione», wiki «Legale Rappresentante»). Nelle gare l'offerta firmata da un procuratore richiede «copia conforme all'originale della procura» allegata alla domanda, salvo poteri risultanti dalla visura (disciplinare Marina Militare 2025, § 15.1), ma questo vale per l'offerta, non per il quesito. Durata: la nomina resta finché il Legale Rappresentante non la elimina (icona cestino in Gestione abilitazioni); la registrazione personale vale «a tempo indeterminato» (art. 7).",
+    "multi_impresa": "si",
+    "multi_impresa_spiegazione": "Sì: il wiki dice che il Collaboratore può «operare per uno o più OE» e che in «Gestione abilitazioni» chi «ricopre uno o più ruoli per uno o più Operatori Economici» li vede tutti; il Collaboratore con più profili accetta ciascuna nomina e sceglie il profilo con l'icona «>» (wiki «Collaboratore», «Abilitazione ai Mercati Telematici»). Nelle gare su piattaforma l'impresa si indica a ogni partecipazione inserendo la «Partita IVA o altro identificativo» dell'operatore per cui si opera (wiki «Partecipazione ad una Gara»). Serve una sola registrazione personale per tutto il portale; non serve una registrazione per ente, perché tutti gli enti usano lo stesso portale. Ogni impresa però deve nominare la persona separatamente.",
+    "mittente_quesito": "Gare su piattaforma (Altri bandi, ASP): il quesito si invia dalla sezione «RICHIESTA CHIARIMENTI» della gara (fino a 30.000 caratteri). La stazione appaltante vede l'elenco con il «nome concorrente che ha inviato la richiesta», lo stato e la data (wiki «Esame delle offerte di una gara in ASP»). Se il «nome concorrente» sia quello dell'impresa o della persona: non_detto. La risposta individuale è «visibile solo all'Operatore Economico» che ha chiesto; Consip e molti enti pubblicano invece le risposte tra la documentazione di gara. RdO MePA: il quesito parte dalla voce «Richiesta di chiarimenti» della RdO, come «missiva» dell'operatore economico alla PA (wiki «Risposta RdO MePA»); cosa vede la PA del mittente: non_detto. In nessun caso la piattaforma mostra ASSOLI come tale. L'ente lo sa solo se il testo del quesito lo dice (per esempio «ASSOLI, per conto di X srl, con procura del ...»).",
+    "passi": [
+     {
+      "passo": "La persona di ASSOLI si registra su acquistinretepa.it con la propria identità digitale (SPID livello 2 o superiore, CIE, CNS)",
+      "chi": "assoli",
+      "tipo": "umano",
+      "frequenza": "una_volta",
+      "come_ridurre": "Una sola persona (o due, per continuità) registrata una volta per tutte le imprese"
+     },
+     {
+      "passo": "L'impresa firma la procura (o un mandato) che autorizza la persona di ASSOLI a inviare quesiti per suo conto",
+      "chi": "impresa",
+      "tipo": "umano",
+      "frequenza": "per_impresa",
+      "come_ridurre": "Modello unico preparato dai legali, firmato digitalmente dal legale rappresentante e inviato per PEC; ASSOLI lo archivia"
+     },
+     {
+      "passo": "Solo per le RdO MePA: l'impresa deve essere già abilitata al MePA nelle categorie giuste (firma digitale, PEC, domanda del legale rappresentante)",
+      "chi": "impresa",
+      "tipo": "umano",
+      "frequenza": "una_volta",
+      "come_ridurre": "Non serve per le gare su piattaforma (Altri bandi): lì basta la registrazione"
+     },
+     {
+      "passo": "Il legale rappresentante entra in Gestione abilitazioni, cerca la persona di ASSOLI per nome, cognome e codice fiscale, sceglie categorie e attività e invia la nomina a Collaboratore",
+      "chi": "impresa",
+      "tipo": "umano",
+      "frequenza": "per_impresa",
+      "come_ridurre": "Istruzioni passo passo con schermate preparate da ASSOLI; 5 minuti una volta; da ripetere solo se cambiano categorie"
+     },
+     {
+      "passo": "La persona di ASSOLI accetta la nomina in Cruscotto > Gestione abilitazioni",
+      "chi": "assoli",
+      "tipo": "semi",
+      "frequenza": "per_impresa",
+      "come_ridurre": "Clic dopo l'accesso SPID; il browser può farlo una volta autenticato"
+     },
+     {
+      "passo": "Accesso al portale con SPID/CIE (conferma sul telefono)",
+      "chi": "assoli",
+      "tipo": "semi",
+      "frequenza": "per_sessione",
+      "come_ridurre": "Una sessione al giorno per inviare tutti i quesiti in coda"
+     },
+     {
+      "passo": "Scelta del profilo dell'impresa (Gestione abilitazioni) o indicazione della sua partita IVA nella gara",
+      "chi": "assoli",
+      "tipo": "automatizzabile",
+      "frequenza": "per_quesito",
+      "come_ridurre": null
+     },
+     {
+      "passo": "Ricerca della gara o RdO, apertura di RICHIESTA CHIARIMENTI, testo del quesito (massimo 30.000 caratteri, allegati fino a 6 MB secondo il manuale 2019) e invio",
+      "chi": "assoli",
+      "tipo": "automatizzabile",
+      "frequenza": "per_quesito",
+      "come_ridurre": "Testo preparato in automatico e controllato da una persona prima dell'invio (D-04)"
+     },
+     {
+      "passo": "Controllo delle risposte: notifica ed email di cortesia, sezione chiarimenti o documento pubblicato tra la documentazione di gara",
+      "chi": "assoli",
+      "tipo": "automatizzabile",
+      "frequenza": "periodica",
+      "come_ridurre": "Lettura automatica delle email di cortesia e della documentazione pubblica"
+     },
+     {
+      "passo": "L'ente (o Consip) risponde al singolo o pubblica le risposte",
+      "chi": "ente",
+      "tipo": "umano",
+      "frequenza": "per_quesito",
+      "come_ridurre": null
+     },
+     {
+      "passo": "Revoca o modifica della nomina quando cambia il rapporto con ASSOLI",
+      "chi": "impresa",
+      "tipo": "umano",
+      "frequenza": "periodica",
+      "come_ridurre": "Solo quando serve"
+     }
+    ],
+    "carico_impresa": "Una tantum: firmare la procura per ASSOLI; il legale rappresentante deve essere registrato con la sua identità digitale e nominare la persona di ASSOLI come Collaboratore (per le RdO MePA l'impresa deve anche essere abilitata alle categorie). Nel tempo: nulla per ogni quesito; aggiornare la nomina se cambiano categorie o persone; revocarla alla fine. Per le gare su piattaforma (Altri bandi) la nomina in piattaforma potrebbe non servire, perché il quesito lo invia un utente registrato [da verificare].",
+    "esito": "con_limiti",
+    "esito_spiegazione": "La piattaforma prevede esplicitamente una persona nominata dal legale rappresentante che opera «in nome e per conto» di uno o più operatori economici, con un solo accesso personale. I limiti: deve essere una persona fisica, non l'associazione; ogni impresa deve fare la nomina; resta da chiarire se una persona esterna all'impresa sia ammessa («di appartenenza», art. 7) e come il quesito risulti all'ente.",
+    "ostacoli": [
+     "L'utente è sempre una persona fisica (Regole art. 2 e 7): ASSOLI come ente non può avere un'utenza.",
+     "Le Regole (art. 7) parlano di utente che opera per l'operatore economico «di appartenenza»: non è chiaro se un esterno con procura sia ammesso.",
+     "Ogni impresa deve fare la nomina in piattaforma con il proprio legale rappresentante registrato con SPID/CIE.",
+     "Le RdO MePA sono accessibili solo se l'impresa è abilitata alle categorie e il Collaboratore è associato a quelle categorie; le RdO a invito le vedono solo gli invitati.",
+     "Il quesito nelle gare su piattaforma non risulta collegato esplicitamente a un'impresa: il rischio è che l'ente veda solo il nome della persona.",
+     "Accesso solo con SPID/CIE/CNS: ogni sessione richiede un'azione della persona.",
+     "Le Regole vietano l'uso di software che danneggiano o rallentano il Sistema (art. 14) e robots.txt chiude il sito ai robot (Disallow: /): l'automazione va valutata con i legali.",
+     "Ogni atto dell'utente è imputato «direttamente ed esclusivamente» all'impresa (art. 6 e 8): l'impresa risponde dei quesiti inviati da ASSOLI."
+    ],
+    "domande_legali": [
+     "Un Collaboratore MePA può essere una persona esterna all'impresa (socio o dipendente di ASSOLI) o l'art. 7 delle Regole («Operatore Economico di appartenenza») lo esclude?",
+     "Che atto deve rilasciare l'impresa: procura speciale (solo quesiti e richieste di chiarimento) o mandato; basta una scrittura privata firmata digitalmente o serve l'autentica notarile? Quale «piena prova documentale» chiede l'art. 6?",
+     "Il Collaboratore può inviare quesiti nelle gare «Altri bandi» o servono i ruoli di Procuratore/Compilatore, che riguardano l'offerta?",
+     "Un quesito inviato da un utente registrato senza indicare l'impresa vale come quesito dell'impresa? Va scritto nel testo «per conto di»?",
+     "Responsabilità di ASSOLI e dell'impresa (art. 6: manleva verso Consip e MEF) per i quesiti inviati.",
+     "Un sistema automatico che scrive e invia quesiti con l'utenza di una persona è compatibile con l'art. 14 delle Regole e con il robots.txt?",
+     "Trattamento dei dati personali della persona di ASSOLI che compare all'ente."
+    ],
+    "da_verificare": [
+     "Se il Collaboratore vede e usa la sezione RICHIESTA CHIARIMENTI delle gare su piattaforma per conto dell'impresa nominante (il wiki la descrive per «Utente registrato a Sistema o Legale Rappresentante»).",
+     "Che cosa mostra all'ente il «nome concorrente» del quesito: persona, impresa o entrambi.",
+     "Se il quesito nelle gare su piattaforma chiede di scegliere l'impresa (partita IVA) prima dell'invio o se si può inviare prima di «Avvia nuova partecipazione».",
+     "Se le nomine a Collaboratore valgono anche per le gare su piattaforma o solo per MePA/SDAPA/Convenzioni.",
+     "Limite al numero di imprese per cui una persona può essere Collaboratore: non trovato.",
+     "Dimensione massima degli allegati ai chiarimenti oggi (il manuale 2019 dice 6 MB; le Regole v1.2 parlano di 14 MB per l'Area Comunicazioni).",
+     "Figura «Operatore Delegato» (wiki e manuale 2019) e «Collaboratore»: se sono la stessa cosa nella versione attuale."
+    ],
+    "fonti": [
+     {
+      "url": "https://www.acquistinretepa.it/opencms/export/sites/acquistinrete/documenti/airpa/documentazione/Regole-Sistema-eProcurement-D.-Lgs.-36_v1.2-signed.pdf",
+      "cosa": "Regole del Sistema v1.2 (ottobre 2025): art. 2 Utente persona fisica e Registrazione; art. 4 Consip non intermediario; art. 6 utenti, collaboratori, «piena prova documentale», imputazione all'impresa; art. 7 registrazione personale e «Operatore Economico di appartenenza»; art. 8 imputabilità; art. 14 uso del Sistema; art. 50 gare ASP tramite legali rappresentanti"
+     },
+     {
+      "url": "https://wiki.acquistinretepa.it/index.php/Collaboratore",
+      "cosa": "Nomina del Collaboratore: utente già registrato, ricerca per nome, cognome e codice fiscale, categorie e attività, accettazione in Gestione abilitazioni, «operare per uno o più OE», firma sempre del legale rappresentante, revoca con il cestino"
+     },
+     {
+      "url": "https://wiki.acquistinretepa.it/index.php/Legale_Rappresentante",
+      "cosa": "Poteri del legale rappresentante da Registro imprese o «idonea documentazione»; per le gare basta la registrazione"
+     },
+     {
+      "url": "https://wiki.acquistinretepa.it/index.php/Abilitazione_ai_Mercati_Telematici",
+      "cosa": "Profili che operano «per uno o più OE»; Gestione abilitazioni con più ruoli per più OE; scelta del profilo con «>»"
+     },
+     {
+      "url": "https://wiki.acquistinretepa.it/index.php/Registrazione_e_autenticazione",
+      "cosa": "Registrazione personale con SPID/CIE/CNS; Collaboratori abilitabili solo se già registrati"
+     },
+     {
+      "url": "https://wiki.acquistinretepa.it/index.php/Partecipazione_ad_una_Gara",
+      "cosa": "Sezione RICHIESTA CHIARIMENTI (30.000 caratteri); «Utente registrato a Sistema o Legale Rappresentante»; Partita IVA dell'OE per cui si opera; ruoli Legale Rappresentante, Procuratore, Compilatore con PIN"
+     },
+     {
+      "url": "https://wiki.acquistinretepa.it/index.php/Risposta_RdO_MePA",
+      "cosa": "RdO: Legale Rappresentante e Collaboratore associati alla categoria; richiesta di chiarimenti dell'OE alla PA (30.000 caratteri); notifica ed email di cortesia"
+     },
+     {
+      "url": "https://wiki.acquistinretepa.it/index.php/Esame_delle_offerte_di_una_gara_in_ASP",
+      "cosa": "Lato ente: elenco richieste con «nome concorrente», risposta visibile solo all'OE richiedente, report .rtf"
+     },
+     {
+      "url": "https://wiki.acquistinretepa.it/index.php/Partecipazione_agli_Avvisi_di_indagine",
+      "cosa": "Avvisi: si partecipa come utente registrato, Legale Rappresentante o Collaboratore; non serve appartenere a un'impresa abilitata"
+     },
+     {
+      "url": "https://wiki.acquistinretepa.it/index.php/Operatore_Delegato",
+      "cosa": "Operatore Delegato autorizzato dal legale rappresentante ad attività operative in nome e per conto dell'impresa"
+     },
+     {
+      "url": "https://prefettura.interno.gov.it/sites/default/files/77/2024-09/guida_per_partecipanti_alle_gare_asp.pdf",
+      "cosa": "Manuale Consip «Partecipazione a una gara di altre P.A.» (04/02/2019): richiesta di chiarimenti con allegati fino a 6 MB; Operatore delegato che non firma né invia l'offerta"
+     },
+     {
+      "url": "https://www.marina.difesa.it/documentazione/gare/maricommi_ancona/Documents/ALL1_DISCIPLINARE%20DI%20GARA.pdf",
+      "cosa": "Disciplinare 2025 su piattaforma Consip: § 2.2 quesiti solo dalla sezione chiarimenti «previa registrazione»; § 15.1 procura in copia conforme per l'offerta firmata da procuratore"
+     }
+    ]
+   }
   },
   {
    "software": "DigitalPA acquistitelematici",
@@ -1217,7 +1838,150 @@
     "avvisi_software": 85,
     "enti": 371
    },
-   "fattibilita_automazione": 3
+   "fattibilita_automazione": 3,
+   "scenario_assoli": {
+    "terzo_ammesso": "si",
+    "terzo_spiegazione": "Il Regolamento dice: «L'operatore ottiene l'utenza attraverso il legale rappresentante, ovvero un procuratore (generale o speciale) abilitato a presentare offerta» e l'operatore «si obbliga a dare per rato e valido l'operato compiuto dai titolari e/o utilizzatori delle utenze riconducibili» a lui. Dopo l'aggiornamento di luglio 2026 ogni persona entra con SPID/CIE e, al primo accesso, sceglie «Crea nuovo fornitore» (diventa Manager), «Richiedi accesso a fornitore esistente» (con il codice fiscale dell'impresa; il Manager accetta) o «Ho già un account». La guida dice anche che un utente già associato può usare «Richiedi accesso a fornitore» per un altro operatore, utile «quando un utente deve operare sulla piattaforma per conto di più aziende». Non si chiede che l'utente sia dipendente dell'impresa: una persona di ASSOLI può chiedere l'accesso [da verificare che non ci siano controlli]. L'utente è sempre una persona fisica con SPID/CIE: l'associazione come persona giuridica non può essere utente (salvo SPID professionale per persona giuridica, citato solo come pulsante «Usa SPID Professionale»: uso per un terzo non_detto). Livelli di permesso diversi tra utenti: non_detto. Attenzione: la versione del Regolamento nel disciplinare CNPADC dice che la registrazione si fa «per mezzo del proprio Legale Rappresentante» (art. 5 c. 1): il testo cambia da ente a ente.",
+    "procura": "non_detto per la piattaforma. Il Regolamento nomina il «procuratore (generale o speciale) abilitato a presentare offerta» come chi ottiene l'utenza, ma nessuna guida pubblica chiede di caricare la procura quando si chiede l'accesso: l'unico controllo descritto è l'approvazione del Manager dell'impresa da «Gestione utenti fornitore» (accetta, rifiuta, revoca, riattiva). La procura serve nelle gare per firmare domanda e offerta («titolare o legale rappresentante o procuratore», disciplinare CNPADC), non per il quesito. Forma (notarile o scrittura privata con firma digitale), firmatario, durata e rinnovo: non_detto, domande per i legali. Il gestore non verifica atti: verifica solo l'identità SPID/CIE.",
+    "multi_impresa": "si",
+    "multi_impresa_spiegazione": "Sì per documento: «Richiedi accesso a fornitore» consente a un utente già associato di essere associato «anche a un ulteriore operatore economico», ad esempio «quando un utente deve operare sulla piattaforma per conto di più aziende»; ogni associazione va approvata dal Manager di quella impresa. Come si passa da un'impresa all'altra dopo il login: non_detto (la guida dice solo che negli accessi successivi l'utente va alla propria area riservata). La scelta al primo accesso si fa «sulla specifica piattaforma»: ogni ente ha la sua istanza (es. sua-mbcmm.acquistitelematici.it, crui.acquistitelematici.it), quindi richiesta e approvazione vanno probabilmente ripetute per ogni ente e per ogni impresa [da verificare]. NetworkPA è un servizio commerciale in abbonamento per replicare l'iscrizione agli albi e avere un «account unificato» sugli albi sincronizzati: non tratta deleghe a terzi né quesiti.",
+    "mittente_quesito": "Il quesito si invia con «Invia quesito» nei «Dettagli» della procedura, «previa registrazione» ed entro il termine; le risposte di interesse generale sono pubblicate numerate nell'«Elenco chiarimenti» leggibile senza login (disciplinare CNPADC; schede pubbliche CRUI e Monza). Mittente formale: l'operatore economico, perché ogni azione degli utenti «si intenderà... direttamente imputabile all'operatore registrato» (Regolamento). Se l'ente veda il nome della persona che ha inviato: non_detto. ASSOLI non compare, salvo che lo si scriva nel testo. Campi del modulo quesito e firma: non_detto (nessuna fonte chiede la firma).",
+    "passi": [
+     {
+      "passo": "L'impresa conferisce la procura (o il mandato) ad ASSOLI e indica la persona fisica di ASSOLI",
+      "chi": "impresa",
+      "tipo": "umano",
+      "frequenza": "per_impresa",
+      "come_ridurre": "Modello unico di procura dei legali, valido per tutte le piattaforme e gli enti"
+     },
+     {
+      "passo": "L'impresa, se non è già registrata su quella piattaforma, entra con SPID/CIE e fa «Crea nuovo fornitore» (diventa Manager), compilando contatti e sede",
+      "chi": "impresa",
+      "tipo": "umano",
+      "frequenza": "per_ente",
+      "come_ridurre": "ASSOLI prepara i dati; in alternativa ASSOLI crea il fornitore [domanda legale]"
+     },
+     {
+      "passo": "La persona di ASSOLI entra con il proprio SPID/CIE sulla piattaforma dell'ente e fa «Richiedi accesso a fornitore esistente» (prima impresa) o «Richiedi accesso a fornitore» (imprese successive) con il codice fiscale dell'impresa",
+      "chi": "assoli",
+      "tipo": "semi",
+      "frequenza": "per_ente",
+      "come_ridurre": "Login umano, poi il resto si può guidare; una richiesta per impresa"
+     },
+     {
+      "passo": "Il Manager dell'impresa accetta la richiesta da «Gestione utenti fornitore»",
+      "chi": "impresa",
+      "tipo": "umano",
+      "frequenza": "per_ente",
+      "come_ridurre": "Avviso all'impresa con il link diretto; un solo clic, ma va fatto su ogni piattaforma di ente [da verificare]"
+     },
+     {
+      "passo": "La persona di ASSOLI entra con SPID/CIE (nessuna credenziale condivisa) e sceglie l'impresa per cui operare",
+      "chi": "assoli",
+      "tipo": "semi",
+      "frequenza": "per_sessione",
+      "come_ridurre": "Raggruppare i quesiti per sessione; il modo di cambiare impresa non è documentato"
+     },
+     {
+      "passo": "Apertura della procedura, «Invia quesito», scrittura del testo e invio entro il termine",
+      "chi": "assoli",
+      "tipo": "automatizzabile",
+      "frequenza": "per_quesito",
+      "come_ridurre": "Browser automatico dopo il login umano; Regolamento silente sull'automazione, ma l'uso deve restare in buona fede e senza pregiudizio al Sistema"
+     },
+     {
+      "passo": "Salvataggio della conferma di invio",
+      "chi": "assoli",
+      "tipo": "automatizzabile",
+      "frequenza": "per_quesito",
+      "come_ridurre": null
+     },
+     {
+      "passo": "L'ente risponde; le risposte di interesse generale finiscono nell'«Elenco chiarimenti» pubblico",
+      "chi": "ente",
+      "tipo": "umano",
+      "frequenza": "per_quesito",
+      "come_ridurre": null
+     },
+     {
+      "passo": "Raccolta della risposta dall'Elenco chiarimenti pubblico",
+      "chi": "assoli",
+      "tipo": "automatizzabile",
+      "frequenza": "per_quesito",
+      "come_ridurre": "Pagine pubbliche senza login; robots.txt permissivo (CRUI vieta solo /registrazione)"
+     },
+     {
+      "passo": "Revoca dell'accesso della persona ASSOLI quando la procura cessa («Revoca accesso»)",
+      "chi": "impresa",
+      "tipo": "umano",
+      "frequenza": "periodica",
+      "come_ridurre": "Scadenza scritta nella procura e promemoria all'impresa"
+     }
+    ],
+    "carico_impresa": "Una tantum: firmare la procura. Per ogni piattaforma di ente dove serve: essere registrata come fornitore con SPID/CIE (Manager) e accettare la richiesta di accesso della persona ASSOLI in «Gestione utenti fornitore». Nel tempo: accettare nuove richieste per nuovi enti, revocare l'accesso alla fine. Il carico per ente è piccolo (un accesso e un clic), ma si ripete.",
+    "esito": "con_limiti",
+    "esito_spiegazione": "È la piattaforma più vicina allo scenario: il Regolamento nomina il procuratore e la guida prevede in chiaro che una persona operi «per conto di più aziende» con approvazione del Manager. Restano limiti: l'impresa deve registrarsi e approvare l'accesso su ogni istanza di ente, l'utente è una persona fisica e non l'associazione, e il quesito risulta dell'impresa.",
+    "ostacoli": [
+     "Scelta e approvazione al primo accesso «sulla specifica piattaforma»: probabilmente una per ogni ente e per ogni impresa",
+     "L'impresa deve essere già registrata sull'istanza dell'ente (Manager) per approvare l'accesso",
+     "L'associazione non può essere utente come persona giuridica: serve una persona fisica con SPID/CIE",
+     "Testo del Regolamento diverso tra enti: in alcuni la registrazione è «per mezzo del proprio Legale Rappresentante» e le credenziali sono «strettamente personali»",
+     "Il Regolamento lega il procuratore all'essere «abilitato a presentare offerta»: una procura limitata ai quesiti potrebbe non bastare [domanda legale]",
+     "Modo di cambiare impresa in sessione e livelli di permesso non documentati"
+    ],
+    "domande_legali": [
+     "Una procura limitata ai quesiti basta, o il Regolamento («procuratore... abilitato a presentare offerta») richiede una procura che includa il potere di fare offerte?",
+     "Procura generale o speciale, notarile o scrittura privata con firma digitale? Chi la firma per l'impresa e per ASSOLI?",
+     "La procura va data ad ASSOLI (persona giuridica) con indicazione della persona fisica che opera, o direttamente alla persona?",
+     "Con la clausola «dare per rato e valido l'operato» degli utenti, quali rischi corre l'impresa e quale manleva deve dare ASSOLI?",
+     "La persona di ASSOLI può creare il fornitore per l'impresa e diventarne Manager, o deve farlo il legale rappresentante (art. 5 c. 1 nella versione CNPADC)?",
+     "Il quesito inviato tramite ASSOLI conta come chiarimento dell'operatore economico (art. 88 d.lgs. 36/2023) anche se l'impresa non partecipa poi alla gara? [da verificare]",
+     "Va detto all'ente che il quesito è scritto da ASSOLI per conto dell'impresa?"
+    ],
+    "da_verificare": [
+     "Se richiesta di accesso e approvazione del Manager valgano per una sola istanza di ente o per tutte",
+     "Come si passa da un'impresa all'altra dopo il login",
+     "Se esistono livelli di permesso per gli utenti associati",
+     "Se l'ente vede il nome della persona che ha inviato il quesito",
+     "Campi del modulo «Invia quesito» e se chiede firma o allegati",
+     "Se lo SPID professionale per persona giuridica (tipo 4) possa essere usato da un terzo come ASSOLI",
+     "Se ci sono controlli sul legame tra la persona che chiede l'accesso e l'impresa (oltre al Manager)"
+    ],
+    "fonti": [
+     {
+      "url": "https://helpcenter.digitalpa.net/acquisti-telematici/v11-0/it/frontend/elenco-fornitori/guida-alla-registrazione-preliminare.html?culture=it",
+      "cosa": "Guida registrazione (aggiornamento 27-31/07/2026): scelta al primo accesso «sulla specifica piattaforma»; Crea nuovo fornitore, Richiedi accesso a fornitore esistente, Manager, Gestione utenti fornitore (accetta, rifiuta, revoca, riattiva); «Richiedi accesso a fornitore» per operare «per conto di più aziende»"
+     },
+     {
+      "url": "https://sua-mbcmm.acquistitelematici.it/regolamento-eprocurement",
+      "cosa": "Regolamento: utenza tramite legale rappresentante o «procuratore (generale o speciale) abilitato a presentare offerta»; «dare per rato e valido l'operato» degli utenti; art. 5 c. 2 poteri; art. 6 uso dell'account; art. 8 Area Messaggistica; NetworkPA"
+     },
+     {
+      "url": "https://www.cnpadc.it/sites/default/files/allegati/2026/07/Disciplinare%20telematico.pdf",
+      "cosa": "Disciplinare telematico (luglio 2026): art. 5 c. 1 registrazione «per mezzo del proprio Legale Rappresentante»; art. 6 c. 1 credenziali personali; domanda firmata da titolare, legale rappresentante o procuratore; «Invia quesito» nei Dettagli, previa registrazione ed entro il termine; risposte pubbliche"
+     },
+     {
+      "url": "https://crui.acquistitelematici.it/tender/182",
+      "cosa": "Scheda pubblica: termine quesiti, Elenco chiarimenti numerato senza login; istanza dell'ente"
+     },
+     {
+      "url": "https://sua-mbcmm.acquistitelematici.it/tender/438",
+      "cosa": "Scheda pubblica: chiarimenti solo tramite il canale «Quesiti»"
+     },
+     {
+      "url": "https://news.digitalpa.it/wp-content/uploads/2023/11/Guida-NetworkPA-La-rete-di-appalti-piu-grande-dItalia.pdf",
+      "cosa": "Guida NetworkPA (2023): servizio in abbonamento, «account unificato» per gli Albi Fornitori sincronizzati; niente su deleghe a terzi"
+     },
+     {
+      "url": "https://crui.acquistitelematici.it/robots.txt",
+      "cosa": "Disallow solo /registrazione"
+     },
+     {
+      "url": "https://www.agid.gov.it/sites/agid/files/2026-01/Allegato_2_Regole_PAD_Checklist.pdf",
+      "cosa": "Regole tecniche AgID PAD 2.0: [3.3.1.2-6] profilo legale rappresentante o delegato dell'operatore economico"
+     }
+    ]
+   }
   },
   {
    "software": "Aflink",
@@ -1494,7 +2258,154 @@
     "avvisi_software": 48,
     "enti": 433
    },
-   "fattibilita_automazione": 2
+   "fattibilita_automazione": 2,
+   "scenario_assoli": {
+    "terzo_ammesso": "si",
+    "terzo_spiegazione": "Aflink prevede più utenti per lo stesso operatore. Dopo la prima registrazione «i nuovi utenti ad esso riferiti potranno registrarsi selezionando il Codice Fiscale Ditta / Partita IVA di riferimento, dichiarando la necessità di operare per conto dell'Operatore selezionato» (Guida SardegnaCAT, p. 3). Chi registra può essere il «Legale Rappresentante o Procuratore» con il potere di agire per l'operatore (Disciplina SardegnaCAT art. 4 c.4). Ogni utente compie solo le attività per cui ha i poteri e «deve darne piena prova documentale» (art. 4 c.1). L'utente è sempre una persona fisica: «Ciascuna persona fisica che intende accedere [...] quale Utente in nome e per conto della propria [...] Operatore Economico di appartenenza, è tenuta preventivamente a registrarsi» (art. 5 c.1). Quindi l'associazione come persona giuridica non può essere utente di un'impresa: può esserlo una persona di ASSOLI. Nessun testo dice che l'utente debba essere dipendente dell'impresa; la parola «di appartenenza» (art. 5 c.1) lascia un dubbio per i legali. Non esiste una figura di «intermediario» o «delegato solo per i quesiti»: l'utente aggiunto ha i permessi dell'operatore (salvo eventuale validazione del gestore). La funzione «Gestione Utenti» per creare utenti esiste solo per gli aggiudicatari di convenzioni (profilo Responsabile Ordinativi).",
+    "procura": "La piattaforma non chiede di caricare una procura durante la registrazione: il modulo chiede i dati della persona (nome, cognome, codice fiscale, email, «Qualifica» da menu a tendina) e, in prima registrazione, il PDF di riepilogo firmato digitalmente, con firma che «deve necessariamente appartenere all'utente che sta effettuando la registrazione» (Guida SardegnaCAT step 3 e 5; SIAPS §2.3 e §2.5). Per i nuovi utenti di un operatore già registrato la firma del PDF è chiesta solo «in caso di prima registrazione»: se valga per loro è non_detto. La Disciplina chiede di poter dare «piena prova documentale» dei poteri (art. 4 c.1), ma non dice dove si carica la procura né se il gestore la controlla: non_detto. Esiste una sezione «Documentazione» nell'anagrafica, ma serve per albi e abilitazioni. L'unico controllo documentato è la notifica: ogni nuova registrazione «viene notificata all'indirizzo PEC dell'Operatore Economico interessato» (Guida p. 3); per alcuni dati il gestore può validare e nel frattempo limitare i permessi. Tipo di atto (generale o speciale, notarile o scrittura privata con firma digitale), chi lo firma e durata: non_detto, da definire con i legali. La registrazione dell'utente vale a tempo indeterminato fino a disattivazione o revoca (art. 5 c.2); la revoca di un legale rappresentante va comunicata alla CRC RAS (art. 4 c.5): per il procuratore nulla è detto.",
+    "multi_impresa": "non_detto",
+    "multi_impresa_spiegazione": "Nessun manuale descrive un utente collegato a più operatori o un comando per passare da un'impresa all'altra. C'è un indizio contrario: se si tenta di registrarsi di nuovo «con un codice fiscale utilizzato precedentemente» compare «L'utente inserito risulta già registrato a sistema» (Guida SardegnaCAT, §Utente già registrato). Sembra quindi che una persona (codice fiscale) possa avere un solo account per istanza, legato a un solo operatore. Se è così, una persona di ASSOLI potrebbe servire una sola impresa per istanza, e per N imprese servirebbero N persone diverse di ASSOLI. Inoltre ogni istanza Aflink (SardegnaCAT, SIAPS, GIADA, ecc.) ha registrazione separata: le registrazioni sono per impresa e per istanza. Da verificare con l'assistenza del gestore.",
+    "mittente_quesito": "Il quesito parte dall'account dell'utente collegato, che appartiene a un operatore. Lato ente (manuale Aflink per stazioni appaltanti di Puntozero) l'elenco dei quesiti mostra la colonna «Operatore Economico» e il dettaglio mostra il «Richiedente» e la «Domanda Originale»; la risposta va «esclusivamente all'Operatore Economico che lo ha inviato», e se pubblicata è visibile a tutti senza nome (l'ente può modificare il testo per togliere dati). Le email di notifica vanno all'utente che ha posto il quesito (manuale GIADA). Quindi l'ente vede l'impresa; ASSOLI compare solo se è scritta nel testo o se l'ente guarda il nome dell'utente (se il nome dell'utente sia mostrato all'ente: non_detto). Gli atti dell'utente sono «direttamente imputabili all'Operatore Economico [...] di appartenenza dell'Utente» (Disciplina art. 4 c.2).",
+    "passi": [
+     {
+      "passo": "L'impresa decide di aderire e firma la procura (o delega) a favore di una persona fisica di ASSOLI, con poteri almeno per i quesiti sulla piattaforma",
+      "chi": "impresa",
+      "tipo": "umano",
+      "frequenza": "per_impresa",
+      "come_ridurre": "Modello unico di procura preparato dai legali, firmato digitalmente dal legale rappresentante in pochi minuti"
+     },
+     {
+      "passo": "Se l'impresa non è ancora registrata sull'istanza: la persona di ASSOLI (come procuratore) registra l'operatore, compila i dati dell'impresa con la PEC dell'impresa e firma il PDF di riepilogo con la propria firma digitale",
+      "chi": "assoli",
+      "tipo": "semi",
+      "frequenza": "per_ente",
+      "come_ridurre": "Dati dell'impresa raccolti una volta in un file; firma dei PDF in lotto; antispam e accettazione restano umani"
+     },
+     {
+      "passo": "Se l'impresa è già registrata: la persona di ASSOLI si registra come nuovo utente selezionando CF/partita IVA dell'impresa e «dichiarando la necessità di operare per conto» dell'operatore",
+      "chi": "assoli",
+      "tipo": "semi",
+      "frequenza": "per_ente",
+      "come_ridurre": "Stesso file di dati; il passo vale per ogni istanza Aflink e per ogni impresa"
+     },
+     {
+      "passo": "La piattaforma notifica la nuova registrazione alla PEC dell'impresa; l'impresa la riceve e non si oppone",
+      "chi": "impresa",
+      "tipo": "umano",
+      "frequenza": "per_ente",
+      "come_ridurre": "Avvisare l'impresa prima, così la PEC non sorprende; nessuna azione richiesta se tutto è corretto"
+     },
+     {
+      "passo": "Eventuale validazione dei dati da parte del gestore, con permessi limitati nel frattempo",
+      "chi": "gestore",
+      "tipo": "umano",
+      "frequenza": "per_ente",
+      "come_ridurre": null
+     },
+     {
+      "passo": "Primo accesso e cambio password obbligatorio; conservazione delle credenziali",
+      "chi": "assoli",
+      "tipo": "automatizzabile",
+      "frequenza": "per_ente",
+      "come_ridurre": "Archivio cifrato delle credenziali; ricordare che sono personali (art. 6 c.1)"
+     },
+     {
+      "passo": "Approvazione del testo del quesito e indicazione dell'impresa per cui si invia",
+      "chi": "assoli",
+      "tipo": "umano",
+      "frequenza": "per_quesito",
+      "come_ridurre": "Testi tipo approvati una volta (D-04); l'impresa approva in anticipo l'elenco di gare o i criteri"
+     },
+     {
+      "passo": "Login con l'account legato a quell'impresa (terna o SPID della persona), ricerca della gara, «Per inviare un quesito sulla procedura clicca qui», testo, telefono, «Invia Quesito»",
+      "chi": "assoli",
+      "tipo": "automatizzabile",
+      "frequenza": "per_quesito",
+      "come_ridurre": "Con la terna nessun intervento umano; pause tra invii (art. 11 c.3)"
+     },
+     {
+      "passo": "L'ente lavora il quesito, risponde all'operatore ed eventualmente lo pubblica",
+      "chi": "ente",
+      "tipo": "umano",
+      "frequenza": "per_quesito",
+      "come_ridurre": null
+     },
+     {
+      "passo": "Lettura della risposta: email all'utente, «Miei quesiti», feed RSS se pubblicata; comunicazione all'impresa",
+      "chi": "assoli",
+      "tipo": "automatizzabile",
+      "frequenza": "per_quesito",
+      "come_ridurre": "Lettura automatica di email e RSS; riepilogo periodico all'impresa"
+     },
+     {
+      "passo": "Revoca: se l'impresa ritira la procura, disattivare l'utente di ASSOLI su ogni istanza",
+      "chi": "impresa",
+      "tipo": "umano",
+      "frequenza": "per_impresa",
+      "come_ridurre": "Procedura di revoca non documentata (da verificare con il gestore)"
+     }
+    ],
+    "carico_impresa": "Una tantum: firmare la procura per una persona di ASSOLI; se non è registrata, fornire i dati e la PEC (la registrazione la può fare il procuratore di ASSOLI); ricevere e lasciar passare la PEC di notifica di ogni nuova registrazione (una per istanza). Nel tempo: approvare in anticipo i criteri dei quesiti, ricevere i riepiloghi, comunicare la revoca della procura. Attenzione: le PEC e le email della piattaforma sull'operatore arrivano alla PEC dell'impresa, e gli atti dell'utente sono imputati all'impresa (art. 4 c.2).",
+    "esito": "con_limiti",
+    "esito_spiegazione": "Aflink ammette che un procuratore persona fisica operi per l'impresa e permette più utenti per impresa, quindi una persona di ASSOLI con procura può inviare quesiti a nome dell'impresa, e l'ente vede l'impresa come richiedente. I limiti: l'utente è solo persona fisica (non l'associazione), non c'è un luogo documentato per caricare la procura, e un indizio (codice fiscale «già registrato») fa pensare che una persona possa servire una sola impresa per istanza. Con molte imprese servono più persone di ASSOLI o la conferma del gestore che una persona possa avere più account.",
+    "ostacoli": [
+     "L'utente è solo una persona fisica (Disciplina art. 5 c.1): ASSOLI come persona giuridica non può essere utente dell'impresa.",
+     "Probabile limite di un account per codice fiscale per istanza («Utente già registrato»): una persona di ASSOLI per impresa.",
+     "Ogni istanza Aflink ha registrazione separata: il lavoro si moltiplica per imprese × istanze.",
+     "La firma digitale del PDF di registrazione deve essere della persona che registra: ogni persona di ASSOLI deve avere una firma digitale.",
+     "Nessuna funzione per gestire più imprese o cambiare impresa: un login (e una sessione) per ogni impresa.",
+     "Gli atti dell'utente sono imputati all'impresa (art. 4 c.2) e la CRC RAS può chiedere danni per violazioni della Disciplina: l'impresa si assume il rischio di ciò che fa ASSOLI.",
+     "Le credenziali sono personali e non cedibili (art. 6 c.1): non si possono usare le credenziali del legale rappresentante dell'impresa."
+    ],
+    "domande_legali": [
+     "La parola «di appartenenza» (Disciplina art. 5 c.1) esclude che l'utente sia una persona esterna all'impresa (un incaricato di ASSOLI) anche se munita di procura?",
+     "Che procura serve per inviare quesiti per conto dell'impresa: procura speciale limitata alle richieste di chiarimento, o procura generale ad operare sul Sistema (art. 4 c.4 parla dei «poteri di compiere [...] le attività che possono essere svolte sul Sistema»)? Basta una scrittura privata con firma digitale del legale rappresentante?",
+     "Un utente registrato per l'impresa ha di fatto anche i poteri di presentare offerte e di firmare documenti: come limitare la procura e proteggere l'impresa (art. 4 c.2: atti «direttamente imputabili» all'operatore)?",
+     "Un quesito inviato da un procuratore che non è dipendente dell'impresa, e che l'impresa non intende necessariamente seguire con un'offerta, è ricevibile ai sensi del disciplinare di gara?",
+     "Va indicato nel testo del quesito che è inviato da ASSOLI per conto dell'impresa? È opportuno o rischioso rispetto al divieto di comunicazioni promozionali (art. 11 c.4)?",
+     "Se ASSOLI gestisce molte imprese con un testo simile, c'è rischio che i quesiti siano letti come campagna promozionale (art. 11 c.4, sospensione 5-30 giorni) a danno delle imprese?",
+     "Come documentare la revoca della procura verso il gestore, visto che l'art. 4 c.5 prevede la comunicazione solo per la revoca del legale rappresentante?"
+    ],
+    "da_verificare": [
+     "Se una persona (stesso codice fiscale) può essere utente di più operatori sulla stessa istanza Aflink, e come (chiedere all'assistenza CRC RAS / So.Re.Sa.).",
+     "Valori del menu «Qualifica» nel modulo utente (c'è «Procuratore» o «Delegato»?).",
+     "Se i nuovi utenti di un operatore già registrato devono firmare digitalmente il PDF di registrazione.",
+     "Se il gestore chiede o controlla la procura e dove si carica (nessun campo documentato).",
+     "Se l'ente vede il nome dell'utente che ha inviato il quesito oltre alla ragione sociale.",
+     "Procedura per disattivare un utente aggiunto (revoca della procura) per le imprese non aggiudicatarie di convenzioni.",
+     "Se le regole valgono uguali sulle istanze diverse da SardegnaCAT (SIAPS, GIADA, VdA, Roma, Sport e Salute), che non pubblicano una disciplina d'uso."
+    ],
+    "fonti": [
+     {
+      "url": "https://crc.regione.sardegna.it/api/assets/735cf3f6-7142-4d36-9d24-58206c6730db",
+      "cosa": "Disciplina SardegnaCAT (DGR 63/13 del 3/12/2025): art. 4 c.1 poteri e «piena prova documentale», c.2 atti imputati all'operatore, c.4 «Legale Rappresentante o Procuratore», c.5 revoca; art. 5 c.1 utente persona fisica «di appartenenza», c.2 durata; art. 6 c.1 credenziali personali; art. 11 c.3-5 divieti e sospensioni"
+     },
+     {
+      "url": "https://crc.regione.sardegna.it/api/assets/cc3b0875-7404-4f58-8a38-63aef4ceb837",
+      "cosa": "Guida alla registrazione SardegnaCAT (1/7/2026): più utenti per operatore «per conto dell'Operatore selezionato», notifica alla PEC dell'operatore, campi utente con Qualifica e codice fiscale, firma del PDF dell'utente che registra, messaggio «Utente già registrato», Gestione Utenti solo per convenzioni"
+     },
+     {
+      "url": "https://portale.soresa.it/sites/default/files/2026-09/20260929_A3_Manuale_PA_Registrazione%20OE_Primo%20Accesso_Funzioni%20base_A01_0.pdf",
+      "cosa": "SIAPS: campi utente (Qualifica da menu, codice fiscale), firma del PDF in prima registrazione, utente cessato"
+     },
+     {
+      "url": "https://areacom.eu/sites/default/files/manuale-giada-formulazione-offerta.pdf",
+      "cosa": "GIADA: invio del quesito e notifiche email «All'Utente che ha posto il quesito» e ai referenti dell'ente; Miei quesiti"
+     },
+     {
+      "url": "https://aura.puntozeroscarl.it/portalegare/images/20240112_SA_Gestione%20quesiti%20e%20chiarimenti_PZ.pdf",
+      "cosa": "Manuale Aflink per stazioni appaltanti (Puntozero Aura, portale con template aflink): colonna «Operatore Economico», «Richiedente», «Domanda Originale», risposta solo all'operatore, pubblicazione facoltativa con testo modificabile"
+     },
+     {
+      "url": "https://puntozeroscarl.it/allegato/16750",
+      "cosa": "Guida registrazione OE Puntozero (Aflink): stessa struttura, Gestione Utenti solo per Responsabile Ordinativi delle convenzioni"
+     },
+     {
+      "url": "https://crc.regione.sardegna.it/faq",
+      "cosa": "FAQ SardegnaCAT: nessuna FAQ su procuratori o utenti di più imprese (lettura del 15/12/2026)"
+     }
+    ]
+   }
   },
   {
    "software": "Traspare",
@@ -1740,7 +2651,159 @@
     "avvisi_software": 43,
     "enti": 427
    },
-   "fattibilita_automazione": 3
+   "fattibilita_automazione": 3,
+   "scenario_assoli": {
+    "terzo_ammesso": "non_detto",
+    "terzo_spiegazione": "L'account Traspare è di una persona fisica (nome, cognome, data e luogo di nascita, codice fiscale, email ordinaria); poi, dalla pagina personale, la persona «abilita» il modulo «Operatore Economico» inserendo tipo iscrizione, partita IVA, codice fiscale, PEC ed email dell'impresa, confermati con un link alla PEC. Le fonti non dicono se questa persona debba essere il legale rappresentante, un dipendente o possa essere un terzo; non descrivono procuratori, delegati, utenti secondari o intermediari. Nel modulo Albo fornitori i «Dati anagrafici» della persona includono «eventuali sentenze e/o condanne personali»: sembra che il titolare dell'account sia trattato come rappresentante dell'impresa. L'associazione come persona giuridica non ha un account proprio: opera solo una persona fisica. AppaltiOK è un abbonamento dell'impresa e i servizi sono usabili «esclusivamente dal soggetto attivante»: non è uno strumento per intermediari.",
+    "procura": "non_detto per l'accesso e per i quesiti. Nella registrazione e nell'abilitazione come Operatore Economico non c'è un campo per caricare una procura; per l'Albo fornitori si caricano visura camerale e documento d'identità. La procura compare nei disciplinari per firmare la domanda: Beinasco chiede la firma «del legale rappresentante del concorrente o da un suo procuratore munito della relativa procura», con copia conforme della procura salvo che i poteri risultino dalla visura. Per il quesito il disciplinare chiede solo la registrazione. Forma, firma, verifica da parte del gestore, durata: non_detto.",
+    "multi_impresa": "non_detto",
+    "multi_impresa_spiegazione": "Le FAQ dicono che se la partita IVA è «già presente nel sistema» non si può continuare e si recuperano email e password della registrazione precedente: sembra un solo account per partita IVA. Se una stessa persona possa abilitare più moduli Operatore Economico (più imprese) nella sua pagina personale e passare dall'uno all'altro: non_detto. In assenza di conferme, una persona di ASSOLI dovrebbe avere un account (email diversa) per ogni impresa. Ogni ente ha il suo portale Traspare (sottodominio): le fonti indicano l'iscrizione per singola stazione appaltante oppure, con AppaltiOK (a pagamento, per l'impresa), a tutte le piattaforme Traspare in un'unica operazione; se un account vale da solo su tutti i portali Traspare: non_detto.",
+    "mittente_quesito": "Il quesito si invia con «RICHIESTA CHIARIMENTI» dall'area riservata dell'operatore economico; le risposte sono notificate alla PEC dell'operatore economico e compaiono nella scheda «chiarimenti» della gara. Per l'ente il richiedente è quindi l'operatore economico abilitato; se veda anche il nome della persona titolare dell'account: non_detto. ASSOLI non compare, salvo che lo scriva nel testo. Le domande e le risposte sono pubblicate in forma anonima (disciplinare Beinasco).",
+    "passi": [
+     {
+      "passo": "Firmare la procura (o delega) ad ASSOLI e indicare la persona di ASSOLI che terrà l'account",
+      "chi": "impresa",
+      "tipo": "umano",
+      "frequenza": "per_impresa",
+      "come_ridurre": "modello unico dei legali con firma digitale"
+     },
+     {
+      "passo": "Controllare se la partita IVA dell'impresa è già presente su Traspare (se sì, va gestito l'account esistente)",
+      "chi": "impresa",
+      "tipo": "umano",
+      "frequenza": "per_impresa",
+      "come_ridurre": "domanda nel modulo di adesione"
+     },
+     {
+      "passo": "Registrare l'account personale con email ordinaria dedicata, dati anagrafici e codice fiscale della persona di ASSOLI; superare il reCAPTCHA; aprire il link di attivazione via email",
+      "chi": "assoli",
+      "tipo": "semi",
+      "frequenza": "per_impresa",
+      "come_ridurre": "alias email per impresa; il reCAPTCHA resta umano"
+     },
+     {
+      "passo": "Abilitare il modulo «Operatore Economico» con tipo iscrizione, partita IVA, CF, PEC ed email dell'impresa e consenso privacy",
+      "chi": "assoli",
+      "tipo": "semi",
+      "frequenza": "per_impresa",
+      "come_ridurre": "dati presi dall'adesione"
+     },
+     {
+      "passo": "Aprire il link di verifica che arriva alla PEC dell'impresa",
+      "chi": "impresa",
+      "tipo": "umano",
+      "frequenza": "per_impresa",
+      "come_ridurre": "inoltro o accesso in lettura alla PEC dell'impresa"
+     },
+     {
+      "passo": "Iscriversi al portale Traspare del singolo ente (o all'Albo, con visura e documento d'identità) se richiesto; in alternativa AppaltiOK pagato dall'impresa",
+      "chi": "assoli",
+      "tipo": "semi",
+      "frequenza": "per_ente",
+      "come_ridurre": "verificare se l'account vale già su tutti i portali Traspare"
+     },
+     {
+      "passo": "Fare login (email e password, oppure SPID/CIE/CNS della persona) sul portale dell'ente",
+      "chi": "assoli",
+      "tipo": "semi",
+      "frequenza": "per_sessione",
+      "come_ridurre": "browser automatizzato solo se consentito dai termini d'uso"
+     },
+     {
+      "passo": "Inviare il quesito con «RICHIESTA CHIARIMENTI» nei termini della gara",
+      "chi": "assoli",
+      "tipo": "semi",
+      "frequenza": "per_quesito",
+      "come_ridurre": "testo preparato in automatico"
+     },
+     {
+      "passo": "Ricevere la risposta alla PEC dell'impresa e nella scheda chiarimenti",
+      "chi": "ente",
+      "tipo": "automatizzabile",
+      "frequenza": "per_quesito",
+      "come_ridurre": "lettura della scheda chiarimenti; inoltro automatico dalla PEC dell'impresa"
+     },
+     {
+      "passo": "Aggiornare dati e PEC dell'impresa nel profilo quando cambiano",
+      "chi": "impresa",
+      "tipo": "umano",
+      "frequenza": "periodica",
+      "come_ridurre": "ASSOLI aggiorna su segnalazione dell'impresa"
+     }
+    ],
+    "carico_impresa": "Una tantum: firmare la procura, comunicare se ha già un account Traspare, dare partita IVA, CF e PEC e aprire il link di verifica arrivato alla PEC; per gli Albi fornitori anche visura e documento d'identità. Nel tempo: ricevere le risposte nella sua PEC (o inoltrarle ad ASSOLI) e segnalare cambi di dati. Se già registrata, il suo account esistente blocca una nuova abilitazione con la stessa partita IVA.",
+    "esito": "con_limiti",
+    "esito_spiegazione": "Traspare separa la persona (account) dall'impresa (modulo Operatore Economico), quindi una persona di ASSOLI potrebbe tecnicamente tenere l'account di un'impresa, ma nessuna fonte dice che sia ammesso un terzo o prevede deleghe e procure. La regola di una partita IVA per account impedisce di affiancare ASSOLI a un'impresa già registrata, e più imprese sembrano richiedere più account. Serve conferma scritta di L&G Solution e il parere dei legali.",
+    "ostacoli": [
+     "Una sola registrazione per partita IVA: conflitto con imprese già registrate",
+     "Nessuna funzione documentata di utente aggiuntivo, delega o cambio impresa",
+     "Link di verifica alla PEC dell'impresa",
+     "Iscrizione per singolo ente o abbonamento AppaltiOK a carico dell'impresa e usabile solo dal «soggetto attivante»",
+     "Termini d'uso: uso «personale e non commerciale» del portale",
+     "reCAPTCHA in registrazione"
+    ],
+    "domande_legali": [
+     "Un quesito di chiarimento richiede una procura o basta un incarico semplice?",
+     "La persona di ASSOLI può essere titolare dell'account e rendere i dati anagrafici (compresi quelli su condanne personali, nel modulo Albo) per conto di un'impresa di cui non è rappresentante?",
+     "L'uso del portale da parte di ASSOLI per più imprese è compatibile con i termini d'uso («uso personale e non commerciale») e con il divieto di uso di AppaltiOK da parte di soggetti diversi dall'attivante?",
+     "Forma e contenuto della procura; chi firma (legale rappresentante con firma digitale)",
+     "Responsabilità e privacy tra ASSOLI, impresa e gestore"
+    ],
+    "da_verificare": [
+     "Se il titolare dell'account può essere esterno all'impresa (chiedere a L&G Solution solo con l'ok di Fabio)",
+     "Se una persona può abilitare più moduli Operatore Economico (più partite IVA) e come passa dall'uno all'altro",
+     "Se esistono utenti secondari o delegati per lo stesso operatore economico (req. AgID 3.3.1.2-6)",
+     "Se un account vale su tutti i portali Traspare o serve una registrazione per ente",
+     "Se l'ente vede il nome della persona oltre all'impresa",
+     "Testo completo dei termini d'uso dell'area riservata fornitori"
+    ],
+    "fonti": [
+     {
+      "url": "https://suaprovinciacosenza.traspare.com/employees/sign_up",
+      "cosa": "Modulo di registrazione (15/12/2026): account di persona fisica (nome, cognome, nascita, codice fiscale, email non PEC), reCAPTCHA, privacy, domicilio digitale"
+     },
+     {
+      "url": "https://suaprovinciacosenza.traspare.com/public_tutorial_and_manual",
+      "cosa": "FAQ: partita IVA «già presente nel sistema» blocca la procedura e rimanda al recupero dei dati della registrazione precedente; SPID/CIE/CNS con CF nel profilo; iscrizione per singola stazione appaltante o con AppaltiOK"
+     },
+     {
+      "url": "https://suaprovinciacosenza.traspare.com/fs_public_action?do=download_tutorial_and_manual&id=182",
+      "cosa": "Note operative iscrizione al portale: «Accesso Azienda / Libero Professionista», email ordinaria, link di attivazione"
+     },
+     {
+      "url": "https://www.fondoforte.it/wp-content/uploads/2024/03/All.-2-Note-Operative-Iscrizione-Albo-Fornitori.pdf",
+      "cosa": "Note operative Traspare: pagina personale con moduli, «ABILITA» Operatore Economico (tipo iscrizione, partita IVA, CF, PEC, email), link di verifica via PEC; modulo Albo con dati anagrafici e condanne personali, visura e documento d'identità"
+     },
+     {
+      "url": "https://suaprovinciacosenza.traspare.com/fs_public_action?do=download_tutorial_and_manual&id=163",
+      "cosa": "Scheda AppaltiOK: iscrizione unificata a tutte le piattaforme Traspare, abbonamento annuale, servizi usabili «esclusivamente dal soggetto attivante»"
+     },
+     {
+      "url": "https://www.esteri.it/wp-content/uploads/2025/11/istruzioni-operative-piattaforma.pdf",
+      "cosa": "Manuale operativo gara telematica (MAECI, 2025): account personale associato all'impresa abilitata; art. 5 «RICHIESTA CHIARIMENTI», risposte alla PEC dell'operatore e nella scheda chiarimenti"
+     },
+     {
+      "url": "https://prefettura.interno.gov.it/sites/default/files/23/2024-08/br6-all-6_manuale_operativo.pdf",
+      "cosa": "Stesso manuale (Prefettura, 2024): credenziali (e-mail e password) «associate all'impresa abilitata»"
+     },
+     {
+      "url": "https://comune.beinasco.to.it/wp-content/uploads/sites/78/2025/11/Disciplinare-gara.pdf",
+      "cosa": "Disciplinare su Traspare: quesiti previa registrazione, pubblicati in forma anonima; istanza firmata dal legale rappresentante o da un procuratore con copia conforme della procura"
+     },
+     {
+      "url": "https://suaprovinciacosenza.traspare.com/legal_notices",
+      "cosa": "Termini e condizioni d'uso: «uso personale e non commerciale», riservatezza dei codici identificativi"
+     },
+     {
+      "url": "https://www.agid.gov.it/sites/agid/files/2024-07/regole_tecniche_e-procurement.pdf",
+      "cosa": "Regole tecniche AgID (det. 137/2023), req. 3.3.1.2-6: profilo «legale rappresentante o suo delegato» per l'OE"
+     },
+     {
+      "url": "https://www.agid.gov.it/sites/default/files/repository_files/regole_tecniche_-_faq_v0.9.pdf",
+      "cosa": "FAQ AgID, punto 3.5: deleghe dell'utente principale dell'OE"
+     }
+    ]
+   }
   },
   {
    "software": "Jaggaer (ex BravoSolution)",
@@ -2012,7 +3075,190 @@
     "avvisi_software": 121,
     "enti": 127
    },
-   "fattibilita_automazione": 3
+   "fattibilita_automazione": 3,
+   "scenario_assoli": {
+    "terzo_ammesso": "si",
+    "terzo_spiegazione": "Dipende dall'istanza, ma tutte quelle lette ammettono un procuratore. Invitalia: «Potranno registrarsi esclusivamente i legali rappresentanti degli Utenti esterni ovvero i procuratori di questi, muniti di idonei poteri» (Regolamento art. 4.1). Banca d'Italia, CDP e FS Sud Est: i moduli di adesione li firma il legale rappresentante o un procuratore, con la procura allegata. Il prodotto prevede un utente principale («Account Principale», «Super Utente») e sotto-utenze create da lui («Account Operativi», «utenze operative»), con diritti scelti per ruolo (manuale Autostrade; guida Becton Dickinson). Ma: Banca d'Italia ammette le utenze operative solo per «ulteriori soggetti nell'ambito della propria organizzazione» e queste «non possono spendere il nome dell'Operatore economico nei confronti della Banca» (Condizioni art. 3.9-3.10); CDP e Autostrade concedono gli Account Operativi su richiesta e possono rifiutarli; Invitalia non consente all'utente esterno «più di un nome utente» (art. 4.6). Quindi una persona di un'altra organizzazione può entrare come procuratore (account principale) dove il regolamento non chiede l'appartenenza; come sotto-utenza solo dove non c'è il limite «della propria organizzazione» (detto solo da Banca d'Italia; altrove non_detto). L'utente è una persona con username; l'associazione come persona giuridica non è prevista come utente di un'altra impresa (non_detto in modo esplicito). Nessuna figura di «intermediario».",
+    "procura": "Varia per istanza. Banca d'Italia: dopo i dati di registrazione si caricano Modulo 1 e 1bis firmati digitalmente «da un soggetto munito di poteri di rappresentanza dell'Impresa» e la procura in un campo apposito; «Qualora i poteri del firmatario non risultino dal certificato camerale, la procura dovrà essere firmata digitalmente dal rappresentante legale ovvero accompagnata da dichiarazione, firmata digitalmente dal rappresentante legale, che attesti la conformità all'originale»; la Banca verifica e abilita entro 16 giorni lavorativi (Istruzioni; Condizioni art. 3.6). CDP: Modulo di adesione firmato digitalmente dal legale rappresentante o procuratore, con «documentazione comprovante l'idoneità dei poteri (procura, delibera CDA, ecc.)». FS Sud Est: modulo firmato dal legale rappresentante o da un procuratore «munito di idonea Procura, da allegare al Modulo stesso». Invitalia e Acea: nessun caricamento di procura documentato per registrarsi (Invitalia chiede la firma digitale del legale rappresentante o procuratore per partecipare alle gare, art. 4.7). Per le sotto-utenze create dall'utente principale non serve procura: le crea l'impresa sotto la sua responsabilità. Tipo di procura (generale o speciale, notarile o no): non_detto; durata e rinnovo: non_detto.",
+    "multi_impresa": "non_detto",
+    "multi_impresa_spiegazione": "Ogni account eSOP appartiene a una sola organizzazione («sotto-utenze associate all'anagrafica aziendale principale», manuale Autostrade); nessun manuale descrive un comando per passare da un'impresa all'altra. Una persona di ASSOLI avrebbe quindi uno username diverso per ogni impresa e per ogni istanza (48 istanze nella base dati), con un login separato per ciascuna. Se lo stesso indirizzo email possa essere usato per più username è non_detto. Invitalia vieta all'utente esterno (l'impresa) di avere più di un nome utente: se l'impresa ha già un account, ASSOLI non può averne uno suo per quell'impresa. La guida Becton Dickinson sconsiglia di condividere lo stesso account tra più persone.",
+    "mittente_quesito": "Il quesito è un messaggio nell'«Area Messaggi» della RdO, inviato dall'account dell'operatore dopo «Esprimi interesse»/«Partecipa» (istruzioni Veritas e Banca d'Italia): l'ente lo riceve come messaggio dell'operatore economico. Se l'ente veda anche il nome dell'utente che scrive è non_detto. ASSOLI compare solo se è scritta nel testo. Invitalia: tutti gli atti compiuti con username e password sono attribuiti «incontestabilmente ed incondizionatamente al soggetto cui sono stati rilasciati e, per esso, all'Utente esterno rappresentato» (art. 4.6). Banca d'Italia: un messaggio da un'utenza operativa non spende il nome dell'operatore (art. 3.10): il suo valore come quesito dell'impresa è una domanda per i legali.",
+    "passi": [
+     {
+      "passo": "L'impresa firma la procura a favore di una persona fisica di ASSOLI (poteri per registrarsi e inviare chiarimenti)",
+      "chi": "impresa",
+      "tipo": "umano",
+      "frequenza": "per_impresa",
+      "come_ridurre": "Modello unico preparato dai legali; firma digitale del legale rappresentante"
+     },
+     {
+      "passo": "Scelta della via per ogni istanza: (a) ASSOLI registra l'impresa come procuratore se l'impresa non è registrata; (b) l'utente principale dell'impresa crea una sotto-utenza per la persona di ASSOLI se è già registrata e l'istanza lo permette",
+      "chi": "assoli",
+      "tipo": "umano",
+      "frequenza": "per_ente",
+      "come_ridurre": "Tabella delle 48 istanze con regole già lette (Banca d'Italia: solo propria organizzazione; Invitalia: un solo username)"
+     },
+     {
+      "passo": "(a) Registrazione dell'impresa: dati, PEC, partita IVA, fuso orario; scelta dello username",
+      "chi": "assoli",
+      "tipo": "automatizzabile",
+      "frequenza": "per_ente",
+      "come_ridurre": "Dati dell'impresa in un file; eventuale captcha da verificare"
+     },
+     {
+      "passo": "(a) Caricamento dei moduli di adesione firmati digitalmente e della procura (Banca d'Italia, CDP, FS Sud Est)",
+      "chi": "assoli",
+      "tipo": "semi",
+      "frequenza": "per_ente",
+      "come_ridurre": "Se la procura la firma il legale rappresentante, la stessa procura vale per tutte le istanze; moduli firmati in lotto da chi ha i poteri"
+     },
+     {
+      "passo": "(a) Verifica dei moduli e abilitazione (Banca d'Italia entro 16 giorni lavorativi; Invitalia e Acea subito)",
+      "chi": "gestore",
+      "tipo": "umano",
+      "frequenza": "per_ente",
+      "come_ridurre": null
+     },
+     {
+      "passo": "(b) L'utente principale dell'impresa entra in «Gestione Utenti», crea la sotto-utenza con l'email della persona di ASSOLI e le assegna i diritti RdO; dove serve, chiede all'ente l'abilitazione degli Account Operativi (CDP, Autostrade)",
+      "chi": "impresa",
+      "tipo": "umano",
+      "frequenza": "per_ente",
+      "come_ridurre": "Istruzioni passo passo fornite da ASSOLI; ruolo «solo quesiti» preparato una volta per istanza"
+     },
+     {
+      "passo": "(b) Approvazione dell'Account Operativo da parte dell'ente, che può rifiutarlo",
+      "chi": "ente",
+      "tipo": "umano",
+      "frequenza": "per_ente",
+      "come_ridurre": null
+     },
+     {
+      "passo": "Primo accesso, cambio password, conservazione delle credenziali per impresa e istanza",
+      "chi": "assoli",
+      "tipo": "automatizzabile",
+      "frequenza": "per_ente",
+      "come_ridurre": "Archivio cifrato; un account per impresa per istanza"
+     },
+     {
+      "passo": "Approvazione del testo e dell'impresa per cui si invia",
+      "chi": "assoli",
+      "tipo": "umano",
+      "frequenza": "per_quesito",
+      "come_ridurre": "Testi tipo approvati una volta (D-04)"
+     },
+     {
+      "passo": "Login con l'account di quell'impresa, «Esprimi interesse» sulla RdO, Messaggi → Crea messaggio → Invia messaggio",
+      "chi": "assoli",
+      "tipo": "automatizzabile",
+      "frequenza": "per_quesito",
+      "come_ridurre": "Pause tra invii; l'«Esprimi interesse» va prima approvato dall'impresa (effetti da chiarire)"
+     },
+     {
+      "passo": "L'ente risponde nell'Area Messaggi",
+      "chi": "ente",
+      "tipo": "umano",
+      "frequenza": "per_quesito",
+      "come_ridurre": null
+     },
+     {
+      "passo": "Lettura della risposta (notifica email con link, Messaggi ricevuti) e riepilogo all'impresa",
+      "chi": "assoli",
+      "tipo": "automatizzabile",
+      "frequenza": "per_quesito",
+      "come_ridurre": "Lettura automatica delle email di notifica; attenzione a Snam art. 6.2 sulla riproduzione dei contenuti"
+     },
+     {
+      "passo": "Controllo della PEC e dell'area messaggi dell'impresa (le comunicazioni si considerano ricevute lì, Invitalia art. 10.3-10.4)",
+      "chi": "impresa",
+      "tipo": "umano",
+      "frequenza": "periodica",
+      "come_ridurre": "ASSOLI inoltra all'impresa le comunicazioni ricevute sull'account"
+     },
+     {
+      "passo": "Revoca della procura: disattivazione della sotto-utenza o cambio dell'account principale",
+      "chi": "impresa",
+      "tipo": "umano",
+      "frequenza": "per_impresa",
+      "come_ridurre": "Disattivazione documentata solo per le sotto-utenze (manuale Autostrade)"
+     }
+    ],
+    "carico_impresa": "Una tantum: firmare la procura; per ogni istanza in cui è già registrata, creare una sotto-utenza per ASSOLI (pochi minuti, se l'istanza lo consente) o chiedere all'ente l'Account Operativo; dove ASSOLI registra l'impresa, eventualmente firmare i moduli di adesione (Banca d'Italia, CDP, FS Sud Est). Nel tempo: autorizzare gli «Esprimi interesse», seguire PEC e area messaggi (domicilio delle comunicazioni), revocare gli accessi quando la procura cessa. Su Invitalia l'impresa ha un solo username: se è già registrata dovrebbe cederlo, cosa che il regolamento considera mandato (art. 5.2) e che le altre regole vietano.",
+    "esito": "con_limiti",
+    "esito_spiegazione": "Il prodotto Jaggaer permette a un procuratore di registrare l'impresa e all'impresa di creare sotto-utenze con diritti limitati, quindi una persona di ASSOLI può inviare messaggi a nome dell'impresa su molte istanze. I limiti cambiano per istanza: Banca d'Italia accetta sotto-utenze solo interne all'impresa e senza potere di spendere il nome; Invitalia ammette un solo username per impresa; CDP e Autostrade possono rifiutare gli Account Operativi. Serve un account per ogni impresa e ogni istanza, e prima del messaggio un «Esprimi interesse».",
+    "ostacoli": [
+     "Banca d'Italia: le utenze operative sono solo per soggetti «nell'ambito della propria organizzazione» e «non possono spendere il nome» dell'operatore (art. 3.9-3.10).",
+     "Invitalia: un solo nome utente per impresa (art. 4.6): niente utente aggiuntivo per ASSOLI se l'impresa è già registrata.",
+     "CDP e Autostrade: gli Account Operativi si concedono su richiesta e l'ente può rifiutarli.",
+     "Un account per impresa per istanza (48 istanze), nessun cambio di impresa nello stesso login.",
+     "Il messaggio richiede prima «Esprimi interesse»/«Partecipa» sulla RdO, a nome dell'impresa.",
+     "Banca d'Italia: abilitazione fino a 16 giorni lavorativi dopo la verifica dei moduli e della procura.",
+     "Credenziali personali e non cedibili; la cessione a terzi vale come mandato (Invitalia art. 5.2) con le conseguenze a carico dell'impresa."
+    ],
+    "domande_legali": [
+     "Su Banca d'Italia un incaricato esterno (ASSOLI) può avere un'utenza operativa, visto il limite «nell'ambito della propria organizzazione»? Se no, deve essere l'account principale come procuratore?",
+     "Un messaggio inviato da un'utenza operativa che «non può spendere il nome» dell'operatore vale come richiesta di chiarimento dell'impresa?",
+     "Che procura serve per registrare l'impresa e inviare chiarimenti (speciale o generale; scrittura privata con firma digitale del legale rappresentante basta, come sembra per Banca d'Italia)? Come limitarla per non dare a ASSOLI il potere di presentare offerte?",
+     "Su Invitalia, se l'impresa è già registrata, esiste un modo lecito perché ASSOLI operi senza violare l'art. 4.6 (un solo username) e l'art. 5.2 (cessione = mandato)?",
+     "L'«Esprimi interesse» cliccato da ASSOLI per l'impresa crea obblighi o aspettative per l'impresa verso l'ente?",
+     "Firmando i moduli di adesione come procuratore, chi accetta le clausole vessatorie (Banca d'Italia Modulo 1bis): l'impresa o anche ASSOLI?",
+     "Va dichiarato nel messaggio che scrive ASSOLI per conto dell'impresa?"
+    ],
+    "da_verificare": [
+     "Se una stessa email o persona può avere username su più organizzazioni nella stessa istanza eSOP.",
+     "Se le altre istanze (Acea, Snam, FS Sud Est, Veritas, Autostrade) limitano le sotto-utenze ai soli interni dell'impresa come Banca d'Italia.",
+     "Se l'ente vede il nome dell'utente che ha scritto il messaggio oltre alla ragione sociale.",
+     "Se la sotto-utenza con diritti solo RdO può fare «Esprimi interesse» e inviare messaggi senza altri diritti.",
+     "Se Invitalia permette la sostituzione dell'username dell'impresa con quello di un procuratore esterno.",
+     "Durata e rinnovo della procura caricata (Banca d'Italia, CDP, FS Sud Est): non detto."
+    ],
+    "fonti": [
+     {
+      "url": "https://ingate.invitalia.it/esop/tle-host/public/invitalia/attach/regolamento.pdf",
+      "cosa": "Regolamento Invitalia: art. 4.1 solo legali rappresentanti o procuratori; 4.2 registrarsi non obbliga a partecipare; 4.6 un solo nome utente, atti attribuiti all'utente esterno; 5.2 divulgazione delle credenziali = mandato; 10.3-10.4 comunicazioni"
+     },
+     {
+      "url": "https://gareappalti.bancaditalia.it/esop/bdi-host/public/document/condizioni_generali_utilizzo.pdf",
+      "cosa": "Condizioni Banca d'Italia: art. 3.6 moduli firmati e 16 giorni lavorativi; 3.9 utenze operative «nell'ambito della propria organizzazione»; 3.10 non possono spendere il nome dell'operatore"
+     },
+     {
+      "url": "https://gareappalti.bancaditalia.it/esop/bdi-host/public/document/nuove_istruzioni_utilizzo_portale.pdf",
+      "cosa": "Istruzioni Banca d'Italia: campo per allegare la procura; procura firmata dal rappresentante legale o con dichiarazione di conformità; chiarimenti tramite «Messaggi»"
+     },
+     {
+      "url": "https://gareappalti.bancaditalia.it/esop/toolkit/DownloadProxy/582006?verify=15&oid=1105931&fileId=508340",
+      "cosa": "Disciplinare Banca d'Italia G012/26 §10: chiarimenti nell'area messaggi; per i non abilitati via PEC"
+     },
+     {
+      "url": "https://portaleacquisti.cdp.it/web/docs/Contratto%20di%20Registrazione.pdf",
+      "cosa": "CDP: Account Principale «munito di adeguati poteri»; Account Operativi su richiesta, a discrezione di CDP"
+     },
+     {
+      "url": "https://portaleacquisti.cdp.it/web/docs/come-diventare-fornitore/condizioni_utilizzo_portale.pdf",
+      "cosa": "Condizioni CDP: modulo di adesione firmato dal legale rappresentante o procuratore con documentazione dei poteri (procura, delibera CDA); Super Utente e sotto-utenti"
+     },
+     {
+      "url": "https://portaleacquisti.fssudest.it/attach/regolamento_accesso_portale_fse.pdf",
+      "cosa": "FS Sud Est art. 3.2: modulo di adesione firmato dal legale rappresentante o procuratore «munito di idonea Procura, da allegare al Modulo stesso»"
+     },
+     {
+      "url": "https://autostrade.bravosolution.com/attach/manuale_navigazione.pdf",
+      "cosa": "Manuale fornitore Autostrade (Jaggaer): Gestione Utenti, sotto-utenze create dall'utente principale, ruoli e diritti RdO, Utenti di Default «per conto della vostra organizzazione», Area Messaggi"
+     },
+     {
+      "url": "https://autostrade.bravosolution.com/attach/condizioni_generali.pdf",
+      "cosa": "Condizioni Autostrade art. 3.2 credenziali non cedibili; 3.4 Account Principale; 3.5 Account Operativi, rifiutabili dall'acquirente"
+     },
+     {
+      "url": "https://bectondickinson.bravosolution.com/esop/upv-host/public/bectondickinson/documents/Supplier_User_Management-Sub-users.pdf",
+      "cosa": "Guida del prodotto eSOP (istanza estera): Supplier Super User crea utenti e ruoli; sconsigliato condividere un account"
+     },
+     {
+      "url": "https://www.gruppoveritas.it/sites/default/files/2026-06/Istruzioni%20Operative_0.pdf",
+      "cosa": "Istruzioni Veritas: Area Messaggi della RdO per i chiarimenti, Crea messaggio → Invia messaggio"
+     }
+    ]
+   }
   },
   {
    "software": "SATER",
@@ -2294,7 +3540,174 @@
     "avvisi_software": 15,
     "enti": 357
    },
-   "fattibilita_automazione": 2
+   "fattibilita_automazione": 2,
+   "scenario_assoli": {
+    "terzo_ammesso": "si",
+    "terzo_spiegazione": "SATER non ha una figura di «delegato» o «intermediario». Ha solo gli «utenti» dell'operatore economico: un operatore può avere più utenti («È possibile inserire più utenti per uno stesso Operatore Economico? Sì, il sistema lo consente», webinar Intercent-ER del 19/10/2022). Un nuovo utente si aggiunge da solo: rifà la registrazione dall'area pubblica, inserisce il codice fiscale dell'impresa, il sistema la riconosce e compila i dati aziendali, e lui inserisce solo i propri dati nello step 3 «Utente» (stesso webinar). L'utente è sempre una persona fisica: il Regolamento dice che il fornitore si registra «a mezzo di un soggetto (persona fisica) dotato dei necessari poteri» (art. 5 c. 2). Lo stesso webinar parla di un procuratore registrato come utente e precisa che la «Qualifica» scelta nel modulo «non determina l'attribuzione di specifici ruoli e/o profili su SATER»: quindi ogni utente ha gli stessi poteri sulla piattaforma (offerte comprese). Le fonti non dicono se l'utente può essere una persona di un'altra organizzazione (non_detto) e non prevedono che l'associazione come persona giuridica sia utente di un'impresa: per ASSOLI opererebbe una persona fisica (es. il legale rappresentante o un incaricato di ASSOLI) registrata come utente di ogni impresa. Le «Funzioni di amministratore» servono solo a creare utenti «Responsabile Ordinativi» per le convenzioni (manuale Gestione anagrafica e utenza v1.1).",
+    "procura": "non_detto. La registrazione dell'utente non chiede né estremi né file della procura: lo step 3 chiede Nome, Cognome, Telefono, E-mail, Qualifica e Codice fiscale (dal 29/05/2026 anche Data di nascita) e nessuna fonte dice che Intercent-ER verifichi i poteri dell'utente di un operatore. Campi «Giusta procura per notaio, Del, Numero Rep., Raccolta Numero» compaiono solo in altri moduli (istanza MERER/SDA e richiesta Peppol, slide webinar 19/10/2022), e per il Mercato elettronico la documentazione va firmata dal legale rappresentante «o da un suo procuratore (in tal caso, è necessario allegare la procura)» (FAQ 2). Lo step 5 «Firma Documento» (PDF firmato digitalmente) vale «in caso di prima registrazione» dell'operatore: non è detto se si ripete per un utente aggiuntivo. Forma della procura, chi firma, durata e rinnovo: non_detto, da decidere con i legali. Le credenziali del nuovo utente arrivano alla sua e-mail e alla PEC dell'operatore (manuale di registrazione v1.2): l'impresa viene quindi informata, ma non approva.",
+    "multi_impresa": "si",
+    "multi_impresa_spiegazione": "Sì, previsto in modo esplicito per l'accesso con SPID/CIE/CNS: se l'utente «è associato a più di un Operatore Economico» sceglie con quale entrare; per cambiare operatore «dovrà prima effettuare il logout dal Sistema e poi procedere nuovamente all'accesso» (manuale di registrazione v1.2, par. 3.2). Non c'è un «cambio profilo» senza logout. Serve una registrazione come utente per ogni impresa; il controllo di unicità del codice fiscale è «per quell'Impresa» (manuale Gestione anagrafica), quindi lo stesso codice fiscale può stare in più imprese. Con le credenziali classiche (Codice di accesso, Nome utente, Password) non è detto se si riceve una terna per ogni impresa [da verificare]. Non serve una registrazione per ente: SATER è unico per tutti gli enti che lo usano. Una sola sessione attiva per utente (FAQ 1, n. 11).",
+    "mittente_quesito": "Il quesito parte a nome dell'operatore economico: nel modulo il sistema compila «Denominazione, Telefono e E-Mail» già indicati in registrazione (manuale Invio di un chiarimento v1.0). L'e-mail di riepilogo e quella della risposta vanno «all'Utente che lo ha inviato». Lato ente, l'elenco «Quesiti da Evadere» mostra «Titolo Bando, Operatore Economico» e la risposta si invia «al richiedente, cioè l'Operatore Economico» (manuale PA Gestione quesiti). Non è detto se l'ente veda il nome della persona che ha scritto; ASSOLI non compare, salvo che lo si scriva nel testo del quesito. Se pubblicato, il quesito compare nell'area Chiarimenti; non è detto se in forma anonima (lo decide il disciplinare).",
+    "passi": [
+     {
+      "passo": "Firmare la procura dell'impresa ad ASSOLI (e alla persona fisica che opererà) per inviare quesiti",
+      "chi": "impresa",
+      "tipo": "umano",
+      "frequenza": "per_impresa",
+      "come_ridurre": "Un unico modello di procura predisposto dai legali, da firmare digitalmente una sola volta."
+     },
+     {
+      "passo": "Se l'impresa non è ancora su SATER: registrarla (legale rappresentante o persona con i poteri, dati azienda, anti-spam, eventuale PDF firmato digitalmente)",
+      "chi": "impresa",
+      "tipo": "semi",
+      "frequenza": "per_impresa",
+      "come_ridurre": "ASSOLI prepara i dati; l'impresa firma solo il PDF. Molte imprese ICT sono già registrate."
+     },
+     {
+      "passo": "La persona di ASSOLI si registra come nuovo utente dell'impresa dall'area pubblica: codice fiscale dell'impresa (dati azienda compilati dal sistema), propri dati nello step 3, qualifica, presa visione privacy, operazione anti-spam",
+      "chi": "assoli",
+      "tipo": "semi",
+      "frequenza": "per_impresa",
+      "come_ridurre": "Il browser compila tutto; la persona risolve solo l'anti-spam e conferma. Nessuna azione dell'impresa."
+     },
+     {
+      "passo": "SATER invia le credenziali all'e-mail della persona e alla PEC dell'impresa; utente attivo subito",
+      "chi": "gestore",
+      "tipo": "automatizzabile",
+      "frequenza": "per_impresa",
+      "come_ridurre": "Lettura automatica della casella e-mail di ASSOLI. Avvisare l'impresa che riceverà una PEC con le credenziali."
+     },
+     {
+      "passo": "Primo accesso: cambio password obbligatorio (attività bloccante)",
+      "chi": "assoli",
+      "tipo": "automatizzabile",
+      "frequenza": "per_impresa",
+      "come_ridurre": "Password generata e salvata in un file 600 sul server."
+     },
+     {
+      "passo": "Approvazione del lotto di quesiti del giorno (regola D-04)",
+      "chi": "assoli",
+      "tipo": "umano",
+      "frequenza": "per_sessione",
+      "come_ridurre": "Un'unica approvazione per tutte le imprese e le gare."
+     },
+     {
+      "passo": "Accesso come utente di una impresa (credenziali dell'impresa, oppure SPID con scelta dell'operatore); per passare a un'altra impresa logout e nuovo accesso",
+      "chi": "assoli",
+      "tipo": "automatizzabile",
+      "frequenza": "per_sessione",
+      "come_ridurre": "Usare le credenziali classiche di ogni impresa: login automatico. Con SPID diventa umano a ogni cambio di impresa."
+     },
+     {
+      "passo": "Aprire il bando, controllare i chiarimenti già pubblicati, «Per inviare un quesito sulla procedura clicca qui», scrivere il testo (che può citare la procura e ASSOLI) e inviare",
+      "chi": "assoli",
+      "tipo": "automatizzabile",
+      "frequenza": "per_quesito",
+      "come_ridurre": "Invio in sequenza nella stessa sessione."
+     },
+     {
+      "passo": "SATER avvisa per e-mail i gestori dei quesiti e il compilatore del bando; l'ente lavora, evade e se vuole pubblica il quesito",
+      "chi": "ente",
+      "tipo": "umano",
+      "frequenza": "per_quesito",
+      "come_ridurre": null
+     },
+     {
+      "passo": "Lettura della risposta: e-mail all'utente che ha inviato e «Miei quesiti»",
+      "chi": "assoli",
+      "tipo": "automatizzabile",
+      "frequenza": "per_quesito",
+      "come_ridurre": "Lettura automatica di e-mail e pagine; riepilogo all'impresa."
+     },
+     {
+      "passo": "Manutenzione: cambio password periodico, attività bloccanti nuove, rischio di cessazione per inattività",
+      "chi": "assoli",
+      "tipo": "semi",
+      "frequenza": "periodica",
+      "come_ridurre": "Accesso periodico automatico con ogni utenza; persona solo per accettazioni nuove."
+     },
+     {
+      "passo": "Fine del mandato: cessare l'utente di ASSOLI (lo fa l'utente stesso con «Cessazione Utente»; se non può, l'impresa scrive a Intercent-ER)",
+      "chi": "assoli",
+      "tipo": "semi",
+      "frequenza": "per_impresa",
+      "come_ridurre": "ASSOLI si impegna a cessare l'utenza entro un termine dalla revoca."
+     }
+    ],
+    "carico_impresa": "Una tantum: firmare la procura; essere registrata su SATER (se non lo è già, con una registrazione fatta dal suo legale rappresentante); ricevere alla propria PEC la notifica con le credenziali del nuovo utente ASSOLI. Non deve creare né approvare l'utente: la persona di ASSOLI si aggiunge da sola. Nel tempo: niente, salvo rinnovo o revoca della procura; per togliere l'accesso, se ASSOLI non cessa l'utente, deve scrivere a Intercent-ER. Riceve le comunicazioni SATER alla sua PEC (Regolamento art. 5 c. 6).",
+    "esito": "con_limiti",
+    "esito_spiegazione": "Tecnicamente è possibile: una persona di ASSOLI può registrarsi come utente di più imprese senza che l'impresa faccia nulla sulla piattaforma, e inviare quesiti che partono a nome di ciascuna impresa. I limiti: nessuna fonte prevede un terzo esterno o una procura, l'utente ha pieni poteri (anche sulle offerte), le chiavi sono personali e ogni atto è imputato all'utente (art. 5 c. 5), e per cambiare impresa serve un nuovo login. ASSOLI non è visibile all'ente come tale.",
+    "ostacoli": [
+     "Nessuna figura di delegato o intermediario: ASSOLI opera come semplice utente dell'impresa, con gli stessi poteri di chiunque altro (la «Qualifica» non limita le funzioni), quindi anche sulle offerte: più di quanto serve per i quesiti.",
+     "Nessun controllo della procura da parte di Intercent-ER: la garanzia per l'impresa è solo la PEC con le credenziali e la procura firmata fuori dalla piattaforma.",
+     "La procura non si carica da nessuna parte: per i quesiti resta un documento esterno, citabile solo nel testo.",
+     "Una persona fisica per impresa (la stessa per tutte): niente accesso come persona giuridica ASSOLI.",
+     "Cambio impresa solo con logout e nuovo accesso; una sola sessione attiva per utente.",
+     "Le credenziali sono «personali» e non cedibili (art. 5 c. 5): non possono passare da una persona di ASSOLI a un'altra.",
+     "Revoca non immediata se l'utente ASSOLI non si cessa da solo: l'impresa deve scrivere a Intercent-ER."
+    ],
+    "domande_legali": [
+     "Che procura serve perché una persona di ASSOLI invii quesiti in nome e per conto dell'impresa: generale o speciale, notarile o scrittura privata con firma digitale? Serve anche il conferimento di poteri dentro ASSOLI (procura all'associazione e poi incarico alla persona, o procura diretta alla persona)?",
+     "Art. 5 c. 2 del Regolamento: un procuratore esterno all'impresa con poteri limitati ai quesiti è un «soggetto (persona fisica) dotato dei necessari poteri» per registrarsi come utente dell'operatore?",
+     "Su SATER l'utente ha pieni poteri anche sulle offerte: come si limita contrattualmente la procura ai soli quesiti e chi risponde di un uso oltre i limiti?",
+     "Art. 5 c. 5: le operazioni sono imputate all'utente «ad ogni effetto giuridico»: un quesito inviato da una persona di ASSOLI è un atto dell'impresa, di ASSOLI o della persona?",
+     "È opportuno (o necessario) che il testo del quesito dica che è inviato da ASSOLI per conto dell'impresa, con gli estremi della procura? L'ente può rifiutare un quesito inviato da un procuratore?",
+     "Lo stesso quesito inviato per più imprese nella stessa gara è ammesso?",
+     "Dati personali: la persona di ASSOLI riceve le comunicazioni dell'impresa e vede i suoi dati su SATER: serve un accordo sul trattamento dei dati tra impresa e ASSOLI?",
+     "Intercent-ER va informata dello schema prima di partire?"
+    ],
+    "da_verificare": [
+     "Se un utente aggiuntivo di un operatore già registrato deve ripetere lo step 5 «Firma Documento» (il manuale dice «in caso di prima registrazione»).",
+     "Se una persona utente di più imprese riceve una terna di credenziali per ogni impresa o una sola (con le credenziali classiche).",
+     "Quali valori ha l'elenco «Qualifica» (c'è «Procuratore»? un valore per soggetti esterni?).",
+     "Se l'ente vede il nome della persona che ha inviato il quesito oltre alla denominazione dell'operatore.",
+     "Se l'impresa (altri suoi utenti) vede nei «Miei quesiti» i quesiti inviati dall'utente ASSOLI.",
+     "Se Intercent-ER ammette come utenti persone esterne all'impresa: chiedere a info.intercenter@regione.emilia-romagna.it (richiede l'ok di Fabio, regola D-04).",
+     "Se i quesiti pubblicati sono anonimi: dipende dal disciplinare di ogni gara."
+    ],
+    "fonti": [
+     {
+      "url": "https://intercenter.regione.emilia-romagna.it/sistema-acquisti-sater/regolamenti/regolamento-duso-del-sistema/@@download/file/Regolamento%20di%20utilizzo%20SATER_2024_V1.0.pdf",
+      "cosa": "Regolamento di utilizzo SATER (12/03/2025): art. 5 c. 2 registrazione a mezzo di persona fisica con i poteri; c. 5 chiavi personali e imputazione degli atti all'utente; c. 6 comunicazioni alla PEC dell'operatore"
+     },
+     {
+      "url": "https://intercenter.regione.emilia-romagna.it/help/video/slide-webinar/ottobre-2022/domande_e_risposte_20221019.pdf",
+      "cosa": "Domande e risposte del webinar Intercent-ER del 19/10/2022: più utenti per operatore; nuovi utenti con registrazione dall'area pubblica e dati azienda compilati dal sistema; la Qualifica non attribuisce ruoli; caso del procuratore registrato come utente; cessazione utenze"
+     },
+     {
+      "url": "https://intercenter.regione.emilia-romagna.it/help/guide/manuali-oe/manuale-imprese-registrazione-e-funzioni-base/@@download/file",
+      "cosa": "Manuale OE Registrazione e accesso v1.2 (22/06/2023): step 3 Utente (campi), step 5 Firma documento «in caso di prima registrazione», credenziali all'e-mail dell'utente e alla PEC dell'operatore, par. 3.2 scelta dell'operatore con SPID e logout per cambiarlo"
+     },
+     {
+      "url": "https://intercenter.regione.emilia-romagna.it/help/guide/manuali-oe/manuale-imprese-gestione-anagrafica/@@download/file",
+      "cosa": "Manuale OE Gestione anagrafica e utenza v1.1 (25/05/2023): elenco utenti dell'operatore, cessazione utente, Funzioni di amministratore solo per Responsabile Ordinativi, controllo del codice fiscale per impresa"
+     },
+     {
+      "url": "https://intercenter.regione.emilia-romagna.it/help/guide/manuali-oe/11_sater_manualeoe_invio-di-un-chiarimento/@@download/file",
+      "cosa": "Manuale OE Invio di un chiarimento v1.0 (25/05/2023): Denominazione, Telefono, E-mail precompilati; e-mail all'utente che ha inviato"
+     },
+     {
+      "url": "https://intercenter.regione.emilia-romagna.it/help/guide/manuali-pa/16_sater_manualepa_gestione-quesiti-e-chiarimenti_20190416.pdf/@@download/file/16_SATER_ManualePA_Gestione%20quesiti%20e%20chiarimenti.pdf",
+      "cosa": "Manuale PA Gestione quesiti e chiarimenti: e-mail ai gestori dei quesiti, elenco con Titolo bando e Operatore Economico, risposta al richiedente «cioè l'Operatore Economico», pubblicazione facoltativa"
+     },
+     {
+      "url": "https://intercenter.regione.emilia-romagna.it/help/risorse-utili/faq/pdf-delle-faq/01_faq_registrazione-a-sater-gestione-utenza-problemi-di-accesso.pdf/@@download/file",
+      "cosa": "FAQ 1 (16/07/2025): sessione unica (n. 11), blocco e cessazione delle utenze (n. 12)"
+     },
+     {
+      "url": "https://intercenter.regione.emilia-romagna.it/help/risorse-utili/faq/pdf-delle-faq/02_faq_mercato-elettronico-procedura-di-abilitazione.pdf/@@download/file",
+      "cosa": "FAQ 2 Mercato elettronico: documenti firmati dal legale rappresentante o da un procuratore, con procura allegata (solo per l'abilitazione MERER)"
+     },
+     {
+      "url": "https://intercenter.regione.emilia-romagna.it/help/eventi-e-formazione/incontri-formativi-registrazioni-video/slide-webinar/ottobre-2022/presentazione_registrazioni-abilitazioni-sda-e-me-e-variazioni-anagrafiche-1.pdf/@@download/file",
+      "cosa": "Slide del webinar 19/10/2022: campi «Giusta procura per notaio, Del, Numero Rep., Raccolta Numero» nella richiesta Peppol e controlli su «Giusta Procura» nel rinnovo MERER/SDA"
+     },
+     {
+      "url": "https://intercenter.regione.emilia-romagna.it/piattaforme-telematiche/sistema-acquisti-sater/aggiornamenti-sater/pdf-degli-aggiornamenti/2026/release-4-2-4-20260529.pdf/@@download/file",
+      "cosa": "Release 4.2.4 (29/05/2026): eIDAS e campo Data di nascita nella registrazione utente"
+     }
+    ]
+   }
   },
   {
    "software": "START",
@@ -2593,7 +4006,169 @@
     "avvisi_software": 28,
     "enti": 149
    },
-   "fattibilita_automazione": 4
+   "fattibilita_automazione": 4,
+   "scenario_assoli": {
+    "terzo_ammesso": "si",
+    "terzo_spiegazione": "START prevede due figure. (1) Il «Procuratore»: nel modulo di iscrizione il campo «Ruolo» ha i valori «Legale rappresentante», «Procuratore» e «Membro di studio associato senza unico rappresentante legale»; il modulo chiede «i dati dell'impresa e del legale rappresentante / procuratore» (pagina di iscrizione letta il 15/12/2026). Chi iscrive l'impresa diventa «Utente primario». (2) L'«utenza secondaria» (modulo Multiutenza, manuale v2 novembre 2026): l'utente primario la crea indicando nome, cognome, e-mail ed eventuale «Business Unit»; l'utente secondario può partecipare alle gare «per conto della propria impresa» e usare il modulo comunicazioni; il manuale dice che le utenze secondarie consentono «ad un soggetto (utente secondario) di predisporre l'offerta per conto del legale rappresentante o procuratore dell'impresa». Le fonti non dicono se l'utente secondario deve essere un dipendente o può essere una persona di un'altra organizzazione (non_detto). Sono sempre persone fisiche: le Norme tecniche (art. 4 b) parlano di «un soggetto (persona fisica) dotato dei necessari poteri»; l'associazione come persona giuridica non può essere utente, ma una sua persona sì. Una Business Unit (testo libero, es. «ASSOLI») può isolare l'utenza ASSOLI per le offerte, non per i chiarimenti.",
+    "procura": "Solo dichiarata, non caricata. Nel modulo di iscrizione il procuratore indica «Procura: Numero, del (gg/mm/aaaa), tipo: nessuna / generale / speciale»; il modulo non ha campi per caricare file (nessun campo file nella pagina letta il 15/12/2026) e la guida del 2016 dice che per l'iscrizione non serve la firma digitale. Per l'utenza secondaria il manuale Multiutenza non chiede alcuna procura: la crea l'utente primario, e questo è il controllo dell'impresa. Nessuna fonte dice che il gestore verifichi la procura. La procura si allega solo in gara: la domanda è firmata dal legale rappresentante «o da un suo procuratore munito della relativa procura» con copia conforme allegata (disciplinare FST 2024, UniFi 2025), cosa che non riguarda i chiarimenti. Forma, firmatario, durata e rinnovo: non_detto, da decidere con i legali.",
+    "multi_impresa": "si",
+    "multi_impresa_spiegazione": "Sì. Il manuale «Accesso con identità digitale» prevede il «soggetto che possiede più di un profilo associato al suo codice fiscale»: dopo il login con SPID, CNS o CIE sceglie l'utenza, e poi con «Cambio profilo» passa a un'altra «senza la necessità di effettuare il logout». Serve un profilo per ogni impresa: un'utenza secondaria creata dall'utente primario di ciascuna impresa (con link di attivazione valido 168 ore). Con username e password ogni utenza ha le sue credenziali e il cambio impresa è un nuovo login [da verificare che lo stesso codice fiscale possa avere utenze secondarie in più imprese: il manuale lo fa supporre ma non lo dice]. Non serve una registrazione per ente: l'Indirizzario è unico per tutti gli enti toscani su START (Norme tecniche, art. 3).",
+    "mittente_quesito": "Il chiarimento si scrive dalla sezione «Chiarimenti» della gara con «Richiedi chiarimenti» (manuale partecipazione v3, novembre 2025). «Mittente e destinatari: vengono automaticamente compilati da Start sulla base dell'utente che sta componendo il chiarimento» (manuale Comunicazioni, luglio 2022). Nel dettaglio del messaggio l'ente vede «MITTENTE: Ragione sociale dell'OE» e «MESSAGGIO DA: la mail del mittente», cioè l'e-mail dell'utente (quindi l'indirizzo della persona di ASSOLI, se è un indirizzo ASSOLI). Non compare ASSOLI come soggetto, salvo che lo si scriva nel testo. Le risposte sono pubblicate con le richieste «in forma anonima» (disciplinare FST 2024).",
+    "passi": [
+     {
+      "passo": "Firmare la procura dell'impresa ad ASSOLI (e alla persona che opererà) per inviare richieste di chiarimento",
+      "chi": "impresa",
+      "tipo": "umano",
+      "frequenza": "per_impresa",
+      "come_ridurre": "Un unico modello predisposto dai legali, firmato digitalmente una volta."
+     },
+     {
+      "passo": "Se l'impresa non è su START: iscriverla all'Indirizzario (legale rappresentante o procuratore, dati impresa, categorie); PEC presa da INI-PEC",
+      "chi": "impresa",
+      "tipo": "semi",
+      "frequenza": "per_impresa",
+      "come_ridurre": "ASSOLI prepara i dati; l'impresa conferma la presa visione privacy. Nessuna firma digitale."
+     },
+     {
+      "passo": "L'utente primario dell'impresa entra in «Gestione utenze secondarie» > «Crea nuovo utente»: nome, cognome, e-mail della persona di ASSOLI, eventuale Business Unit (es. «ASSOLI», creata prima con «Crea nuova business unit»); conferma",
+      "chi": "impresa",
+      "tipo": "semi",
+      "frequenza": "per_impresa",
+      "come_ridurre": "Istruzioni passo passo di una pagina; circa 5 minuti. È l'unico passo che l'impresa deve fare sulla piattaforma."
+     },
+     {
+      "passo": "START invia alla persona di ASSOLI il link di attivazione (valido 168 ore); lei completa i propri dati anagrafici e salva due volte; l'utenza diventa «operativo»",
+      "chi": "assoli",
+      "tipo": "semi",
+      "frequenza": "per_impresa",
+      "come_ridurre": "Lettura automatica dell'e-mail e compilazione dal browser; se il link scade l'impresa lo rimanda con l'icona «freccia»."
+     },
+     {
+      "passo": "Approvazione del lotto di quesiti del giorno (regola D-04)",
+      "chi": "assoli",
+      "tipo": "umano",
+      "frequenza": "per_sessione",
+      "come_ridurre": "Un'unica approvazione per tutte le imprese e le gare."
+     },
+     {
+      "passo": "Accesso: con SPID/CIE/CNS una volta, poi «Cambio profilo» tra le imprese senza logout; oppure username e password di ogni utenza",
+      "chi": "assoli",
+      "tipo": "semi",
+      "frequenza": "per_sessione",
+      "come_ridurre": "Con username e password è automatizzabile; Regione Toscana ha annunciato (08/01/2024) di voler togliere l'accesso con username e password: allora serve la persona per lo SPID, una volta per sessione."
+     },
+     {
+      "passo": "Aprire la gara, sezione «Chiarimenti» > «Richiedi chiarimenti»: oggetto in parte precompilato, testo, eventuali allegati (max 15 MB), invio",
+      "chi": "assoli",
+      "tipo": "automatizzabile",
+      "frequenza": "per_quesito",
+      "come_ridurre": "Invio in sequenza; il testo può citare ASSOLI e la procura."
+     },
+     {
+      "passo": "L'ente riceve il chiarimento con mittente la ragione sociale dell'impresa e l'e-mail dell'utente; risponde ed eventualmente pubblica in forma anonima",
+      "chi": "ente",
+      "tipo": "umano",
+      "frequenza": "per_quesito",
+      "come_ridurre": null
+     },
+     {
+      "passo": "Lettura della risposta nel modulo comunicazioni (messaggi via PEO anche a tutte le utenze secondarie, via PEC alla PEC dell'impresa)",
+      "chi": "assoli",
+      "tipo": "automatizzabile",
+      "frequenza": "per_quesito",
+      "come_ridurre": "Lettura automatica; riepilogo all'impresa."
+     },
+     {
+      "passo": "Fine del mandato: l'utente primario cancella l'utenza secondaria (icona cestino; revocabile)",
+      "chi": "impresa",
+      "tipo": "semi",
+      "frequenza": "per_impresa",
+      "come_ridurre": "Revoca immediata dall'impresa, senza passare dal gestore."
+     }
+    ],
+    "carico_impresa": "Una tantum: firmare la procura; essere iscritta a START (gratis, senza firma digitale); creare dal proprio account l'utenza secondaria per la persona di ASSOLI (nome, cognome, e-mail, eventuale Business Unit) e, se il link scade, rimandarlo. Nel tempo: nulla per i quesiti; riceverà alla sua PEC le comunicazioni via PEC delle gare. Per la revoca cancella l'utenza da sola.",
+    "esito": "con_limiti",
+    "esito_spiegazione": "È lo scenario più vicino a quanto previsto: START ha il ruolo «Procuratore», le utenze secondarie create dall'impresa e il «Cambio profilo» tra più imprese con SPID. I limiti: ogni impresa deve creare l'utenza dal suo account, l'utente secondario ha poteri ampi (anche offerte) e non è detto che possa essere esterno all'impresa; l'ente vede l'impresa e l'e-mail dell'utente, non ASSOLI.",
+    "ostacoli": [
+     "Ogni impresa deve fare un passo sulla piattaforma (creare l'utenza secondaria) e la persona di ASSOLI deve attivarla entro 168 ore.",
+     "Nessuna fonte dice se l'utente secondario può essere una persona esterna all'impresa.",
+     "L'utente secondario può anche creare e inviare offerte: nessun profilo «solo chiarimenti» documentato; la Business Unit limita solo la gestione delle bozze di offerta.",
+     "La procura non si carica né si verifica: resta un documento esterno.",
+     "Accesso come persona fisica, non come associazione.",
+     "Annunciata (08/01/2024, senza data) la fine dell'accesso con username e password: con SPID il login richiede la persona.",
+     "Le Norme tecniche vietano di diffondere i codici di accesso a terzi (art. 4 c, f): ogni persona di ASSOLI deve avere la propria utenza.",
+     "La persona di ASSOLI riceve per PEO comunicazioni di gara dell'impresa: tutte le notifiche di pubblicazione e, se è legata all'organismo centrale, anche quelle delle gare in cui offre l'utente primario (manuale Multiutenza, par. 3.3). Metterla in una Business Unit dedicata ne riduce la parte."
+    ],
+    "domande_legali": [
+     "Che procura serve perché una persona di ASSOLI chieda chiarimenti in nome e per conto dell'impresa: generale o speciale, notarile o scrittura privata con firma digitale? Va conferita ad ASSOLI (persona giuridica) o direttamente alla persona fisica?",
+     "Nel modulo START il procuratore indica numero, data e tipo di procura: una procura per i soli quesiti è una procura «speciale» ai fini del modulo, o il ruolo «Procuratore» presuppone poteri di rappresentanza più ampi?",
+     "Un'utenza secondaria data a una persona esterna all'impresa è compatibile con le Norme tecniche (art. 4: codici di accesso non diffusi a terzi, persona «dotata dei necessari poteri»)?",
+     "L'utente secondario può presentare offerte: come si limita la procura ai soli quesiti e chi risponde se l'utenza viene usata oltre i limiti?",
+     "Il chiarimento inviato da un utente secondario di ASSOLI è imputato all'impresa? Va dichiarato nel testo che scrive ASSOLI per conto dell'impresa?",
+     "Lo stesso chiarimento inviato per più imprese è ammesso?",
+     "La persona di ASSOLI vede le comunicazioni di gara dell'impresa: serve un accordo di riservatezza e sul trattamento dei dati?",
+     "Le Norme tecniche (DD 3631/2015) citano il d.lgs. 163/2006: c'è una versione aggiornata che regola le utenze secondarie?"
+    ],
+    "da_verificare": [
+     "Se lo stesso codice fiscale può essere utenza secondaria di più imprese (il manuale sull'identità digitale parla di più profili per codice fiscale, ma è del 2021, prima della Multiutenza).",
+     "Se l'utenza secondaria deve essere una persona interna all'impresa: chiedere al Customer Support start.oe@accenture.com (richiede l'ok di Fabio, regola D-04).",
+     "Quali dati anagrafici chiede la pagina di attivazione dell'utenza secondaria (codice fiscale? ruolo? procura?).",
+     "Se l'ente vede il nome dell'utente oltre a ragione sociale ed e-mail.",
+     "Se e quando START toglie l'accesso con username e password per gli operatori economici.",
+     "Se un'associazione senza partita IVA e senza INI-PEC può iscriversi (rilevante solo se ASSOLI si iscrive anche per sé).",
+     "Data della comunicazione su INI-PEC e Multiutenza (senza anno; file del 09/09/2025)."
+    ],
+    "fonti": [
+     {
+      "url": "https://start.toscana.it/pleiade/?pagina=albo&hmac=e5ab975fea40ce69b70badfa8503815e",
+      "cosa": "Modulo di iscrizione all'Indirizzario (letto il 15/12/2026 senza inviarlo): Ruolo «Legale rappresentante / Procuratore / Membro di studio associato», Procura con numero, data e tipo «nessuna / generale / speciale»; nessun campo per caricare file"
+     },
+     {
+      "url": "https://start.toscana.it/pleiade/comune/start/documenti/istruzioni/Manuale_Multiutenza_operatore_economico_v_2.pdf",
+      "cosa": "Manuale Multiutenza operatore economico v2 (novembre 2026): utente primario e utenze secondarie, Business Unit, link di attivazione 168 ore, accesso «tramite username e password o Spid», poteri sulle offerte, comunicazioni a primario e secondari, cancellazione e riattivazione"
+     },
+     {
+      "url": "https://start.toscana.it/pleiade/comune/start/documenti/istruzioni/Accesso_con_Identit%C3%A0_Digitale.pdf",
+      "cosa": "Manuale Accesso con identità digitale: più profili sullo stesso codice fiscale, scelta dell'utenza e «Cambio profilo» senza logout"
+     },
+     {
+      "url": "https://start.toscana.it/pleiade/comune/start/documenti/istruzioni/comunicazione_per_OE_Aggiornamento_della_pec_degli_operatori_tramite_il_registro_INI_PEC_e_nuovo_modulo_Multiutenza.pdf",
+      "cosa": "Comunicazione agli operatori su INI-PEC e nuovo modulo Multiutenza (senza anno; file del 09/09/2025)"
+     },
+     {
+      "url": "https://start.toscana.it/pleiade/comune/start/documenti/normetecniche.pdf",
+      "cosa": "Norme tecniche START (DD 3631 del 06/08/2015): art. 3 Indirizzario unico; art. 4 b persona fisica con i poteri, c) e f) codici di accesso non diffusi a terzi"
+     },
+     {
+      "url": "https://start.toscana.it/pleiade/comune/start/documenti/istruzioni/MANUALE_Modulo_delle_Comunicazioni_revisione_Luglio_2022.pdf",
+      "cosa": "Manuale modulo Comunicazioni (luglio 2022): Chiarimento dell'OE, mittente compilato in base all'utente, campi MITTENTE (ragione sociale dell'OE) e MESSAGGIO DA (e-mail del mittente)"
+     },
+     {
+      "url": "https://start.toscana.it/pleiade/comune/start/documenti/istruzioni/Manuale_partecipazione_alle_procedure_di_gara_versione_3_novembre_2025.pdf",
+      "cosa": "Manuale partecipazione alle gare v3 (novembre 2025): sezione Chiarimenti, tasto «Richiedi chiarimenti»"
+     },
+     {
+      "url": "https://start.toscana.it/pleiade/comune/start/documenti/istruzioni/Iscrizione_Indirizzario_Fornitori.pdf",
+      "cosa": "Guida iscrizione (dicembre 2016): iscrizione gratuita, senza scadenza, senza firma digitale"
+     },
+     {
+      "url": "https://fondazionesistematoscana.it/wp-content/uploads/Disciplinare-di-gara-9.pdf",
+      "cosa": "Disciplinare FST su START (aprile 2024): chiarimenti previa registrazione, pubblicati in forma anonima; procura allegata in copia conforme solo alla domanda di partecipazione"
+     },
+     {
+      "url": "https://amministrazionetrasparente.unifi.it/upload/sub/gareservizio/2025/g033_2024_certificazione_rendicontazione_finanziaria_progetti_ricerca_disciplinare_gara.pdf",
+      "cosa": "Disciplinare UniFi su START (marzo 2025): chiarimenti solo dalla piattaforma, previa registrazione; procura per la domanda"
+     },
+     {
+      "url": "https://www.regione.toscana.it/it/-/digitalizzazione-del-ciclo-di-vita-dei-contratti-pubblici-l-aggiornamento-start-e-sitat",
+      "cosa": "Regione Toscana (pagina aggiornata all'08/01/2024): annuncio di impedire l'accesso con username e password"
+     },
+     {
+      "url": "https://start.toscana.it/identity/auth/login",
+      "cosa": "Pagina di login (letta il 15/12/2026 senza accedere): SPID, CIE, CNS, eIDAS e accesso tradizionale"
+     }
+    ]
+   }
   }
  ]
 }

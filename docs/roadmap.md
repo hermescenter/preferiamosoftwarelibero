@@ -31,6 +31,7 @@ Stato al **14/12/2026**. Ogni voce ha un ticket su GitHub; ogni versione è una 
 - Piattaforme e PEC nei disciplinari delle gare di software ([#22]({{ site.repo }}/issues/22)) {:.corso}
 - Software delle gare: base dati, registrazione e automazioni per i top-10 ([#23]({{ site.repo }}/issues/23)) {:.corso}
 - Requisiti giuridici, tecnici e operativi delle piattaforme e passi automatizzabili ([#24]({{ site.repo }}/issues/24), [pagina]({{ '/requisiti-piattaforme.html' | relative_url }})) {:.fatto}
+- Scenario ASSOLI: accesso alle piattaforme come associazione con procura di più imprese ([#26]({{ site.repo }}/issues/26), [analisi]({{ '/requisiti-piattaforme.html#assoli' | relative_url }})) {:.fatto}
 - Cruscotto di misurazione: indicatori definiti, dimostrazione con dati finti ([#19]({{ site.repo }}/issues/19)) {:.corso}
 - Comunicazione integrata: registro dell'Osservatorio, Telegram, GitHub ([#13]({{ site.repo }}/issues/13)) {:.corso}
 - Dashboard delle gare aperte: pagina del bando, chiarimenti, documenti, prompt LLM ([#16]({{ site.repo }}/issues/16)) {:.corso}
