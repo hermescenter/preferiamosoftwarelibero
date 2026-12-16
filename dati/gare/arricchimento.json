@@ -1,484 +1,7 @@
 {
  "versione": "arricchisci-0.1 (2026-12-14)",
- "generato": "2026-12-15T05:10:15+00:00",
+ "generato": "2026-12-16T05:14:04+00:00",
  "avvisi": [
-  {
-   "id_avviso": "c162c3a1-e34a-47c4-a7bb-bf0e9ed9ceb4",
-   "url": "https://gareappalti.bancaditalia.it/esop/guest/go/opportunity/detail?opportunityId=1434",
-   "piattaforma": "Jaggaer / BravoSolution",
-   "link_generico": false,
-   "controllato": "2026-12-14T12:58:11+00:00",
-   "stato_http": 200,
-   "url_finale": "https://gareappalti.bancaditalia.it/esop/toolkit/opportunity/ns/1434/detail.si?isOnModification=false&_ncp=1797253091633.203876-2",
-   "sha256_pagina": "15166f52aa91462ad779e580795ef655560ff6fc3dd4be07455dbcb187d23de3",
-   "titolo": "Bando di Gara: cartella_2507 - G012/26 Acquisizione di sottoscrizioni, servizi e funzionalità aggiuntive per soluzioni basate sulla suite software ELK (24I49) (Portale Gare Telematiche di Banca d’Ital",
-   "login": false,
-   "chiarimenti": {
-    "documenti_pubblicati": [
-     "c.Rettifica n.1 e Chiarimenti n. 2.pdf",
-     "Chiarimenti n. 1.pdf"
-    ],
-    "sezioni": [],
-    "faq_piattaforma": [],
-    "frasi": [
-     "1 e Chiarimenti n",
-     "pdf (463 KB) 30/11/2026 10:36 7 Chiarimenti n"
-    ]
-   },
-   "pec_nella_pagina": [
-    "dain.procedure@pec.bancaditalia.it"
-   ],
-   "documenti_trovati": 10,
-   "documenti": [
-    {
-     "testo": "c.Rettifica n.1 e Chiarimenti n. 2.pdf",
-     "url": "https://gareappalti.bancaditalia.it/esop/toolkit/DownloadProxy/587055?verify=15&oid=1111916&fileId=511140",
-     "chiarimento": true,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "c.Rettifica n.1 e Chiarimenti n. 2.pdf",
-     "bytes": 473488,
-     "sha256": "3f773d59e914ef10eda8c8784f8f2590940b69db29f38a7224d237064a1d7c61",
-     "caratteri_testo": 8577
-    },
-    {
-     "testo": "Chiarimenti n. 1.pdf",
-     "url": "https://gareappalti.bancaditalia.it/esop/toolkit/DownloadProxy/586521?verify=15&oid=1111273&fileId=510726",
-     "chiarimento": true,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "Chiarimenti n. 1.pdf",
-     "bytes": 382630,
-     "sha256": "98035a0693acc1b5710cb2b0839d314bd7cf70c272bdb19a3cf3038c58b3c61f",
-     "caratteri_testo": 3721
-    },
-    {
-     "testo": "Disciplinare di gara prot.2118106_26.pdf",
-     "url": "https://gareappalti.bancaditalia.it/esop/toolkit/DownloadProxy/582006?verify=15&oid=1105931&fileId=508340",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "Disciplinare di gara prot.2118106_26.pdf",
-     "bytes": 643786,
-     "sha256": "e9633d0abd2f3e7b056a044a31ec1139092f620e22d57d680d91f46bcce8aed8",
-     "caratteri_testo": 69474
-    },
-    {
-     "testo": "Allegato 1 - Capitolato tecnico.pdf",
-     "url": "https://gareappalti.bancaditalia.it/esop/toolkit/DownloadProxy/581689?verify=15&oid=1105534&fileId=508096",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "Allegato 1 - Capitolato tecnico.pdf",
-     "bytes": 209288,
-     "sha256": "7aef7bb27c5ab0f0b19766e2755d9b13dfa866be87ddf036c2dfe9d666ec202c",
-     "caratteri_testo": 25686
-    },
-    {
-     "testo": "Avviso proroga termine di presentazione ...",
-     "url": "https://gareappalti.bancaditalia.it/esop/toolkit/DownloadProxy/588118?verify=15&oid=1113043&fileId=511616",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "Avviso proroga termine di presentazione delle offerte.pdf",
-     "bytes": 161702,
-     "sha256": "cc199f6b0c1c7d479faaa78052a6668dd0026590f5da83d65d31f1f6d8519254",
-     "caratteri_testo": 1387
-    },
-    {
-     "testo": "Allegato A.2 - Patto di integrità.pdf",
-     "url": "https://gareappalti.bancaditalia.it/esop/toolkit/DownloadProxy/581690?verify=15&oid=1105535&fileId=508097",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "Allegato A.2 - Patto di integrità.pdf",
-     "bytes": 166985,
-     "sha256": "6d6aefb9e087f3ca768290971b5873f12407fcfcb60cd87423ce91e51febb179",
-     "caratteri_testo": 8802
-    },
-    {
-     "testo": "Allegato A.2 - Patto di integrità_editab...",
-     "url": "https://gareappalti.bancaditalia.it/esop/toolkit/DownloadProxy/581691?verify=15&oid=1105536&fileId=508098",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "Allegato A.2 - Patto di integrità_editabile.docx",
-     "bytes": 40954,
-     "sha256": "b9aa9b10817e2f6a0110fa4b623fbca0a16e630b56a65501cbcb43f1ecff36c8",
-     "caratteri_testo": 10790
-    },
-    {
-     "testo": "Allegato A.3 - Schema di accordo quadro....",
-     "url": "https://gareappalti.bancaditalia.it/esop/toolkit/DownloadProxy/581807?verify=15&oid=1105674&fileId=508205",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "Allegato A.3 - Schema di accordo quadro.pdf",
-     "bytes": 410244,
-     "sha256": "d764ac9d5c8b2bff1cf310e9c5334a686c180677640983c98b41f786b6ddbca3",
-     "caratteri_testo": 115576
-    }
-   ],
-   "esito": "ok",
-   "chiarimenti_trovati": true,
-   "cig": [
-    "BD999344F0"
-   ]
-  },
-  {
-   "id_avviso": "fb4a1b6b-ea92-4ffc-982b-a45f91cefa47",
-   "url": "https://cinecaerp.ubuy.cineca.it/PortaleAppalti/it/procedure/codice/G01382",
-   "piattaforma": "PortaleAppalti (Maggioli)",
-   "link_generico": false,
-   "controllato": "2026-12-14T12:58:15+00:00",
-   "stato_http": 200,
-   "url_finale": "https://cinecaerp.ubuy.cineca.it/PortaleAppalti/it/ppgare_detail.wp?actionPath=/ExtStr2/do/FrontEnd/Bandi/openProcedura.action&currentFrame=7&codice=G01382",
-   "sha256_pagina": "fd17eb848c1252ad73491effc31d34f97d485ce9c269bc29d620d3105e40e59a",
-   "titolo": "Portale gare d'appalto|Dettaglio procedura",
-   "login": false,
-   "chiarimenti": {
-    "documenti_pubblicati": [],
-    "sezioni": [],
-    "faq_piattaforma": [],
-    "frasi": [
-     "entro le 18:00 Data termine richiesta chiarimenti : 07/12/2026 Riferimento procedura : G01382 Stato : In corso Lotti Dati aperti BDNCP Altri atti e documenti Sezione Documentazione di gara Disciplinare di gara Schema di contratto Capitolato Tecnico Modello 1 - domanda di partecipazione Modello Aus"
-    ]
-   },
-   "pec_nella_pagina": [],
-   "documenti_trovati": 10,
-   "documenti": [
-    {
-     "testo": "Schema di contratto",
-     "url": "https://cinecaerp.ubuy.cineca.it/PortaleAppalti/do/FrontEnd/DocDig/downloadDocumentoPubblico.action;jsessionid=5A1AC2989BE1D07AF43D9DBACB512006.ubuy-cinecaerp-fo-prod-1-ubuybe36?codice=G01382&id=30406&idprg=",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "G01382 - Schema di Contratto.pdf",
-     "bytes": 425435,
-     "sha256": "cc3a5d3987dbce1644825c46da1572fba55f38f1b943691a6476269f08a75318",
-     "caratteri_testo": 42816
-    },
-    {
-     "testo": "Modello 1 - domanda di partecipazione",
-     "url": "https://cinecaerp.ubuy.cineca.it/PortaleAppalti/do/FrontEnd/DocDig/downloadDocumentoPubblico.action;jsessionid=5A1AC2989BE1D07AF43D9DBACB512006.ubuy-cinecaerp-fo-prod-1-ubuybe36?codice=G01382&id=30409&idprg=",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "G01382 - Modello 1 - Domanda di partecipazione.docx",
-     "bytes": 46870,
-     "sha256": "74eaa399897fcf639d85cea600cef2fe7099bcaa06af0e77a1f4fb3f22831731",
-     "caratteri_testo": 13930
-    },
-    {
-     "testo": "Modello Ausiliario",
-     "url": "https://cinecaerp.ubuy.cineca.it/PortaleAppalti/do/FrontEnd/DocDig/downloadDocumentoPubblico.action;jsessionid=5A1AC2989BE1D07AF43D9DBACB512006.ubuy-cinecaerp-fo-prod-1-ubuybe36?codice=G01382&id=30410&idprg=",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "G01382 - Modelllo Ausiliario.docx",
-     "bytes": 46614,
-     "sha256": "e0e1c8f5e3a73369001a17ded72d15cc06f408f7d0d5e3d5123e6ee97a4c2c30",
-     "caratteri_testo": 10399
-    },
-    {
-     "testo": "Modello 4 - offerta economica",
-     "url": "https://cinecaerp.ubuy.cineca.it/PortaleAppalti/do/FrontEnd/DocDig/downloadDocumentoPubblico.action;jsessionid=5A1AC2989BE1D07AF43D9DBACB512006.ubuy-cinecaerp-fo-prod-1-ubuybe36?codice=G01382&id=30411&idprg=",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "G01382 - Modello 4.docx",
-     "bytes": 42590,
-     "sha256": "92c310278ca400a4a3d4d415966f1c8fa817f3e47aed20a8d443b4d1f546c387",
-     "caratteri_testo": 5000
-    },
-    {
-     "testo": "Documento di gara unico europeo (DGUE)",
-     "url": "https://cinecaerp.ubuy.cineca.it/PortaleAppalti/do/FrontEnd/DocDig/downloadDocumentoPubblico.action;jsessionid=5A1AC2989BE1D07AF43D9DBACB512006.ubuy-cinecaerp-fo-prod-1-ubuybe36?codice=G01382&id=30303&idprg=",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "G01382_eDGUE-IT_request.xml",
-     "bytes": 336194,
-     "sha256": "aa9d34fbf56688a1b0a78f0ccbf93bad488cebd4026f2c7833c66bce50cc8f43",
-     "caratteri_testo": 0
-    },
-    {
-     "testo": "[Apri con m-dgue]",
-     "url": "https://cinecaerp.ubuy.cineca.it/PortaleAppalti/it/ppgare_detail.wp?actionPath=/ExtStr2/do/FrontEnd/DGUE/sendTokenToDgue.action&currentFrame=7&iddocdig=30303&codice=G01382",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "pagina HTML, non un documento (login o sessione?)"
-    },
-    {
-     "testo": "Domanda di partecipazione alla procedura di gara",
-     "url": "https://cinecaerp.ubuy.cineca.it/PortaleAppalti/do/FrontEnd/DocDig/downloadDocumentoPubblico.action;jsessionid=5A1AC2989BE1D07AF43D9DBACB512006.ubuy-cinecaerp-fo-prod-1-ubuybe36?id=30412",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "G01382 - Modello 1 - Domanda di partecipazione.docx",
-     "bytes": 46870,
-     "sha256": "74eaa399897fcf639d85cea600cef2fe7099bcaa06af0e77a1f4fb3f22831731",
-     "caratteri_testo": 13930
-    },
-    {
-     "testo": "Domanda di partecipazione alla procedura dell'ausiliario",
-     "url": "https://cinecaerp.ubuy.cineca.it/PortaleAppalti/do/FrontEnd/DocDig/downloadDocumentoPubblico.action;jsessionid=5A1AC2989BE1D07AF43D9DBACB512006.ubuy-cinecaerp-fo-prod-1-ubuybe36?id=30413",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "G01382 - Modelllo Ausiliario.docx",
-     "bytes": 46614,
-     "sha256": "e0e1c8f5e3a73369001a17ded72d15cc06f408f7d0d5e3d5123e6ee97a4c2c30",
-     "caratteri_testo": 10399
-    }
-   ],
-   "esito": "ok",
-   "chiarimenti_trovati": true,
-   "cig": [
-    "BDFEB57912"
-   ]
-  },
-  {
-   "id_avviso": "d06dc59f-e1a4-4081-b75a-1868b8073752",
-   "url": "https://cucunion3.tuttogare.it/gare/dettaglio.php?codice=276",
-   "piattaforma": "TuttoGare / Asmecomm",
-   "link_generico": false,
-   "controllato": "2026-12-14T12:58:18+00:00",
-   "stato_http": 200,
-   "url_finale": "https://cucunion3.tuttogare.it/gare/dettaglio.php?codice=276",
-   "sha256_pagina": "1c35474abcabc7ec6e573a4993b2c43d85f4e04973a289d27c158fa465a9f910",
-   "titolo": "CUC - Union 3 - TUTTOGARE",
-   "login": false,
-   "chiarimenti": {
-    "documenti_pubblicati": [],
-    "sezioni": [],
-    "faq_piattaforma": [],
-    "frasi": [
-     "379,50 Scadenze Richiesta chiarimenti 09/12/2026 12:00 Scadenza presentazione 17/12/2026 12:00 Apertura offerte 17/12/2026 12:15 Allegati determina-a-contrarre",
-     "04 MB Chiarimenti 19/11/2026 11:22 Quesito #1 Ai fini della partecipazione alla gara di cui trattasi, è richiesta iscrizione albo nazionale gestori ambientali per attività di raccolta e trasporto rifiuti urbani Categoria 1",
-     "ategoria e la Sottocategoria di iscrizione all’Albo Nazionale dei Gestori Ambientali Pertanto l’iscrizione all’Albo Nazionale dei Gestori Ambientali, in particolare per la Categoria 2 bis oggetto del Chiarimento, o in altra Categoria o Sottocategoria diversa da quella prevista nel disciplinare non può costituire requisito sufficiente e sostitutivo ai fini della partecipazione alla presente della gara e comporta l’esclusione del partecipante dalla stessa",
-     "24/11/2026 16:54 Quesito #2 Si chiede a codesta S",
-     "Secondo la giurisprudenza e i chiarimenti dell'ANAC (tra cui la Delibera ANAC 106/2026), l'assenza del punteggio premiale comporta l'illegittimità della lex specialis e l'annullamento della gara"
-    ]
-   },
-   "pec_nella_pagina": [
-    "cuc.union3.le@pec.rupar.puglia.it"
-   ],
-   "documenti_trovati": 15,
-   "documenti": [
-    {
-     "testo": "disciplinare-1.pdf",
-     "url": "https://cucunion3.tuttogare.it/allegati/open.php?codice=7233&filename=ZGlzY2lwbGluYXJlLTEucGRm&sourceID=272&sourceType=Z2FyZS1wdWJsaWM=&general_connection=1",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "disciplinare.1.pdf",
-     "bytes": 872626,
-     "sha256": "eceb1de75e7b391b4e7d67918cf688e900c0f71fe4fc579b283654f0ca39c9e7",
-     "caratteri_testo": 139333
-    },
-    {
-     "testo": "bando.di.gara-1.pdf",
-     "url": "https://cucunion3.tuttogare.it/allegati/open.php?codice=7232&filename=YmFuZG8uZGkuZ2FyYS0xLnBkZg==&sourceID=272&sourceType=Z2FyZS1wdWJsaWM=&general_connection=1",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "bando.di.gara.1.pdf",
-     "bytes": 381015,
-     "sha256": "be12171c6b8089e13ce1265f2f2a0a8975a9a5a7cfa0c3babd99fa7545e7b730",
-     "caratteri_testo": 7860
-    },
-    {
-     "testo": "capitolato-speciale-veglie.pdf.p7m",
-     "url": "https://cucunion3.tuttogare.it/allegati/open.php?codice=7218&filename=Y2FwaXRvbGF0by1zcGVjaWFsZS12ZWdsaWUucGRmLnA3bQ==&sourceID=272&sourceType=Z2FyZS1wdWJsaWM=&general_connection=1",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "capitolato.speciale.veglie.pdf.p7m",
-     "bytes": 1153636,
-     "sha256": "3b08fca1c0a292ab21720645bc02461d0b3b8890986aef28c09b8930cbc01aa3",
-     "caratteri_testo": 262462
-    },
-    {
-     "testo": "determina-a-contrarre.pdf",
-     "url": "https://cucunion3.tuttogare.it/allegati/open.php?codice=7136&filename=ZGV0ZXJtaW5hLWEtY29udHJhcnJlLnBkZg==&sourceID=272&sourceType=Z2FyZS1wdWJsaWM=&general_connection=1",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "determina.a.contrarre.pdf",
-     "bytes": 193867,
-     "sha256": "7d0a75cd8745e05c29a672a0ddd13934ad09e9fbd3c467c009ac4ad780afe0ba",
-     "caratteri_testo": 28770
-    },
-    {
-     "testo": "relazione-del-servizio-e-qte.p7m",
-     "url": "https://cucunion3.tuttogare.it/allegati/open.php?codice=7141&filename=cmVsYXppb25lLWRlbC1zZXJ2aXppby1lLXF0ZS5wN20=&sourceID=272&sourceType=Z2FyZS1wdWJsaWM=&general_connection=1",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "relazione.del.servizio.e.qte.p7m",
-     "bytes": 1976777,
-     "sha256": "1775483e745916bbb753a55a8d951387eaae3faf8b2f949a341e5dc16a9286e2",
-     "caratteri_testo": 85570
-    },
-    {
-     "testo": "schema-di-contratto-v2.pdf.p7m",
-     "url": "https://cucunion3.tuttogare.it/allegati/open.php?codice=7219&filename=c2NoZW1hLWRpLWNvbnRyYXR0by12Mi5wZGYucDdt&sourceID=272&sourceType=Z2FyZS1wdWJsaWM=&general_connection=1",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "schema.di.contratto.v2.pdf.p7m",
-     "bytes": 202868,
-     "sha256": "292ba9125f250cfeadf13305b4b0e6d72744f36a01c4f1c48fc93a6a136145e1",
-     "caratteri_testo": 29569
-    },
-    {
-     "testo": "4.1-cam-rifiuti-dm-7-4-2025.pdf",
-     "url": "https://cucunion3.tuttogare.it/allegati/open.php?codice=7220&filename=NC4xLWNhbS1yaWZpdXRpLWRtLTctNC0yMDI1LnBkZg==&sourceID=272&sourceType=Z2FyZS1wdWJsaWM=&general_connection=1",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "4.1.cam.rifiuti.dm.7.4.2025.pdf",
-     "bytes": 2699412,
-     "sha256": "f8ae8345abf06e85af715aff1007a129921042477a3c95727af138ec72c47b3a",
-     "caratteri_testo": 292704
-    },
-    {
-     "testo": "4.2-cam-verde-dm-10-3-2020.pdf",
-     "url": "https://cucunion3.tuttogare.it/allegati/open.php?codice=7221&filename=NC4yLWNhbS12ZXJkZS1kbS0xMC0zLTIwMjAucGRm&sourceID=272&sourceType=Z2FyZS1wdWJsaWM=&general_connection=1",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "4.2.cam.verde.dm.10.3.2020.pdf",
-     "bytes": 729307,
-     "sha256": "a26d3deb5c37e1f9705458a01c576963f7994bddc939af2d45ba22d5508220b2",
-     "caratteri_testo": 170506
-    }
-   ],
-   "esito": "ok",
-   "chiarimenti_trovati": true,
-   "cig": [
-    "BDCE6BA46E"
-   ]
-  },
-  {
-   "id_avviso": "4e39443e-9b1a-4d37-b70a-d7b3d81078b1",
-   "url": "https://intercenter.regione.emilia-romagna.it/trovabando/BANDO_GARA_PORTALE@18469073",
-   "piattaforma": "SATER / Intercent-ER",
-   "link_generico": false,
-   "controllato": "2026-12-14T12:58:22+00:00",
-   "stato_http": 200,
-   "url_finale": "https://intercenter.regione.emilia-romagna.it/bandi-e-strumenti-di-acquisto/bandi-altri-enti/altri-enti-bandi-e-procedure-di-gara/bandi-altri-enti-aperti/BANDO_GARA_PORTALE@18469073",
-   "sha256_pagina": "704b3832625af903e010a65005f679204188b151ced6264bbdcd3dd86e7efa6b",
-   "titolo": "SERVIZIO TRIENNALE DI ASSISTENZA E MANUTENZIONE HARDWARE E SOFTWARE DELLA PROVINCIA DI FERRARA - Agenzia per lo sviluppo\ndei mercati telematici",
-   "login": false,
-   "chiarimenti": {
-    "documenti_pubblicati": [],
-    "sezioni": [
-     {
-      "testo": "FAQ",
-      "url": "https://intercenter.regione.emilia-romagna.it/help/risorse-utili/faq"
-     }
-    ],
-    "faq_piattaforma": [],
-    "frasi": [
-     "196,73 € Criterio di aggiudicazione Offerta economicamente più vantaggiosa Data di pubblicazione a sistema 13/11/2026 Termine richiesta chiarimenti 10/12/2026 22:00 Termine presentazione delle offerte 15/12/2026 22:00 Apertura busta amministrativa 17/12/2026 09:30 Requisiti di sostenibilità ambientale no Requisiti di sostenibilità sociale no Responsabile del procedimento Laghi Walter ACCEDI AL",
-     "it telefono: 0532299458 Pubblicità legale PVL/ANAC (13/11/2026) Cig Lotto 1 — SERVIZIO TRIENNALE DI ASSISTENZA E MANUTENZIONE HARDWARE E SOFTWARE CIG: BDC8C45EA8 OpenData ANAC Chiarimenti Chiarimento PI599690-26 Ultimo aggiornamento: 10/12/2026 14:48 Domanda : OGGETTO: Richiesta chiarimenti ex art",
-     "5 del Capitolato Tecnico (\"Dotazione esistente di beni hardware e software\") e al riscontro fornito da codesta Stazione Appaltante al quesito PI590762-26 (punto 3a), ove si è precisato che l'inventario analitico dettagliato non viene pubblicato per ragioni di sicurezza delle informazioni, si sottopone il seguente quesito: Considerato che l'Art",
-     "Risposta : Buonasera, rinviando a quanto già indicato nella risposta al quesito PI590762-26 - punto 3, si specifica quanto di seguito: Richiesta chiarimento: Personal Computer e Notebook: Se, oltre ai brand SiComputer e Lenovo citati all'Art",
-     "Richiesta chiarimento: Stampanti locali A4 e Periferiche: L'elenco dei marchi/produttori (brand) e le relative quantità aggregate per le circa 30 stampanti locali laser A4; Risposta: Sono presenti n",
-     "Richiesta chiarimento: Apparati di Networking Locale e Storage: I marchi (brand) degli switch da scrivania, dei router delle sedi periferiche (oltre al brand Mikrotik già indicato) e dell'apparato di storage di sala server per i quali è prevista la fornitura di parti di",
-     "Chiarimento PI579535-26 Ultimo aggiornamento: 03/12/2026 10:30 Domanda : In riferimento a quanto prescritto all’Art",
-     "le attività di assistenza\" e che \"il personale del Fornitore, durante il supporto tecnico on site avrà quindi accesso al sistema di ticket per gestire le attività assegnate\", si sottopone il seguente quesito a fini di pianificazione operativa e verifica della compatibilità degli strumenti aziendali: - Qual è la denominazione commerciale della piattaforma/applicativo di ticketing attualmente in uso presso i Sistemi Informativi della Provincia di Ferrara"
-    ]
-   },
-   "pec_nella_pagina": [],
-   "documenti_trovati": 7,
-   "documenti": [
-    {
-     "testo": "DISCIPLINARE DI GARA",
-     "url": "https://sater.regione.emilia-romagna.it/application/CTL_Library/functions/field/DisplayAttach.ASP?OPERATION=DISPLAY&FIELD=Allegato&PATH=%2E%2E%2F&TECHVALUE=Disciplinare-Servizio manutenzione PDL 2026.pdf*pdf*407366*r1dd47b407e4431ea_20261112141941082*SHA256*0E264E010600B51A48378689BDDDBA53CFDD4147DE8ECCE0EC5C9F0997FD730D*2026-11-12T15:19:43",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "Disciplinare-Servizio manutenzione PDL 2026.pdf",
-     "bytes": 407366,
-     "sha256": "0e264e010600b51a48378689bdddba53cfdd4147de8ecce0ec5c9f0997fd730d",
-     "caratteri_testo": 118394
-    },
-    {
-     "testo": "CAPITOLATO TECNICO E RELATIVO ALLEGATO",
-     "url": "https://sater.regione.emilia-romagna.it/application/CTL_Library/functions/field/DisplayAttach.ASP?OPERATION=DISPLAY&FIELD=Allegato&PATH=%2E%2E%2F&TECHVALUE=CAPITOLATO_PDL-2027-2029.pdf*pdf*481987*rb2ae2c53b0e4ff8b_20261112142112102*SHA256*00E9A70B5B9F229DCED9E561040B674C39586FED80332FD26C264016AA5840C1*2026-11-12T15:21:12",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "CAPITOLATO_PDL-2027-2029.pdf",
-     "bytes": 481987,
-     "sha256": "00e9a70b5b9f229dced9e561040b674c39586fed80332fd26c264016aa5840c1",
-     "caratteri_testo": 98592
-    },
-    {
-     "testo": "MOD. A.1 – DICHIARAZIONE INTEGRATIVA",
-     "url": "https://sater.regione.emilia-romagna.it/application/CTL_Library/functions/field/DisplayAttach.ASP?OPERATION=DISPLAY&FIELD=Allegato&PATH=%2E%2E%2F&TECHVALUE=Modello A.1 dichiarazione_integrativa.docx*docx*60772*rafaa112ef59465ba_20261112141951158*SHA256*E13B6BD582BE36D7C3A84A94C344FEBF597429AC165FFC4202CB75171FDCBAFF*2026-11-12T15:19:51",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "Modello A.1 dichiarazione_integrativa.docx",
-     "bytes": 60772,
-     "sha256": "e13b6bd582be36d7c3a84a94c344febf597429ac165ffc4202cb75171fdcbaff",
-     "caratteri_testo": 49211
-    },
-    {
-     "testo": "MOD. A.2 – DICHIARAZIONE TITOLARE EFFETTIVO",
-     "url": "https://sater.regione.emilia-romagna.it/application/CTL_Library/functions/field/DisplayAttach.ASP?OPERATION=DISPLAY&FIELD=Allegato&PATH=%2E%2E%2F&TECHVALUE=Modello A.2-Dichiarazione titolare effettivo.docx*docx*32056*a74ba78634e54f128_20261112142001619*SHA256*C8AFC57D9AD509167F06ADBD68317808CF9941DBCC46899C99BC4C2D6B7F417C*2026-11-12T15:20:02",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "Modello A.2-Dichiarazione titolare effettivo.docx",
-     "bytes": 32056,
-     "sha256": "c8afc57d9ad509167f06adbd68317808cf9941dbcc46899c99bc4c2d6b7f417c",
-     "caratteri_testo": 17105
-    },
-    {
-     "testo": "MOD. A.3 – DICHIARAZIONE ASSENZA CONFLITTO DI INTERESSE",
-     "url": "https://sater.regione.emilia-romagna.it/application/CTL_Library/functions/field/DisplayAttach.ASP?OPERATION=DISPLAY&FIELD=Allegato&PATH=%2E%2E%2F&TECHVALUE=Modello A.3-Dichiarazione assenza conflitto interessi.docx*docx*25899*r1a2c4ed9be8402b8_20261112142012179*SHA256*C325D0B39C5E25D9C5DFEB0A0611B42EA34EDE2A44B9191E5C409A1E3E42E0EC*2026-11-12T15:20:12",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "Modello A.3-Dichiarazione assenza conflitto interessi.docx",
-     "bytes": 25899,
-     "sha256": "c325d0b39c5e25d9c5dfeb0a0611b42ea34ede2a44b9191e5c409a1e3e42e0ec",
-     "caratteri_testo": 5377
-    },
-    {
-     "testo": "MOD. B.1 – DICHIARAZIONI SUI SEGRETI TECNICI E COMMERCIALI",
-     "url": "https://sater.regione.emilia-romagna.it/application/CTL_Library/functions/field/DisplayAttach.ASP?OPERATION=DISPLAY&FIELD=Allegato&PATH=%2E%2E%2F&TECHVALUE=Modello B.1-Dichiarazione segreti tecnici e commerciali.docx*docx*29878*r5932ad6ab064f8fb_20261112142029597*SHA256*A203E695BD5DC271F9455BE5E4F403F1F148652BD30ECCFD8F4B79A308D301C0*2026-11-12T15:20:30",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "Modello B.1-Dichiarazione segreti tecnici e commerciali.docx",
-     "bytes": 29878,
-     "sha256": "a203e695bd5dc271f9455be5e4f403f1f148652bd30eccfd8f4b79a308d301c0",
-     "caratteri_testo": 5648
-    },
-    {
-     "testo": "DUVRI",
-     "url": "https://sater.regione.emilia-romagna.it/application/CTL_Library/functions/field/DisplayAttach.ASP?OPERATION=DISPLAY&FIELD=Allegato&PATH=%2E%2E%2F&TECHVALUE=DUVRI.pdf*pdf*279707*ed84234c8ff64c1ea_20261112142122463*SHA256*4BDB51BD1C5328989757A6076FFB653F179658AB164485C7D54DF2F7812C97FB*2026-11-12T15:21:23",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "DUVRI.pdf",
-     "bytes": 279707,
-     "sha256": "4bdb51bd1c5328989757a6076ffb653f179658ab164485c7d54df2f7812c97fb",
-     "caratteri_testo": 31954
-    }
-   ],
-   "esito": "ok",
-   "chiarimenti_trovati": true,
-   "cig": [
-    "BDC8C45EA8"
-   ]
-  },
   {
    "id_avviso": "dee7f2cd-93ad-4bd3-a61d-48383f166e62",
    "url": "https://portale.soresa.it/aflink/direct/link/?id=4773005",
@@ -1099,6 +622,32 @@
    "esito": "non raggiungibile (ConnectTimeout)",
    "cig": [
     "BDD551CBA9"
+   ]
+  },
+  {
+   "id_avviso": "92ffe0b8-4d72-4a7a-ada1-38a25b748e35",
+   "url": "https://appalti.comune.genova.it/PortaleAppalti/it/procedure/codice/G12368",
+   "piattaforma": "PortaleAppalti (Maggioli)",
+   "link_generico": false,
+   "controllato": "2026-12-16T05:10:01+00:00",
+   "stato_http": 200,
+   "url_finale": "https://appalti.comune.genova.it/PortaleAppalti/it/ppgare_detail.wp?actionPath=/ExtStr2/do/FrontEnd/Bandi/openProcedura.action&currentFrame=7&codice=G12368",
+   "sha256_pagina": "1320306220cff1535ade32d41aa2fe6b8d5138ac09c0cad78b911d6cef9fc387",
+   "titolo": "Portale gare d'appalto|Dettaglio procedura",
+   "login": false,
+   "chiarimenti": {
+    "documenti_pubblicati": [],
+    "sezioni": [],
+    "faq_piattaforma": [],
+    "frasi": []
+   },
+   "pec_nella_pagina": [],
+   "documenti_trovati": 0,
+   "documenti": [],
+   "esito": "pagina senza documenti",
+   "chiarimenti_trovati": false,
+   "cig": [
+    "BE47599932"
    ]
   },
   {
@@ -2126,6 +1675,32 @@
    "chiarimenti_trovati": false,
    "cig": [
     "BDEA48340F"
+   ]
+  },
+  {
+   "id_avviso": "5ebae67e-51bb-4abc-9128-eb2c0b1b624d",
+   "url": "https://app.albofornitori.it/alboeproc/albo_servizicivici",
+   "piattaforma": "Albofornitori.it",
+   "link_generico": false,
+   "controllato": "2026-12-16T05:10:01+00:00",
+   "stato_http": 200,
+   "url_finale": "https://app.albofornitori.it/alboeproc/albo_servizicivici",
+   "sha256_pagina": "4a67a974a33c15bc007c8baa6bd458ceb50d4cff26ce11f871ff451a6e693022",
+   "titolo": "Net4market",
+   "login": false,
+   "chiarimenti": {
+    "documenti_pubblicati": [],
+    "sezioni": [],
+    "faq_piattaforma": [],
+    "frasi": []
+   },
+   "pec_nella_pagina": [],
+   "documenti_trovati": 0,
+   "documenti": [],
+   "esito": "pagina senza documenti",
+   "chiarimenti_trovati": false,
+   "cig": [
+    "BE48545801"
    ]
   },
   {
@@ -5399,6 +4974,32 @@
    ]
   },
   {
+   "id_avviso": "c126cbe3-069e-4db7-b26d-9fe43cf267bf",
+   "url": "https://app.albofornitori.it/alboeproc/albo_asi",
+   "piattaforma": "Albofornitori.it",
+   "link_generico": false,
+   "controllato": "2026-12-16T05:12:02+00:00",
+   "stato_http": 200,
+   "url_finale": "https://app.albofornitori.it/alboeproc/albo_asi",
+   "sha256_pagina": "bdf6faa08e47d9f3d8d7ad61ee5b88ccc716257169a3b91bbf2e471b9a00f6dd",
+   "titolo": "ALBO FORNITORI - PORTALE ACQUISTI",
+   "login": false,
+   "chiarimenti": {
+    "documenti_pubblicati": [],
+    "sezioni": [],
+    "faq_piattaforma": [],
+    "frasi": []
+   },
+   "pec_nella_pagina": [],
+   "documenti_trovati": 0,
+   "documenti": [],
+   "esito": "pagina senza documenti",
+   "chiarimenti_trovati": false,
+   "cig": [
+    "BE3A0123DE"
+   ]
+  },
+  {
    "id_avviso": "6388bdfb-5de2-479e-83e3-b58f2800c5e1",
    "url": "https://trasparenza.insiel.it/procedure?p=8503",
    "piattaforma": "Traspare",
@@ -5481,6 +5082,32 @@
    "chiarimenti_trovati": false,
    "cig": [
     "BE23F179F4"
+   ]
+  },
+  {
+   "id_avviso": "9b5b9cc2-3aef-4686-971d-ca3d12da9f16",
+   "url": "https://www.acquistinretepa.it/bandi/aperta/gara-delega/937f66b004863cec",
+   "piattaforma": "MEPA / Acquisti in rete (Consip)",
+   "link_generico": false,
+   "controllato": "2026-12-16T05:10:01+00:00",
+   "stato_http": 200,
+   "url_finale": "https://www.acquistinretepa.it/opencms/opencms/scheda_altri_bandi.html?idBando=937f66b004863cec",
+   "sha256_pagina": "802733d6252149f1066af72af8ba1af27255314d99a51b03a84975647c14de8c",
+   "titolo": "Scheda Altri Bandi | Acquisti in rete",
+   "login": false,
+   "chiarimenti": {
+    "documenti_pubblicati": [],
+    "sezioni": [],
+    "faq_piattaforma": [],
+    "frasi": []
+   },
+   "pec_nella_pagina": [],
+   "documenti_trovati": 0,
+   "documenti": [],
+   "esito": "pagina senza documenti",
+   "chiarimenti_trovati": false,
+   "cig": [
+    "BE399586D3"
    ]
   },
   {
@@ -5683,6 +5310,34 @@
    "chiarimenti_trovati": false,
    "cig": [
     "BE286084E4"
+   ]
+  },
+  {
+   "id_avviso": "9c5391c3-7e0d-467c-91e0-b39c1ca7c35a",
+   "url": "https://dati.anticorruzione.it/superset/dashboard/p/XYLMAx0lG1x/",
+   "piattaforma": "sito dell'ente o altra piattaforma",
+   "link_generico": false,
+   "controllato": "2026-12-16T05:10:01+00:00",
+   "stato_http": 404,
+   "url_finale": "https://dati.anticorruzione.it/dashboard/list/",
+   "sha256_pagina": "d551271dde3f9f6a19c8b8f7cdc957cef7c7120d24c1b40e2dc74af03289b449",
+   "titolo": "JBoss Web/7.4.8.Final-redhat-4 - JBWEB000064: Error report",
+   "login": false,
+   "chiarimenti": {
+    "documenti_pubblicati": [],
+    "sezioni": [],
+    "faq_piattaforma": [],
+    "frasi": []
+   },
+   "pec_nella_pagina": [],
+   "documenti_trovati": 0,
+   "documenti": [],
+   "esito": "errore HTTP",
+   "chiarimenti_trovati": false,
+   "cig": [
+    "BE3372F5B8",
+    "BE3373068B",
+    "BE3373175E"
    ]
   },
   {
