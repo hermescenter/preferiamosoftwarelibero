@@ -7,6 +7,7 @@ mxmap-it/osservatorio-nazionale-sovranita-digitale), così niente quarta copia d
     python3 strumenti/telegram.py chats    # gruppi e canali visti dal bot (per trovare CHAT_ID)
     python3 strumenti/telegram.py setup    # titolo, descrizione e foto del gruppo/canale, link d'invito (lo stampa)
     python3 strumenti/telegram.py pin      # pubblica o aggiorna il messaggio fissato (comunicazione/telegram-messaggio-fissato.html)
+    python3 strumenti/telegram.py pin nuovo  # messaggio nuovo con la locandina sopra il testo; lo fissa e toglie il vecchio (#27)
     python3 strumenti/telegram.py voci [--prova]        # ogni voce nuova del registro su questo progetto, come in @osservatoriops
     python3 strumenti/telegram.py rendiconto [--prova]  # il lunedì: sintesi della settimana precedente
 Le voci si postano una volta sola (state.json: voci_postate); al primo giro si recuperano tutte quelle dal 14/12/2026.
@@ -24,6 +25,7 @@ ENV = dict(l.split("=", 1) for l in (CFG / "env").read_text().splitlines() if "=
 STATE, PNG = CFG / "state.json", ROOT / "docs" / "brand" / "png"
 CONTESTO, OSS = "preferiamo-software-libero", "https://osservatorio.mxmap.it"
 REGISTRO = "https://raw.githubusercontent.com/mxmap-it/osservatorio-nazionale-sovranita-digitale/main/data/registro/"
+LOCANDINA = "https://preferiamosoftwarelibero.it/assets/og.png?v=3"  # anteprima social, la stessa di _layouts/default.html (#25)
 BRAND = (ROOT / "docs" / "brand" / "index.md").read_text()
 
 def testo(etichetta):  # citazione «> ...» sotto l'etichetta in docs/brand/index.md
@@ -63,15 +65,17 @@ def cmd_setup():
 
 def cmd_pin():
     c = chat(); s = json.loads(STATE.read_text()) if STATE.exists() else {}
-    msg = {"chat_id": c, "text": (ROOT / "comunicazione" / "telegram-messaggio-fissato.html").read_text().strip(),
-           "parse_mode": "HTML", "link_preview_options": {"is_disabled": True}}
-    if s.get("fissato"):
+    msg = {"chat_id": c, "text": (ROOT / "comunicazione" / "telegram-messaggio-fissato.html").read_text().strip(), "parse_mode": "HTML",
+           "link_preview_options": {"url": LOCANDINA, "prefer_large_media": True, "show_above_text": True}}
+    vecchio = s.get("fissato") if "nuovo" in sys.argv[2:] else None
+    if s.get("fissato") and not vecchio:
         r = api("editMessageText", {**msg, "message_id": s["fissato"]})
         if r.get("ok") or "not modified" in str(r.get("description")): print("messaggio fissato aggiornato"); return
     r = api("sendMessage", msg)
     if not r.get("ok"): sys.exit(r.get("description"))
     s["fissato"] = r["result"]["message_id"]; STATE.write_text(json.dumps(s)); os.chmod(STATE, 0o600)
     esito("fissato", api("pinChatMessage", {"chat_id": c, "message_id": s["fissato"], "disable_notification": True}))
+    if vecchio: esito("vecchio tolto dai fissati", api("unpinChatMessage", {"chat_id": c, "message_id": vecchio}))
 
 def registro(percorso):
     try: return json.load(urllib.request.urlopen(REGISTRO + percorso, timeout=60))

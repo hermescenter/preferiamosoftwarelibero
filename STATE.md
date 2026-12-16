@@ -1,13 +1,13 @@
 # Stato — Preferiamo Software Libero
 
-Aggiornato al **15/12/2026**.
+Aggiornato al **16/12/2026**.
 
 ## Fatto
 
 - Repository pubblico `hermescenter/preferiamosoftwarelibero`, milestone 0.1, 0.2, 0.3 e ticket #1-#15; argomenti e anteprima social impostati.
 - Dominio **preferiamosoftwarelibero.it** (Associazione Hermes, Internet.bs, scade il 14/12/2027): DNS verso GitHub Pages, `docs/CNAME`, HTTPS forzato (certificato di GitHub, rinnovo automatico) (D-06, #3 chiuso).
 - Bot **@PreferiamoSoftwareLiberoBot**: nome, descrizioni e foto impostati (`strumenti/telegram.py bot`); token in `~/.config/preferiamosoftwarelibero-bot/token` (600). Nel gruppo: ogni voce del registro dell'Osservatorio sul progetto (`telegram.py voci`, cron alle :40 di ogni ora; recuperate le 4 voci del 14/12) e la sintesi settimanale del lunedì 8:45 (`telegram.py rendiconto`) (D-07, D-09).
-- Gruppo Telegram **Preferiamo Software Libero** (creato da Fabio, gruppo semplice `-5373778355`, in `env`): titolo, descrizione, foto, link d'invito <https://t.me/+SdcTp7CGa_FmOGY0> (nel sito) e messaggio fissato impostati dal bot (#2). Se il gruppo diventa supergruppo l'id cambia: rifare `telegram.py chats`.
+- Gruppo Telegram **Preferiamo Software Libero** (creato da Fabio, gruppo semplice `-5373778355`, in `env`): titolo, descrizione, foto, link d'invito <https://t.me/+SdcTp7CGa_FmOGY0> (nel sito) e messaggio fissato impostati dal bot (#2). Dal 16/12/2026 il messaggio fissato è il n. 51: locandina sopra il testo, i tre passi, le fasi 0.1-0.3 e come contribuire per imprese, associazioni e tutti gli altri (`telegram.py pin nuovo`, #27). Se il gruppo diventa supergruppo l'id cambia: rifare `telegram.py chats`.
 - **Dashboard delle gare aperte** (#16, `docs/gare/`): `strumenti/arricchisci.py` (pagina del bando, piattaforma, chiarimenti, documenti; pagine e documenti in `lavoro/gare/`), `prompt/estrazione-gara.md` 0.1 + `strumenti/estrai_llm.py` (Claude Code headless, citazioni controllate), `strumenti/dashboard.py`. Al 14/12/2026 su 100 gare: 51 con pagina e documenti, 17 con login, 21 con link generico o senza documenti, 11 errori; termine dei chiarimenti trovato in 38 su 96 analizzate; canale: piattaforma 32, PEC 0, non indicato 64. Costo LLM 13,05 $.
 - **Backtesting dal 1/1/2026** (#17, `docs/backtest.md`, `strumenti/backtest.py`): 1518 gare di software, 1080 richieste simulate a 544 enti (margine 10 giorni), problemi analitici nel rapporto.
 - **Chi siamo e Aderisci** (#20, D-11): ASSOLI capofila (associazione di rappresentanza che guida le campagne), sostenitori Hermes Center e Copernicani, da `docs/_data/partecipanti.yml` (unica fonte, anche per le imprese aderenti: Continuity Srl, D-12). Regola della prevalenza: l'attività dell'impresa deve essere in prevalenza orientata al software libero (D-12). Istruzioni di adesione passo per passo, moduli GitHub `.github/ISSUE_TEMPLATE/` (impresa, associazione; etichetta `adesione`), invito al gruppo Telegram. Homepage, README, «Come funziona» e «Schema giuridico» citano ASSOLI.
