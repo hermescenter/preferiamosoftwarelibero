@@ -1,215 +1,6 @@
 {
  "avvisi": [
   {
-   "id_avviso": "dee7f2cd-93ad-4bd3-a61d-48383f166e62",
-   "esito": "ok",
-   "prompt": "estrazione-gara 0.1",
-   "modello": "claude-sonnet-5-5",
-   "data": "2026-12-14",
-   "caratteri_ingresso": 160364,
-   "sha256_ingresso": "b762512f72aebaa9b7ec2fd68c2b156736fab7702a4b0f458a5c4c3d08e76900",
-   "costo_usd": 0.3201868,
-   "estrazione": {
-    "oggetto_sintetico": "Noleggio quinquennale di attrezzature endoscopiche con manutenzione full risk e consumabili; il lotto 7 è il sistema informativo di refertazione endoscopica.",
-    "tipo_acquisto": [
-     "licenze",
-     "hardware_con_software",
-     "manutenzione_assistenza",
-     "servizi_professionali"
-    ],
-    "stato_procedura": "in_corso",
-    "termine_offerte": {
-     "data": "2026-12-16T12:00",
-     "citazione": "Termini Presentazione Offerte 16/12/2026 ore 12:00 (Ora italiana)",
-     "fonte": "pagina"
-    },
-    "termine_chiarimenti": {
-     "data": "2026-12-07T12:00",
-     "regola": "Disciplinare 2.2: quesiti almeno 10 giorni prima della scadenza delle offerte; la pagina riporta come termine il 07/12/2026 ore 12:00",
-     "citazione": "Termine Richiesta Quesiti 07/12/2026 ore 12:00 (Ora italiana)",
-     "fonte": "pagina"
-    },
-    "canale_chiarimenti": {
-     "canale": "piattaforma",
-     "indirizzo": null,
-     "citazione": "attraverso la sezione della Piattaforma riservata alle richieste di chiarimenti, previa registrazione alla Piattaforma stessa.",
-     "fonte": "DISCIPLINARE - Strumentario Endoscopico.pdf"
-    },
-    "pubblicazione_risposte": {
-     "dove": "pagina_gara_piattaforma",
-     "url": null,
-     "citazione": "mediante pubblicazione delle richieste in forma anonima e delle relative risposte sulla Piattaforma",
-     "fonte": "DISCIPLINARE - Strumentario Endoscopico.pdf",
-     "citazione_non_trovata": true
-    },
-    "quesiti_gia_pubblicati": {
-     "presenti": true,
-     "numero": 13,
-     "fonte": "pagina"
-    },
-    "registrazione_necessaria": {
-     "valore": "si",
-     "citazione": "previa registrazione alla Piattaforma stessa.",
-     "fonte": "DISCIPLINARE - Strumentario Endoscopico.pdf"
-    },
-    "prodotti_indicati": [],
-    "software_libero_riuso": [],
-    "criterio_aggiudicazione": "offerta_economicamente_piu_vantaggiosa",
-    "durata_mesi": 60,
-    "problemi": [
-     "Il capitolato tecnico del lotto 7 (sistema informativo di refertazione) non è tra i materiali: c'è solo quello dei lotti 4-6 (endoscopia bronchiale), troncato.",
-     "Disciplinare e capitolato sono troncati: art. 15 e 16 (offerta tecnica ed economica) non visibili.",
-     "Il disciplinare indica ancora la scadenza offerte del 16/11/2026; la pagina riporta 16/12/2026 dopo le proroghe.",
-     "La nota di proroga allegata fissa 01/12/2026; gli avvisi successivi (26/11 e 10/12) non sono tra i materiali.",
-     "Termine quesiti 07/12/2026 a 9 giorni dalla scadenza, mentre il disciplinare prevede almeno 10 giorni.",
-     "Il termine per i quesiti è già scaduto alla data di oggi (14/12/2026).",
-     "Importo diverso: PVL 919.074,28 per il lotto 7; pagina 8.549.720,00 totale; disciplinare e nota 8.546.720,00 totale (più 3.000 di oneri da interferenze).",
-     "Il paragrafo sul sopralluogo cita un «Lotto n. 9», ma la gara ha 7 lotti.",
-     "L'ultimo quesito (PI158770-26) è troncato e senza risposta visibile.",
-     "Il disciplinare cita il CAD solo per piattaforma e comunicazioni; nessun riferimento a software libero, riuso o art. 68/69."
-    ],
-    "note": "Scheda PVL riferita al lotto 7 (CIG BD58E5FC81, importo 919.074,28). Procedura a 7 lotti, aperta, sopra soglia UE, tramite piattaforma SIAPS di So.Re.Sa. Scadenza offerte prorogata: originale 16/11/2026, ora 16/12/2026 ore 12:00 (PVL indica solo la data). Durata: 60 mesi dal collaudo positivo (disciplinare 3.1). Un quesito sul lotto 7 (PI164928-26) chiarisce che l'offerta economica deve separare licenza, hardware (stazioni medicali, stampanti, lettori barcode) e servizi di avvio e manutenzione. Nessun prodotto di un produttore specifico è richiesto nei materiali disponibili."
-   },
-   "controlli_falliti": [
-    "citazione_non_trovata:pubblicazione_risposte"
-   ]
-  },
-  {
-   "id_avviso": "1b803921-8340-4d67-8079-0c4d7fb3379c",
-   "esito": "ok",
-   "prompt": "estrazione-gara 0.1",
-   "modello": "claude-sonnet-5-5",
-   "data": "2026-12-14",
-   "caratteri_ingresso": 160312,
-   "sha256_ingresso": "81817708757ce8b3961966cf3973a38922a1c700c9eef64de432df4d451fa2fe",
-   "costo_usd": 0.2646248,
-   "estrazione": {
-    "oggetto_sintetico": "Accordo quadro di 4 anni per manutenzione e assistenza tecnica di cabine e strumentazione della rete di monitoraggio della qualità dell'aria nei 7 siti Sogin.",
-    "tipo_acquisto": [
-     "manutenzione_assistenza"
-    ],
-    "stato_procedura": "in_corso",
-    "termine_offerte": {
-     "data": "2026-12-16T12:00",
-     "citazione": "Scadenza Procedura 16/12/2026 12:00",
-     "fonte": "pagina"
-    },
-    "termine_chiarimenti": {
-     "data": "2026-12-04T23:59",
-     "regola": null,
-     "citazione": "I concorrenti potranno richiedere eventuali chiarimenti inerenti alla presente procedura di gara entro il termine delle ore 23:59 del giorno 04/12/2026",
-     "fonte": "C0251S26_Disciplinare di Gara.pdf"
-    },
-    "canale_chiarimenti": {
-     "canale": "piattaforma",
-     "indirizzo": null,
-     "citazione": "utilizzando esclusivamente il servizio di messaggistica della gara online (area “messaggi”)",
-     "fonte": "C0251S26_Disciplinare di Gara.pdf"
-    },
-    "pubblicazione_risposte": {
-     "dove": "pagina_gara_piattaforma",
-     "url": null,
-     "citazione": "verranno pubblicati esclusivamente sul Portale nell’area “Allegati” nella sezione RdO della presente procedura di gara",
-     "fonte": "C0251S26_Disciplinare di Gara.pdf"
-    },
-    "quesiti_gia_pubblicati": {
-     "presenti": true,
-     "numero": 2,
-     "fonte": "C0251S26_Informazioni e Chiarimenti_2_19.11.2026.pdf"
-    },
-    "registrazione_necessaria": {
-     "valore": "si",
-     "citazione": "gli operatori economici interessati dovranno preventivamente registrarsi sul Portale Acquisti Sogin S.p.A.",
-     "fonte": "C0251S26_Disciplinare di Gara.pdf"
-    },
-    "prodotti_indicati": [],
-    "software_libero_riuso": [],
-    "criterio_aggiudicazione": "minor_prezzo",
-    "durata_mesi": 48,
-    "problemi": [
-     "Piattaforma indicata diversa: il Disciplinare cita appalti.sogin.it, PVL e pagina usano Jaggaer (soginprocurement.tle.app.jaggaer.com).",
-     "Il termine chiarimenti (04/12/2026) è già scaduto; le risposte sono pubblicate nei documenti n. 1 e n. 2.",
-     "Il Disciplinare dice «minor prezzo» mentre il bando TED indica «No framework agreement» pur trattandosi di accordo quadro.",
-     "PVL riporta la scadenza offerte solo come data (2026-12-16), la pagina e il TED indicano le 12:00.",
-     "Durata nel Disciplinare: 1.460 giorni dal kick-off; TED: 48 mesi.",
-     "Testo del Disciplinare troncato; capitolato/specifica tecnica non leggibile nel testo fornito, nessun prodotto verificabile.",
-     "Documenti di gara accessibili solo previa registrazione alla piattaforma.",
-     "Nella pagina un modello (Art.20.1 lett.d e lett.j) risulta aggiornato il 09/12/2026, dopo i chiarimenti n. 2."
-    ],
-    "note": "Stazione appaltante Sogin S.p.A., settori speciali, procedura aperta, importo stimato 972.757,88 euro IVA esclusa, CIG BDA9CFC5C6. Scadenza offerte 16/12/2026 ore 12:00 (apertura pubblica alle 15:00 secondo TED). Rettifica n. 1 (10/11/2026) riguarda solo il referente per il sopralluogo a Caorso; chiarimenti n. 2 (19/11/2026) riguardano i sopralluoghi obbligatori. Nessuna proroga rilevata. Il Disciplinare fornito è troncato a pag. 18 di 53 e la specifica tecnica (NP VA 02416) è illeggibile nell'estrazione; l'assenza di prodotti e di riferimenti a software libero o riuso vale solo per i testi forniti."
-   },
-   "controlli_falliti": []
-  },
-  {
-   "id_avviso": "e26222ec-d68c-4753-bd2c-28ab33952a27",
-   "esito": "ok",
-   "prompt": "estrazione-gara 0.1",
-   "modello": "claude-sonnet-5-5",
-   "data": "2026-12-14",
-   "caratteri_ingresso": 160263,
-   "sha256_ingresso": "9d5dde1999547032fb7b472c7553ac03b699597a0f79bf94f0273cda7dc0b6ab",
-   "costo_usd": 0.28719480000000003,
-   "estrazione": {
-    "oggetto_sintetico": "Accordo quadro triennale per fornitura e gestione centralizzata di abbonamenti a periodici, banche dati online, software editoriali e libri per la Giunta Regione Marche.",
-    "tipo_acquisto": [
-     "servizi_professionali",
-     "licenze",
-     "manutenzione_assistenza"
-    ],
-    "stato_procedura": "in_corso",
-    "termine_offerte": {
-     "data": "2026-12-16T12:00",
-     "citazione": "Il termine ultimo per la ricezione delle offerte è il giorno 16/12/2026, alle ore 12:00.",
-     "fonte": "Bando di gara Abbonamenti.pdf"
-    },
-    "termine_chiarimenti": {
-     "data": "2026-12-04",
-     "regola": "quesiti da inoltrare almeno 10 giorni prima della scadenza del termine per la presentazione delle offerte",
-     "citazione": "Data termine richiesta chiarimenti : 04/12/2026",
-     "fonte": "pagina"
-    },
-    "canale_chiarimenti": {
-     "canale": "piattaforma",
-     "indirizzo": null,
-     "citazione": "attraverso la sezione della PAD riservata alle richieste di chiarimenti",
-     "fonte": "Disciplinare di gara Abbonamenti.pdf"
-    },
-    "pubblicazione_risposte": {
-     "dove": "sezione_comunicazioni",
-     "url": "https://appaltisuam.regione.marche.it/PortaleAppalti/it/procedure/codice/G11998",
-     "citazione": "In particolare, vengono inserite nella sezione “Comunicazioni dell’amministrazione” e sono visibili pubblicamente.",
-     "fonte": "Disciplinare di gara Abbonamenti.pdf"
-    },
-    "quesiti_gia_pubblicati": {
-     "presenti": false,
-     "numero": 0,
-     "fonte": "pagina"
-    },
-    "registrazione_necessaria": {
-     "valore": "si",
-     "citazione": "previa registrazione alla PAD stessa.",
-     "fonte": "Disciplinare di gara Abbonamenti.pdf"
-    },
-    "prodotti_indicati": [],
-    "software_libero_riuso": [],
-    "criterio_aggiudicazione": "offerta_economicamente_piu_vantaggiosa",
-    "durata_mesi": 36,
-    "problemi": [
-     "Termine chiarimenti già scaduto (04/12/2026) alla data odierna 14/12/2026.",
-     "Nessun quesito o risposta pubblicata: «Nessuna comunicazione della stazione appaltante».",
-     "Il disciplinare indica come link della documentazione il codice G11748, mentre PVL e pagina riportano G11998.",
-     "Costo della manodopera diverso: € 19.680,00 nel bando, € 10.940,00 nel disciplinare, nel capitolato e nella relazione.",
-     "Data di pubblicazione diversa: 13/11/2026 nella PVL, 12/11/2026 nella pagina.",
-     "Il disciplinare fissa le risposte ai quesiti almeno 6 giorni prima della scadenza, la pagina indica il 10/12/2026.",
-     "Registrazione alla piattaforma richiesta per inviare i quesiti.",
-     "Allegato 1 del capitolato (elenco abbonamenti) troncato nel testo fornito: non si possono verificare prodotti o marchi indicati.",
-     "Testo del disciplinare e della relazione troncato: sezioni successive non verificabili."
-    ],
-    "note": "Importo a base di gara € 511.680,00 (IVA esclusa); valore massimo stimato con opzioni € 714.646,40. Lotto unico. Offerta tecnica 70 punti, economica 30. Il ribasso si applica solo alla commissione massima del 4%. Apertura offerte prevista il 21/12/2026 alle 10:00. Non risultano proroghe o rettifiche del termine offerte nei materiali. Il capitolato è la versione rettificata del 04/11/2026. Prodotti citati solo in modo generico (abbonamenti, banche dati, software editoriali): nessun marchio specifico richiesto nei testi disponibili. Nessun riferimento a CAD art. 68/69, riuso, software libero o Developers Italia. Si cita l'art. 19 del Codice contratti e il CAD solo per la digitalizzazione dei contratti e l'uso della piattaforma."
-   },
-   "controlli_falliti": []
-  },
-  {
    "id_avviso": "6fc8a70c-154f-422a-aac9-91e907f2c827",
    "esito": "ok",
    "prompt": "estrazione-gara 0.1",
@@ -2939,6 +2730,11 @@
    "controlli_falliti": []
   },
   {
+   "id_avviso": "1e954166-35c1-4463-a974-ad7ed1e5d134",
+   "esito": "errore: claude -p non ha prodotto un'estrazione valida: ",
+   "sha256_ingresso": "c81a912ea51aa75bee0f598920f7b3940a6ba6c0005d90c5f95347675c0af5aa"
+  },
+  {
    "id_avviso": "e63c669d-6692-4f09-b536-00b8c75197f2",
    "esito": "ok",
    "prompt": "estrazione-gara 0.1",
@@ -3519,6 +3315,11 @@
    "controlli_falliti": []
   },
   {
+   "id_avviso": "62528745-d099-4a0a-8cb0-c997515599a1",
+   "esito": "errore: claude -p non ha prodotto un'estrazione valida: ",
+   "sha256_ingresso": "81fbfeb4710e987d312906addf883326ba32f81e8b5e275ea9396e11503c1404"
+  },
+  {
    "id_avviso": "bbe22d9c-da1f-4a47-85e8-840d54a9e39a",
    "esito": "ok",
    "prompt": "estrazione-gara 0.1",
@@ -3585,6 +3386,11 @@
     "note": "Le uniche informazioni disponibili vengono dalla scheda PVL: CIG BE1A41602B, procedura aperta, importo 701500.0, CPV 48300000-1, pubblicazione 2027-... no: pubblicazione 2026-12-07. Il termine offerte (2027-01-02) è quello della PVL e non ha conferma in altri documenti. La pagina è stata letta il 14/12/2026 e non mostra il contenuto della procedura. Il tipo di acquisto «licenze» si basa solo sul CPV 48300000-1 (pacchetti software) e sulla parola «fornitura» nell'oggetto, quindi è incerto. L'oggetto riporta «doimissioni», che nella sintesi è stato corretto in «dimissioni»."
    },
    "controlli_falliti": []
+  },
+  {
+   "id_avviso": "7ddd7539-e39b-4b4b-a0ec-5f4d77adc360",
+   "esito": "nessun materiale oltre la PVL",
+   "sha256_ingresso": "777a795690a77b41f682ee5cb532142047e135c21366cd9be8bf8157432479b0"
   },
   {
    "id_avviso": "29f7efcf-cf4b-4955-a71c-d353203f512a",
@@ -5678,6 +5484,11 @@
     "note": "Gara CIG BE28C5EF65, Comune di Foligno, procedura aperta, importo 392000.0 euro, CPV 72263000-6, pubblicata il 2026-12-10. Nell'elenco della piattaforma compare con protocollo 2045-2026, apertura 09/12/2026, chiusura 20/01/2027, stato «Indetta»; è descritta come «GARA EUROPEA A PROCEDURA APERTA». Lo stato «in_corso» deriva dalla data di scadenza futura rispetto al 2026-12-14. Nessuna proroga o rettifica nei materiali."
    },
    "controlli_falliti": []
+  },
+  {
+   "id_avviso": "db903872-f576-45e0-8478-5120e8fa0f9d",
+   "esito": "errore: claude -p non ha prodotto un'estrazione valida: ",
+   "sha256_ingresso": "8785794ae4ba03678cc54d08a90725d323b3d896a2fe33e0d7ef461367224229"
   },
   {
    "id_avviso": "bf46e8ed-9520-4163-a7bd-32b843ce67ae",

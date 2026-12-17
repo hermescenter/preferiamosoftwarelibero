@@ -1,379 +1,7 @@
 {
  "versione": "arricchisci-0.1 (2026-12-14)",
- "generato": "2026-12-16T05:14:04+00:00",
+ "generato": "2026-12-17T05:12:04+00:00",
  "avvisi": [
-  {
-   "id_avviso": "dee7f2cd-93ad-4bd3-a61d-48383f166e62",
-   "url": "https://portale.soresa.it/aflink/direct/link/?id=4773005",
-   "piattaforma": "sito dell'ente o altra piattaforma",
-   "link_generico": false,
-   "controllato": "2026-12-14T12:58:24+00:00",
-   "stato_http": 200,
-   "url_finale": "https://portale.soresa.it/aflink/document/4773005/BANDO_GARA_PORTALE/XSLT_BANDO_GARA_PORTALE?ch=4w6kDaSn0Y",
-   "sha256_pagina": "707951f1520528fc97ad37cea1c29219c373fed6226ca69d8b9462363873ca49",
-   "titolo": "Documento | Soresa",
-   "login": false,
-   "chiarimenti": {
-    "documenti_pubblicati": [
-     "nota chiarimento e proroga .pdf",
-     "nota chiarimento e proroga .pdf*pdf*462004*b04b36da5d954e09b_20261027095835685*SHA256*A000124B672CCE79E2A0D0531B9D6EB42FACCA4FBE0508F66AC1D1B9E14928E5*2026-10-2"
-    ],
-    "sezioni": [
-     {
-      "testo": "FAQ",
-      "url": "https://portale.soresa.it/faq-supporto-siaps"
-     }
-    ],
-    "faq_piattaforma": [],
-    "frasi": [
-     "armaceutici e per la cura personale Avvisi Data/ora Nota 10/12/2026 ore 11:20 (Ora italiana) AVVISO 26/11/2026 ore 13:20 (Ora italiana) avviso di proroga 27/10/2026 ore 11:03 (Ora italiana) avviso di chiarimento e proroga termini Dati di Pubblicazione Allegati Rettifica Pubblicità Gazzette Esiti e Pubblicazioni CIG Chiarimenti Termine Richiesta Quesiti 07/12/2026 ore 12:00 (Ora italiana) Data originale 06/11/2026 ore 12:00 (Ora italiana) Termini Presentazi",
-     "esentazione Offerte 16/12/2026 ore 12:00 (Ora italiana) Data Prima Seduta Originale 16/11/2026 ore 13:00 (Ora italiana) Data Prima Seduta 16/12/2026 ore 13:00 (Ora italiana) avviso proroga File: nota chiarimento e proroga",
-     "EOECONDOSCOPI BRONCHIALI BD58E5DADB 6 SISTEMA INTEGRATO DI ELETTROCHIRURGIA - APC BD58E5EBAE 7 SISTEMA INFORMATIVO PER LA GESTIONE DEL SERVIZIO DI ENDOSCOPIA DIGESTIVA E CHIRURGIA TORACICA BD58E5FC81 Quesito: PI167250-26 - Data: 14/12/2026 Domanda Rif nostra risposta PI164206-26 Risposta In riferimento alla gara di accessori di endoscopia e alla risposta fornita al chiarimento sui quantitativi di detergenti, disinfettanti, consumabili e accessori, si p",
-     "Restano invariate le ulteriori indicazioni contenute nel chiarimento",
-     "Quesito: PI166344-26 - Data: 10/12/2026 Domanda In allegato si trasmette avviso di chiarimento Risposta In allegato si trasmette avviso di chiarimento Allegati avviso siaps ATTREZZATURE ENDOSCOPICHE",
-     "pdf*pdf*402705*rca818c25afa4e27b_20261210102131932*SHA256*81D7021C83A8625838458D8FFB292E510F374235C274BEFAB6E4FA699B58D2B9*2026-12-10T11:21:32 Quesito: PI164928-26 - Data: 04/12/2026 Domanda Gent",
-     "one dei dispositivi hardware inclusi — nello specifico stazioni medicali (PC) complete di schede di interfaccia, stampanti e lettori barcode — nonché dei servizi professionali di avvio e manutenzione Quesito: PI165330-26 - Data: 04/12/2026 Domanda In considerazione della consistenza della documentazione tecnica relativa ai manuali, il cui volume complessivo eccede il limite massimo di caricamento consentito dalla piattaforma So",
-     "Per qualsiasi ulteriore informazione o chiarimento in merito alle modalità di caricamento, è possibile rivolgersi all'Help Desk SIAPS ai seguenti recapiti: Numero verde: 800 078 666 (da telefonia fissa nazionale); Telefono: +39 089 2857876 (da telefonia mobile e dall'estero); E-mail: hd-siaps@sores"
-    ]
-   },
-   "pec_nella_pagina": [
-    "soresa@pec.soresa.it"
-   ],
-   "documenti_trovati": 30,
-   "documenti": [
-    {
-     "testo": "nota chiarimento e proroga .pdf",
-     "url": "https://siaps.soresa.it/application/CTL_Library/functions/field/DisplayAttach.ASP?OPERATION=DISPLAY&FIELD=ALLEGATO&PATH=%2E%2E%2F&TECHVALUE=nota%20chiarimento%20e%20proroga%20.pdf*pdf*462004*r40aeb337ab546a28_20261027100132173*SHA256*A000124B672CCE79E2A0D0531B9D6EB42FACCA4FBE0508F66AC1D1B9E14928E5*2026-10-27T11:01:32",
-     "chiarimento": true,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "nota chiarimento e proroga .pdf",
-     "bytes": 462004,
-     "sha256": "a000124b672cce79e2a0d0531b9d6eb42facca4fbe0508f66ac1d1b9e14928e5",
-     "caratteri_testo": 3182
-    },
-    {
-     "testo": "nota chiarimento e proroga .pdf*pdf*462004*b04b36da5d954e09b_20261027095835685*SHA256*A000124B672CCE79E2A0D0531B9D6EB42FACCA4FBE0508F66AC1D1B9E14928E5*2026-10-2",
-     "url": "http://siaps.soresa.it/application/CTL_Library/functions/field/DisplayAttach.ASP?OPERATION=DISPLAY&FIELD=Allegato&PATH=%2E%2E%2F&FORMAT=N&TECHVALUE=nota%20chiarimento%20e%20proroga%20%2Epdf%2Apdf%2A462004%2Ab04b36da5d954e09b%5F20261027095835685%2ASHA256%2AA000124B672CCE79E2A0D0531B9D6EB42FACCA4FBE0508F66AC1D1B9E14928E5%2A2026%2D10%2D27T10%3A58%3A36*",
-     "chiarimento": true,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "nota chiarimento e proroga .pdf",
-     "bytes": 462004,
-     "sha256": "a000124b672cce79e2a0d0531b9d6eb42facca4fbe0508f66ac1d1b9e14928e5",
-     "caratteri_testo": 3182
-    },
-    {
-     "testo": "DISCIPLINARE - Strumentario Endoscopico.pdf",
-     "url": "https://siaps.soresa.it/application/CTL_Library/functions/field/DisplayAttach.ASP?OPERATION=DISPLAY&FIELD=ALLEGATO&PATH=%2E%2E%2F&TECHVALUE=DISCIPLINARE%20-%20Strumentario%20Endoscopico.pdf*pdf*1142140*e45d2f0316f54c488_20261013134739479*SHA256*4913104DBA4A7B264189DC0A1D5D889556DC28AD19D9E3AE6236D7E8BD6DA725*2026-10-13T15:47:41",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "DISCIPLINARE - Strumentario Endoscopico.pdf",
-     "bytes": 1142140,
-     "sha256": "4913104dba4a7b264189dc0a1d5d889556dc28ad19d9e3ae6236d7e8bd6da725",
-     "caratteri_testo": 143457
-    },
-    {
-     "testo": "Domanda di partecipazione con evidenza modifiche - Bando tipo n. 1-2023 agg. del.148.2026-2.pdf",
-     "url": "https://siaps.soresa.it/application/CTL_Library/functions/field/DisplayAttach.ASP?OPERATION=DISPLAY&FIELD=ALLEGATO&PATH=%2E%2E%2F&TECHVALUE=Domanda%20di%20partecipazione%20con%20evidenza%20modifiche%20-%20Bando%20tipo%20n.%201-2023%20agg.%20del.148.2026-2.pdf*pdf*324583*ree9f3c9bcdb4150a_20260922074054818*SHA256*EDABA63D576693AFEFD2E6C0BCE5BFFEFD3429A123669287014A80CD673C736E*2026-09-22T09:40:55",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "Domanda di partecipazione con evidenza modifiche - Bando tipo n. 1-2023 agg. del.148.2026-2.pdf",
-     "bytes": 324583,
-     "sha256": "edaba63d576693afefd2e6c0bce5bffefd3429a123669287014a80cd673c736e",
-     "caratteri_testo": 34956
-    },
-    {
-     "testo": "CH-TOR_GaraNoleggioEndoscopiBronco2026_CapitolatoTcenico_23.11.2026  (1).pdf",
-     "url": "https://siaps.soresa.it/application/CTL_Library/functions/field/DisplayAttach.ASP?OPERATION=DISPLAY&FIELD=ALLEGATO&PATH=%2E%2E%2F&TECHVALUE=CH-TOR_GaraNoleggioEndoscopiBronco2026_CapitolatoTcenico_23.11.2026%20%20(1).pdf*pdf*958592*rfe9b197d48c4a148_20261123121626089*SHA256*23E079D37777FA7CE97AF0C87A993F170ADD5100459394D5B5F9FC8B0A4C66FC*2026-11-23T13:16:27",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "CH-TOR_GaraNoleggioEndoscopiBronco2026_CapitolatoTcenico_23.11.2026 (1).pdf",
-     "bytes": 958592,
-     "sha256": "23e079d37777fa7ce97af0c87a993f170add5100459394d5b5f9fc8b0a4c66fc",
-     "caratteri_testo": 36837
-    },
-    {
-     "testo": "CH-TOR_GaraNoleggioEndoscopiBronco2026_CapitolatoTcenico_23.11.2026  (1).pdf*pdf*958592*bd9c7e7ebf904ef98_20261123120454858*SHA256*23E079D37777FA7CE97AF0C87A993",
-     "url": "http://siaps.soresa.it/application/CTL_Library/functions/field/DisplayAttach.ASP?OPERATION=DISPLAY&FIELD=Allegato&PATH=%2E%2E%2F&FORMAT=N&TECHVALUE=CH%2DTOR%5FGaraNoleggioEndoscopiBronco2026%5FCapitolatoTcenico%5F23%2E11%2E2026%20%20%281%29%2Epdf%2Apdf%2A958592%2Abd9c7e7ebf904ef98%5F20261123120454858%2ASHA256%2A23E079D37777FA7CE97AF0C87A993F170ADD5100459394D5B5F9FC8B0A4C66FC%2A2026%2D11%2D23T13%3A04%3A55*",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "CH-TOR_GaraNoleggioEndoscopiBronco2026_CapitolatoTcenico_23.11.2026 (1).pdf",
-     "bytes": 958592,
-     "sha256": "23e079d37777fa7ce97af0c87a993f170add5100459394d5b5f9fc8b0a4c66fc",
-     "caratteri_testo": 36837
-    },
-    {
-     "testo": "CH-TOR_GaraNoleggioEndoscopiBronco2026_CapitolatoTcenico_23.11.2026  (1).pdf*pdf*958592*e3a2f19cb6f043eba_20261123120419147*SHA256*23E079D37777FA7CE97AF0C87A993",
-     "url": "http://siaps.soresa.it/application/CTL_Library/functions/field/DisplayAttach.ASP?OPERATION=DISPLAY&FIELD=Allegato&PATH=%2E%2E%2F&FORMAT=N&TECHVALUE=CH%2DTOR%5FGaraNoleggioEndoscopiBronco2026%5FCapitolatoTcenico%5F23%2E11%2E2026%20%20%281%29%2Epdf%2Apdf%2A958592%2Ae3a2f19cb6f043eba%5F20261123120419147%2ASHA256%2A23E079D37777FA7CE97AF0C87A993F170ADD5100459394D5B5F9FC8B0A4C66FC%2A2026%2D11%2D23T13%3A04%3A20*",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "CH-TOR_GaraNoleggioEndoscopiBronco2026_CapitolatoTcenico_23.11.2026 (1).pdf",
-     "bytes": 958592,
-     "sha256": "23e079d37777fa7ce97af0c87a993f170add5100459394d5b5f9fc8b0a4c66fc",
-     "caratteri_testo": 36837
-    },
-    {
-     "testo": "CH-TOR_GaraNoleggioEndoscopiBronco2026_CapitolatoTcenico_10.12.2025 REV.pdf*pdf*973832*ae652239cc3240409_20261103095003357*SHA256*AA825F728EAA17909D021563BBD199",
-     "url": "http://siaps.soresa.it/application/CTL_Library/functions/field/DisplayAttach.ASP?OPERATION=DISPLAY&FIELD=Allegato&PATH=%2E%2E%2F&FORMAT=N&TECHVALUE=CH%2DTOR%5FGaraNoleggioEndoscopiBronco2026%5FCapitolatoTcenico%5F10%2E12%2E2025%20REV%2Epdf%2Apdf%2A973832%2Aae652239cc3240409%5F20261103095003357%2ASHA256%2AAA825F728EAA17909D021563BBD1993F09A9E1FC893595D285BA45442529DF3B%2A2026%2D11%2D03T10%3A50%3A11*",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "CH-TOR_GaraNoleggioEndoscopiBronco2026_CapitolatoTcenico_10.12.2025 REV.pdf",
-     "bytes": 973832,
-     "sha256": "aa825f728eaa17909d021563bbd1993f09a9e1fc893595d285ba45442529df3b",
-     "caratteri_testo": 38031
-    }
-   ],
-   "esito": "ok",
-   "chiarimenti_trovati": true,
-   "cig": [
-    "BD58E5FC81"
-   ]
-  },
-  {
-   "id_avviso": "1b803921-8340-4d67-8079-0c4d7fb3379c",
-   "url": "https://soginprocurement.tle.app.jaggaer.com/esop/guest/go/opportunity/detail?opportunityId=20297",
-   "piattaforma": "Jaggaer / BravoSolution",
-   "link_generico": false,
-   "controllato": "2026-12-14T12:58:25+00:00",
-   "stato_http": 200,
-   "url_finale": "https://soginprocurement.tle.app.jaggaer.com/esop/toolkit/opportunity/ns/20297/detail.si?isOnModification=false&_ncp=1797253105701.314017-2",
-   "sha256_pagina": "29c3872faa45e94d6dd070ff98a71c1657719289ab83dce2fb4241179a15b7a0",
-   "titolo": "Bando di Gara: tender_4395 - C0251S26 Accordo Quadro per Servizi di manutenzione e assistenza tecnica delle cabine e della strumentazione della rete di monitoraggio della qualità dell’aria (SOGIN PROC",
-   "login": false,
-   "chiarimenti": {
-    "documenti_pubblicati": [
-     "C0251S26_Informazioni e Chiarimenti_1_10...",
-     "C0251S26_Informazioni e Chiarimenti_2_19..."
-    ],
-    "sezioni": [],
-    "faq_piattaforma": [],
-    "frasi": [
-     "pdf (954 KB) 06/11/2026 11:44 19 C0251S26_Informazioni e Chiarimenti_1_10",
-     "(358 KB) 10/11/2026 13:35 20 C0251S26_Informazioni e Chiarimenti_2_19"
-    ]
-   },
-   "pec_nella_pagina": [],
-   "documenti_trovati": 20,
-   "documenti": [
-    {
-     "testo": "C0251S26_Informazioni e Chiarimenti_1_10...",
-     "url": "https://soginprocurement.tle.app.jaggaer.com/esop/toolkit/DownloadProxy/48427517?verify=15&oid=92561490&fileId=53335767",
-     "chiarimento": true,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "C0251S26_Informazioni e Chiarimenti_1_10.11.2026.pdf",
-     "bytes": 366208,
-     "sha256": "2d962b9e44b78cb0145d20acbfd59ed5de9b940d124e2f9acd11ad402d9849db",
-     "caratteri_testo": 1887
-    },
-    {
-     "testo": "C0251S26_Informazioni e Chiarimenti_2_19...",
-     "url": "https://soginprocurement.tle.app.jaggaer.com/esop/toolkit/DownloadProxy/48624518?verify=15&oid=92897620&fileId=53551452",
-     "chiarimento": true,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "C0251S26_Informazioni e Chiarimenti_2_19.11.2026.pdf",
-     "bytes": 412081,
-     "sha256": "07e9935094b47496f75a7c551fd2428aceb80ef1b5d1a086d021ce1dd8959cf1",
-     "caratteri_testo": 5047
-    },
-    {
-     "testo": "C0251S26_Disciplinare di Gara.pdf",
-     "url": "https://soginprocurement.tle.app.jaggaer.com/esop/toolkit/DownloadProxy/48369701?verify=15&oid=92463810&fileId=53275709",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "C0251S26_Disciplinare di Gara.pdf",
-     "bytes": 976618,
-     "sha256": "6a67b9ee12e695a21a1b40b307bdfb00686e7e080ee682c26cea0f2f95624906",
-     "caratteri_testo": 179916
-    },
-    {
-     "testo": "All. al contratto_C0251S26_Addendum_Info...",
-     "url": "https://soginprocurement.tle.app.jaggaer.com/esop/toolkit/DownloadProxy/48928943?verify=15&oid=93411261&fileId=53882363",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "All. al contratto_C0251S26_Addendum_Information_Security.pdf",
-     "bytes": 582700,
-     "sha256": "d1b8c42b7cc6d4acd8fb5466be4b53aecd00acd293a261ce7a8d665f5bf8a4cc",
-     "caratteri_testo": 51224
-    },
-    {
-     "testo": "allegati_da_consultare.zip",
-     "url": "https://soginprocurement.tle.app.jaggaer.com/esop/toolkit/DownloadProxy/48369515?verify=15&oid=92463621&fileId=53275636",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "allegati_da_consultare.zip",
-     "bytes": 15238305,
-     "sha256": "ef921b68bafd14a85d6616f2d986db589a25da3381e8374d527f74dc249f4bea",
-     "caratteri_testo": 779195
-    },
-    {
-     "testo": "Art.20.1_lett.d)_Modello_dichiarazione_r...",
-     "url": "https://soginprocurement.tle.app.jaggaer.com/esop/toolkit/DownloadProxy/48984852?verify=15&oid=93494857&fileId=53925328",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "Art.20.1_lett.d)_Modello_dichiarazione_riduzione_garanzia_Rev.01.docx",
-     "bytes": 40712,
-     "sha256": "e3e65fa3c2856f5f831f6264de2a15d6b81b02460f1b531d7eecd7f56a488a59",
-     "caratteri_testo": 8269
-    },
-    {
-     "testo": "Art.20.1_lett.d.1)_Modello attest.pag.bo...",
-     "url": "https://soginprocurement.tle.app.jaggaer.com/esop/toolkit/DownloadProxy/48369671?verify=15&oid=92463774&fileId=53275686",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "Art.20.1_lett.d.1)_Modello attest.pag.bollo.docx",
-     "bytes": 27492,
-     "sha256": "32d9b5f673996166360f67cae1bc014caad45b3b116c340dfd0ee7c4463ecc82",
-     "caratteri_testo": 2224
-    },
-    {
-     "testo": "Art.20.1_lett.e)_(eventuale)_istanza_di_...",
-     "url": "https://soginprocurement.tle.app.jaggaer.com/esop/toolkit/DownloadProxy/48369672?verify=15&oid=92463775&fileId=53275687",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "Art.20.1_lett.e)_(eventuale)_istanza_di_partec_mod_A.docx",
-     "bytes": 53227,
-     "sha256": "551e44f87b2735ed160edf935a1653a1359a8ca8d08a3262ce8f13d05681f97f",
-     "caratteri_testo": 18990
-    }
-   ],
-   "esito": "ok",
-   "chiarimenti_trovati": true,
-   "cig": [
-    "BDA9CFC5C6"
-   ]
-  },
-  {
-   "id_avviso": "e26222ec-d68c-4753-bd2c-28ab33952a27",
-   "url": "https://appaltisuam.regione.marche.it/PortaleAppalti/it/procedure/codice/G11998",
-   "piattaforma": "PortaleAppalti (Maggioli)",
-   "link_generico": false,
-   "controllato": "2026-12-14T12:58:32+00:00",
-   "stato_http": 200,
-   "url_finale": "https://appaltisuam.regione.marche.it/PortaleAppalti/it/ppgare_detail.wp?actionPath=/ExtStr2/do/FrontEnd/Bandi/openProcedura.action&currentFrame=7&codice=G11998",
-   "sha256_pagina": "682dc50d65b6694d4925a11663a7664236a94a20f98ac72da7fd86a27db50a18",
-   "titolo": "Portale gare d'appalto|Dettaglio procedura",
-   "login": false,
-   "chiarimenti": {
-    "documenti_pubblicati": [],
-    "sezioni": [],
-    "faq_piattaforma": [],
-    "frasi": [
-     "entro le 12:00 Data termine richiesta chiarimenti : 04/12/2026 Data termine risposta chiarimenti agli operatori : 10/12/2026 Riferimento procedura : G11998 Stato : In corso Lotti Dati aperti BDNCP Altri atti e documenti Sezione Documentazione di gara Bando di gara Disciplinare di gara Relazione tecnica illustrativa Capitolato tecnico Quadro ec"
-    ]
-   },
-   "pec_nella_pagina": [],
-   "documenti_trovati": 15,
-   "documenti": [
-    {
-     "testo": "Disciplinare di gara",
-     "url": "https://appaltisuam.regione.marche.it/PortaleAppalti/do/FrontEnd/DocDig/downloadDocumentoPubblico.action;jsessionid=68A79B2FE067B5B034E35FF135B99063?codice=G11998&id=132675&idprg=",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "Disciplinare di gara Abbonamenti.pdf",
-     "bytes": 1020766,
-     "sha256": "f24d139107f45391df34621fe2d0272741fe8180ee7f5c70ef97d0e3c72cc7c6",
-     "caratteri_testo": 245820
-    },
-    {
-     "testo": "Bando di gara",
-     "url": "https://appaltisuam.regione.marche.it/PortaleAppalti/do/FrontEnd/DocDig/downloadDocumentoPubblico.action;jsessionid=68A79B2FE067B5B034E35FF135B99063?codice=G11998&id=132633&idprg=",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "Bando di gara Abbonamenti.pdf",
-     "bytes": 104160,
-     "sha256": "468aecce361cada1387731b3699867e81f0d83dc87342f960504f3a212b1d246",
-     "caratteri_testo": 6715
-    },
-    {
-     "testo": "Capitolato tecnico",
-     "url": "https://appaltisuam.regione.marche.it/PortaleAppalti/do/FrontEnd/DocDig/downloadDocumentoPubblico.action;jsessionid=68A79B2FE067B5B034E35FF135B99063?codice=G11998&id=132568&idprg=",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "Allegato B_Capitolato abbonamenti_exe_rettificato.pdf",
-     "bytes": 525501,
-     "sha256": "a90e4199b1bb475f4e2ea04a9e0627ad7ddec88bb81c3ec84d28450dd60f8c45",
-     "caratteri_testo": 63643
-    },
-    {
-     "testo": "Relazione tecnica illustrativa",
-     "url": "https://appaltisuam.regione.marche.it/PortaleAppalti/do/FrontEnd/DocDig/downloadDocumentoPubblico.action;jsessionid=68A79B2FE067B5B034E35FF135B99063?codice=G11998&id=132567&idprg=",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "Allegato A_Relazione Tecnico Illustrativa_ABBONAMENTI_DEFINITIVA 6_11.pdf",
-     "bytes": 698188,
-     "sha256": "07ae7464f95d2af61107246564f8355a18c16729654494ecba470cbba1e4f62d",
-     "caratteri_testo": 82792
-    },
-    {
-     "testo": "Quadro economico generale",
-     "url": "https://appaltisuam.regione.marche.it/PortaleAppalti/do/FrontEnd/DocDig/downloadDocumentoPubblico.action;jsessionid=68A79B2FE067B5B034E35FF135B99063?codice=G11998&id=132569&idprg=",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "Allegato C_ProspettoEconomicoGenerale_exe_rettificato.pdf",
-     "bytes": 72628,
-     "sha256": "bbb8712719d90083a08cc97d7698392ba645fdee575e9c17e310ae5f08470973",
-     "caratteri_testo": 2772
-    },
-    {
-     "testo": "Schema offerta economica",
-     "url": "https://appaltisuam.regione.marche.it/PortaleAppalti/do/FrontEnd/DocDig/downloadDocumentoPubblico.action;jsessionid=68A79B2FE067B5B034E35FF135B99063?codice=G11998&id=132578&idprg=",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "Allegato D_Schema Offerta Economica.pdf",
-     "bytes": 344228,
-     "sha256": "3e7b8617ea7d1e77c8146ffdd9de2bd552fffcb9acc4b01d11c62c211594b8ad",
-     "caratteri_testo": 5820
-    },
-    {
-     "testo": "Schema di offerta tecnica",
-     "url": "https://appaltisuam.regione.marche.it/PortaleAppalti/do/FrontEnd/DocDig/downloadDocumentoPubblico.action;jsessionid=68A79B2FE067B5B034E35FF135B99063?codice=G11998&id=132577&idprg=",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "Allegato E_Schema Offerta Tecnica_revisionato 6_11_2026.pdf",
-     "bytes": 436076,
-     "sha256": "3c4cdbffc800a9f2e40d678e4d8956307a12f31f9a7356f85c35a9753f252c67",
-     "caratteri_testo": 21438
-    },
-    {
-     "testo": "Schema contratto",
-     "url": "https://appaltisuam.regione.marche.it/PortaleAppalti/do/FrontEnd/DocDig/downloadDocumentoPubblico.action;jsessionid=68A79B2FE067B5B034E35FF135B99063?codice=G11998&id=132570&idprg=",
-     "chiarimento": false,
-     "stato_http": 200,
-     "esito": "scaricato",
-     "nome_file": "Allegato F_Schema_di_contratto_revisionato_formato_6_11_2026.pdf",
-     "bytes": 198072,
-     "sha256": "2205a2e6873de6854ea0d9e70c24c6af9a4dda0cf64c70e8b95041dfd36e88e6",
-     "caratteri_testo": 45928
-    }
-   ],
-   "esito": "ok",
-   "chiarimenti_trovati": true,
-   "cig": [
-    "BDBBF2EFCF"
-   ]
-  },
   {
    "id_avviso": "6fc8a70c-154f-422a-aac9-91e907f2c827",
    "url": "https://piattaformaacquisti.rai.it/PortaleAppalti/it/procedure/codice/G50483",
@@ -2316,6 +1944,39 @@
    ]
   },
   {
+   "id_avviso": "1e954166-35c1-4463-a974-ad7ed1e5d134",
+   "url": "https://capannori.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=451&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=453",
+   "piattaforma": "Traspare",
+   "link_generico": false,
+   "controllato": "2026-12-17T05:10:02+00:00",
+   "stato_http": 200,
+   "url_finale": "https://capannori.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=451&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=453",
+   "sha256_pagina": "302288a644a5bb606ccabb4bcb366db7d62c1bc4ae2c483a096b52dbb87d7982",
+   "titolo": "dettaglio-trasparenza",
+   "login": false,
+   "chiarimenti": {
+    "documenti_pubblicati": [],
+    "sezioni": [
+     {
+      "testo": "Leggi le FAQ",
+      "url": "https://www.comune.capannori.lu.it/domande-frequenti/"
+     }
+    ],
+    "faq_piattaforma": [],
+    "frasi": []
+   },
+   "pec_nella_pagina": [
+    "pg.comune.capannori.lu.it@cert.legalmail.it"
+   ],
+   "documenti_trovati": 0,
+   "documenti": [],
+   "esito": "pagina senza documenti",
+   "chiarimenti_trovati": true,
+   "cig": [
+    "BE4A58DBAB"
+   ]
+  },
+  {
    "id_avviso": "e63c669d-6692-4f09-b536-00b8c75197f2",
    "url": "https://montedomini.acquistitelematici.it/tender-esiti/dettaglio/592",
    "piattaforma": "DigitalPA acquistitelematici",
@@ -2566,6 +2227,39 @@
    ]
   },
   {
+   "id_avviso": "62528745-d099-4a0a-8cb0-c997515599a1",
+   "url": "https://capannori.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=451&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=453",
+   "piattaforma": "Traspare",
+   "link_generico": false,
+   "controllato": "2026-12-17T05:10:04+00:00",
+   "stato_http": 200,
+   "url_finale": "https://capannori.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=451&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=453",
+   "sha256_pagina": "f0f03019ca05c0f4882f381327c3d3b37dbddb5fddea533e17be8c32d797bbd2",
+   "titolo": "dettaglio-trasparenza",
+   "login": false,
+   "chiarimenti": {
+    "documenti_pubblicati": [],
+    "sezioni": [
+     {
+      "testo": "Leggi le FAQ",
+      "url": "https://www.comune.capannori.lu.it/domande-frequenti/"
+     }
+    ],
+    "faq_piattaforma": [],
+    "frasi": []
+   },
+   "pec_nella_pagina": [
+    "pg.comune.capannori.lu.it@cert.legalmail.it"
+   ],
+   "documenti_trovati": 0,
+   "documenti": [],
+   "esito": "pagina senza documenti",
+   "chiarimenti_trovati": true,
+   "cig": [
+    "BE4B05E8B9"
+   ]
+  },
+  {
    "id_avviso": "bbe22d9c-da1f-4a47-85e8-840d54a9e39a",
    "url": "https://appalti-villasofia-cervello.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G08926",
    "piattaforma": "PortaleAppalti (Maggioli)",
@@ -2589,6 +2283,17 @@
    "chiarimenti_trovati": false,
    "cig": [
     "BE1A41602B"
+   ]
+  },
+  {
+   "id_avviso": "7ddd7539-e39b-4b4b-a0ec-5f4d77adc360",
+   "url": "https://portaleappalti.sace.it/PortaleAppalti/it/procedure/codice/G02780",
+   "piattaforma": "PortaleAppalti (Maggioli)",
+   "link_generico": false,
+   "controllato": "2026-12-17T05:10:02+00:00",
+   "esito": "non raggiungibile (SSLError)",
+   "cig": [
+    "BDC3BBD9CD"
    ]
   },
   {
@@ -4287,6 +3992,32 @@
    "chiarimenti_trovati": false,
    "cig": [
     "BE28C5EF65"
+   ]
+  },
+  {
+   "id_avviso": "db903872-f576-45e0-8478-5120e8fa0f9d",
+   "url": "https://app.albofornitori.it/alboeproc/albo_eav",
+   "piattaforma": "Albofornitori.it",
+   "link_generico": false,
+   "controllato": "2026-12-17T05:10:02+00:00",
+   "stato_http": 200,
+   "url_finale": "https://app.albofornitori.it/alboeproc/albo_eav",
+   "sha256_pagina": "3f2a1a57d988d5526acf7d748fd2537d062f9cce6984f7b111edaeaf2de7762d",
+   "titolo": "Net4market",
+   "login": false,
+   "chiarimenti": {
+    "documenti_pubblicati": [],
+    "sezioni": [],
+    "faq_piattaforma": [],
+    "frasi": []
+   },
+   "pec_nella_pagina": [],
+   "documenti_trovati": 0,
+   "documenti": [],
+   "esito": "pagina senza documenti",
+   "chiarimenti_trovati": false,
+   "cig": [
+    "BE4444978B"
    ]
   },
   {
