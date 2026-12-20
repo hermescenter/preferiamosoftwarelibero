@@ -1,33 +1,7 @@
 {
  "versione": "arricchisci-0.1 (2026-12-14)",
- "generato": "2026-12-19T05:14:04+00:00",
+ "generato": "2026-12-20T05:12:04+00:00",
  "avvisi": [
-  {
-   "id_avviso": "043f1f71-af28-469c-b5c3-44776b32b607",
-   "url": "https://federnuoto.acquistitelematici.it/tender/66",
-   "piattaforma": "DigitalPA acquistitelematici",
-   "link_generico": false,
-   "controllato": "2026-12-18T05:10:57+00:00",
-   "stato_http": 429,
-   "url_finale": "https://federnuoto.acquistitelematici.it/tender/66",
-   "sha256_pagina": "5de3d5ec7995e4e9f00754eec376dfc1fb733a5e8ea59e7ceb087c30965c243c",
-   "titolo": "429 Too Many Requests",
-   "login": false,
-   "chiarimenti": {
-    "documenti_pubblicati": [],
-    "sezioni": [],
-    "faq_piattaforma": [],
-    "frasi": []
-   },
-   "pec_nella_pagina": [],
-   "documenti_trovati": 0,
-   "documenti": [],
-   "esito": "errore HTTP",
-   "chiarimenti_trovati": false,
-   "cig": [
-    "BE2F7F696E"
-   ]
-  },
   {
    "id_avviso": "b6decd22-e434-4f2b-86bc-eb3063704566",
    "url": "http://www.comune.iglesias.ca.it",
@@ -4344,7 +4318,7 @@
    "url": "https://app.albofornitori.it/alboeproc/albo_asi",
    "piattaforma": "Albofornitori.it",
    "link_generico": false,
-   "controllato": "2026-12-16T05:12:02+00:00",
+   "controllato": "2026-12-20T05:10:01+00:00",
    "stato_http": 200,
    "url_finale": "https://app.albofornitori.it/alboeproc/albo_asi",
    "sha256_pagina": "bdf6faa08e47d9f3d8d7ad61ee5b88ccc716257169a3b91bbf2e471b9a00f6dd",
