@@ -20,6 +20,7 @@ Stato al **14/12/2026**. Ogni voce ha un ticket su GitHub; ogni versione è una 
 - Schema giuridico della richiesta e della procura, con i legali ([#4]({{ site.repo }}/issues/4)) {:.da}
 - Associazione capofila (ASSOLI) e sostenitori (Hermes Center, Copernicani) decisi; altre associazioni da definire ([#5]({{ site.repo }}/issues/5)) {:.corso}
 - Pagine «Chi siamo» e «Aderisci» con istruzioni e moduli di adesione ([#20]({{ site.repo }}/issues/20)) {:.fatto}
+- Modulo di adesione sul sito, senza account GitHub: apre il ticket e avvisa Telegram; capofila in evidenza in «Chi siamo» ([#29]({{ site.repo }}/issues/29)) {:.corso}
 - Criteri verificabili e procedura di adesione delle imprese ([#6]({{ site.repo }}/issues/6)) {:.corso}
 - Gare aperte di software dall'Osservatorio ([#7]({{ site.repo }}/issues/7)) {:.corso}
 - Invii e risposte tramite Accesso Civico Online ([#8]({{ site.repo }}/issues/8)) {:.corso}

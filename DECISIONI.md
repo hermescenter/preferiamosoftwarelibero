@@ -33,3 +33,9 @@
 ## Da fare per Fabio
 
 L'elenco aggiornato dei passi che richiedono l'account di Fabio (console dei motori di ricerca, BotFather, legali) è in [STATE.md](STATE.md#da-fare-per-fabio).
+
+## Modulo di adesione (#29, 21/12/2026)
+
+- **D-13 (21/12/2026, Fabio).** Adesione dal sito con un modulo ospitato da noi, senza obbligo di account GitHub: ci si qualifica come **associazione** che sostiene ed è visibile, o come **azienda** firmataria delle iniziative rivolte alla PA. Il modulo apre un ticket GitHub e scrive nel gruppo Telegram. La capofila (ASSOLI, nome ufficiale «Associazione per il Software Libero») è in evidenza in «Chi siamo». La chat di comunità è l'invito principale a contribuire.
+- **Proposta (Claude).** Il ticket pubblico e il messaggio Telegram contengono solo nome, sito e testi dell'attività, dopo il consenso spuntato nel modulo. L'email e il nome della persona restano in un file riservato sul server (rif. `ADE-…`), per rispondere.
+- **Da decidere (Fabio).** (1) Ok al servizio (`adesioni_servizio.py`, utente `ubuntu`, porta 8802) e alla riga di Caddy: AGENTS.md § 5. (2) Indirizzo del servizio: proposta `moduli.51-158-36-151.sslip.io`, senza toccare il DNS; poi un nome del dominio del progetto. (3) Titolare del trattamento e informativa privacy per le email raccolte (L-15).

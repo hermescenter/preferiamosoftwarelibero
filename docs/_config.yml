@@ -6,6 +6,7 @@ lang: it_IT
 # Gruppo Telegram della comunità: lo crea Fabio (#2); finché è vuoto i bottoni portano alla pagina Comunità
 telegram: "https://t.me/+SdcTp7CGa_FmOGY0"
 repo: https://github.com/hermescenter/preferiamosoftwarelibero
+adesioni_url: ""   # indirizzo del servizio del modulo di adesione (#29); vuoto = si usano i pulsanti GitHub e Telegram
 goatcounter: ""
 # Verifica delle console dei motori di ricerca (#18): token dei meta tag, vuoti finché Fabio non li dà.
 # In alternativa (consigliata per Google) record TXT nel DNS su Internet.bs: vedi STATE.md, «Da fare per Fabio».

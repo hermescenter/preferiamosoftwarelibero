@@ -1,17 +1,20 @@
 ---
 title: Chi siamo
 description: "Chi promuove Preferiamo Software Libero: ASSOLI come associazione di rappresentanza che guida le campagne di richieste, Hermes Center e Copernicani come sostenitori, le imprese del software libero aderenti. Come unirsi."
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-21
 ---
 {% assign p = site.data.partecipanti %}
 # Chi siamo
 
 Stato al **{{ p.aggiornato | date: "%d/%m/%Y" }}**: iniziativa in avvio, nessuna richiesta ancora inviata.
 
-## Associazione capofila
+## Associazione capofila {#capofila}
 
-{% for a in p.associazioni %}{% if a.ruolo == "capofila" %}**[{{ a.nome }}]({{ a.sito }})**. {{ a.descrizione }}
+<div class="vc-chat" markdown="1">
+{% for a in p.associazioni %}{% if a.ruolo == "capofila" %}**La capofila dell'iniziativa è [{{ a.nome }}]({{ a.sito }}).** {{ a.descrizione }}
 {% endif %}{% endfor %}
+</div>
+
 Le procure e il testo delle richieste seguono lo [schema giuridico](legale/), in preparazione ([#4]({{ site.repo }}/issues/4)).
 
 ## Sostenitori
@@ -31,12 +34,14 @@ Le adesioni diventano operative con il modello di procura ([#4]({{ site.repo }}/
 {% endif %}
 Possono aderire le imprese la cui attività è **in prevalenza orientata al software libero**, in modo verificabile. Ogni impresa compare qui solo dopo la verifica dei criteri e la sua conferma scritta. [Come aderire](aderisci.html#imprese).
 
-## Unisciti alla comunità
+## Unisciti alla comunità {#comunita}
 
-Chiunque può partecipare: imprese, associazioni, sviluppatori, chi lavora nella pubblica amministrazione, cittadini.
-Nel **gruppo Telegram** si discutono le gare, gli indicatori e le prossime campagne.
+Chiunque può partecipare: imprese, associazioni, sviluppatori, giornalisti, chi lavora nella pubblica amministrazione, cittadini.
 
-<p><a class="btn btn-primary" href="{{ site.telegram }}">Entra nel gruppo Telegram</a> <a class="btn btn-outline-primary" href="comunita.html">Tutti i canali</a></p>
+- **Sei un'associazione** e vuoi sostenere l'iniziativa ed esserne visibile, o **un'azienda** che vuole firmare le iniziative rivolte alla pubblica amministrazione? [Compila il modulo]({{ '/aderisci.html' | relative_url }}{% if site.adesioni_url != "" %}#modulo{% endif %}): non serve un account GitHub.
+- **Entra nella chat di comunità.** Ti invitiamo caldamente: nel **gruppo Telegram** si discutono le gare, gli indicatori e le prossime campagne, e lì puoi dire subito come vuoi contribuire.
+
+<p><a class="btn btn-primary" href="{{ site.telegram }}">Entra nel gruppo Telegram</a> <a class="btn btn-outline-primary" href="{{ '/aderisci.html' | relative_url }}">Come aderire</a> <a class="btn btn-outline-primary" href="comunita.html">Tutti i canali</a></p>
 
 ## Avvio tecnico
 
