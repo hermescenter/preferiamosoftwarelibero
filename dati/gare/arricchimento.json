@@ -1,35 +1,7 @@
 {
  "versione": "arricchisci-0.1 (2026-12-14)",
- "generato": "2026-12-20T05:12:04+00:00",
+ "generato": "2026-12-21T05:12:04+00:00",
  "avvisi": [
-  {
-   "id_avviso": "b6decd22-e434-4f2b-86bc-eb3063704566",
-   "url": "http://www.comune.iglesias.ca.it",
-   "piattaforma": "sito dell'ente o altra piattaforma",
-   "link_generico": true,
-   "controllato": "2026-12-18T05:11:18+00:00",
-   "stato_http": 200,
-   "url_finale": "https://www.comune.iglesias.ca.it/it/index.html",
-   "sha256_pagina": "686770ae479de7a8fc6adeabfe58f5ef34f8d8db546e188774aeb82800bd6df6",
-   "titolo": "Comune di Iglesias - Iglesias",
-   "login": false,
-   "chiarimenti": {
-    "documenti_pubblicati": [],
-    "sezioni": [],
-    "faq_piattaforma": [],
-    "frasi": []
-   },
-   "pec_nella_pagina": [
-    "protocollo.comune.iglesias@pec.it"
-   ],
-   "documenti_trovati": 0,
-   "documenti": [],
-   "esito": "pagina generica",
-   "chiarimenti_trovati": false,
-   "cig": [
-    "BDDC2EA8C5"
-   ]
-  },
   {
    "id_avviso": "32fe7c88-3d9b-45b4-b0de-540fc89fdf7b",
    "url": "https://extranet.abbanoa.it/PortaleAppalti/it/procedure/codice/G03004",
@@ -1289,10 +1261,10 @@
    "url": "https://capannori.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=451&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=453",
    "piattaforma": "Traspare",
    "link_generico": false,
-   "controllato": "2026-12-17T05:10:02+00:00",
+   "controllato": "2026-12-21T05:10:01+00:00",
    "stato_http": 200,
    "url_finale": "https://capannori.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=451&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=453",
-   "sha256_pagina": "302288a644a5bb606ccabb4bcb366db7d62c1bc4ae2c483a096b52dbb87d7982",
+   "sha256_pagina": "9bcd1b871e3aad57d20dfaa9938f4afd5d1161d7ff67f5d0caad5a37b5cae7ed",
    "titolo": "dettaglio-trasparenza",
    "login": false,
    "chiarimenti": {
@@ -1620,10 +1592,10 @@
    "url": "https://capannori.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=451&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=453",
    "piattaforma": "Traspare",
    "link_generico": false,
-   "controllato": "2026-12-17T05:10:04+00:00",
+   "controllato": "2026-12-21T05:10:04+00:00",
    "stato_http": 200,
    "url_finale": "https://capannori.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=451&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=453",
-   "sha256_pagina": "f0f03019ca05c0f4882f381327c3d3b37dbddb5fddea533e17be8c32d797bbd2",
+   "sha256_pagina": "dcfa2d9356d32de908f1cdb3dcd9e2b62bd5a97d39f9b017d988f1d68c9108ec",
    "titolo": "dettaglio-trasparenza",
    "login": false,
    "chiarimenti": {
@@ -1679,7 +1651,7 @@
    "url": "https://portaleappalti.sace.it/PortaleAppalti/it/procedure/codice/G02780",
    "piattaforma": "PortaleAppalti (Maggioli)",
    "link_generico": false,
-   "controllato": "2026-12-17T05:10:02+00:00",
+   "controllato": "2026-12-21T05:10:01+00:00",
    "esito": "non raggiungibile (SSLError)",
    "cig": [
     "BDC3BBD9CD"
@@ -3657,7 +3629,7 @@
    "url": "https://app.albofornitori.it/alboeproc/albo_eav",
    "piattaforma": "Albofornitori.it",
    "link_generico": false,
-   "controllato": "2026-12-17T05:10:02+00:00",
+   "controllato": "2026-12-21T05:10:01+00:00",
    "stato_http": 200,
    "url_finale": "https://app.albofornitori.it/alboeproc/albo_eav",
    "sha256_pagina": "3f2a1a57d988d5526acf7d748fd2537d062f9cce6984f7b111edaeaf2de7762d",

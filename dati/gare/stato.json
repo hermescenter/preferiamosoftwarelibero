@@ -1,9 +1,9 @@
 {
- "aggiornato": "2026-12-20",
- "gare": 129,
- "segnale_cpv": 112,
+ "aggiornato": "2026-12-21",
+ "gare": 128,
+ "segnale_cpv": 111,
  "segnale_testo": 17,
  "fonte": "mxmap-it/analisi-spesa-ict, pvl_avvisi.py estrai-bandi (#97)",
- "fonte_generata": "2026-12-20T04:20:31+00:00",
- "pvl_scaricata_fino_al": "2026-12-19"
+ "fonte_generata": "2026-12-21T04:20:24+00:00",
+ "pvl_scaricata_fino_al": "2026-12-20"
 }
