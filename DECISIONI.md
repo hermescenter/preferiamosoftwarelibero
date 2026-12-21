@@ -36,5 +36,11 @@ L'elenco aggiornato dei passi che richiedono l'account di Fabio (console dei mot
 
 ## Adesione dalla chat (#29, 21/12/2026)
 
-- **D-13 (21/12/2026, Fabio).** L'adesione si fa **nella chat di comunità**: la pagina «Aderisci» invita a entrare e a scrivere un messaggio (modelli da copiare per aziende e associazioni), a fare lì le domande e a candidare l'adesione. Nessun modulo né servizio nostro: era troppo complicato. I moduli GitHub restano come alternativa. La capofila (ASSOLI, nome ufficiale «Associazione per il Software Libero») è in evidenza in «Chi siamo».
+*Nota: la prima stesura usava D-13, già preso per le versioni 0.2 e 0.3; corretto in D-16 il 21/12/2026.*
+
+- **D-16 (21/12/2026, Fabio).** L'adesione si fa **nella chat di comunità**: la pagina «Aderisci» invita a entrare e a scrivere un messaggio (modelli da copiare per aziende e associazioni), a fare lì le domande e a candidare l'adesione. Nessun modulo né servizio nostro: era troppo complicato. I moduli GitHub restano come alternativa. La capofila (ASSOLI, nome ufficiale «Associazione per il Software Libero») è in evidenza in «Chi siamo».
 - **Conseguenza.** Il consenso alla pubblicazione di nome e sito (D-03) si chiede nel messaggio-modello e si conferma in chat; l'elenco degli aderenti si aggiorna dopo la conferma scritta. Non raccogliamo email: l'informativa privacy del modulo non serve.
+
+## Telegram: voci solo su @osservatoriops (#30, 21/12/2026)
+
+- **D-17 (21/12/2026, Fabio).** Nel gruppo «Preferiamo Software Libero» **non** si mandano più gli aggiornamenti feature per feature: le voci del registro vanno **solo su @osservatoriops** (Security Ops), dove le pubblica già il registro dell'Osservatorio. Nel gruppo resta un **riepilogo settimanale** (lunedì 8:45, `telegram.py rendiconto`). Il cron orario `telegram.py voci` è spento dal 21/12/2026 (riga commentata nel crontab di `ubuntu`, copia di prima in `lavoro/`). Sostituisce la parte «voci una per una» di D-09.

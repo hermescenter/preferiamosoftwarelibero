@@ -8,11 +8,11 @@ mxmap-it/osservatorio-nazionale-sovranita-digitale), così niente quarta copia d
     python3 strumenti/telegram.py setup    # titolo, descrizione e foto del gruppo/canale, link d'invito (lo stampa)
     python3 strumenti/telegram.py pin      # pubblica o aggiorna il messaggio fissato (comunicazione/telegram-messaggio-fissato.html)
     python3 strumenti/telegram.py pin nuovo  # messaggio nuovo con la locandina sopra il testo; lo fissa e toglie il vecchio (#27)
-    python3 strumenti/telegram.py voci [--prova]        # ogni voce nuova del registro su questo progetto, come in @osservatoriops
+    python3 strumenti/telegram.py voci [--prova]        # ogni voce nuova del registro nel gruppo: SPENTO dal 21/12/2026 (D-17), le voci vanno solo su @osservatoriops
     python3 strumenti/telegram.py rendiconto [--prova]  # il lunedì: sintesi della settimana precedente
 Le voci si postano una volta sola (state.json: voci_postate); al primo giro si recuperano tutte quelle dal 14/12/2026.
 Cron (richieste di Fabio del 14/12/2026; il registro dell'Osservatorio gira alle :15):
-    40 * * * * /usr/bin/python3 /home/ubuntu/progetti/preferiamo-software-libero/strumenti/telegram.py voci >> /home/ubuntu/.config/preferiamosoftwarelibero-bot/log 2>&1
+    (spento il 21/12/2026, D-17 — #30) 40 * * * * /usr/bin/python3 /home/ubuntu/progetti/preferiamo-software-libero/strumenti/telegram.py voci >> /home/ubuntu/.config/preferiamosoftwarelibero-bot/log 2>&1
     45 8 * * 1 /usr/bin/python3 /home/ubuntu/progetti/preferiamo-software-libero/strumenti/telegram.py rendiconto >> /home/ubuntu/.config/preferiamosoftwarelibero-bot/log 2>&1
 Testi: docs/brand/index.md («Testi pronti per Telegram»). Grafica: docs/brand/png/."""
 import datetime as dt, html, json, os, re, subprocess, sys, time, urllib.request
