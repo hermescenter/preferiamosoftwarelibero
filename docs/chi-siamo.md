@@ -38,7 +38,7 @@ Possono aderire le imprese la cui attività è **in prevalenza orientata al soft
 
 Chiunque può partecipare: imprese, associazioni, sviluppatori, giornalisti, chi lavora nella pubblica amministrazione, cittadini.
 
-- **Sei un'associazione** e vuoi sostenere l'iniziativa ed esserne visibile, o **un'azienda** che vuole firmare le iniziative rivolte alla pubblica amministrazione? [Compila il modulo]({{ '/aderisci.html' | relative_url }}{% if site.adesioni_url != "" %}#modulo{% endif %}): non serve un account GitHub.
+- **Sei un'associazione** e vuoi sostenere l'iniziativa ed esserne visibile, o **un'azienda** che vuole firmare le iniziative rivolte alla pubblica amministrazione? [scrivi un messaggio nella chat]({{ '/aderisci.html' | relative_url }}#chat): non serve un account GitHub.
 - **Entra nella chat di comunità.** Ti invitiamo caldamente: nel **gruppo Telegram** si discutono le gare, gli indicatori e le prossime campagne, e lì puoi dire subito come vuoi contribuire.
 
 <p><a class="btn btn-primary" href="{{ site.telegram }}">Entra nel gruppo Telegram</a> <a class="btn btn-outline-primary" href="{{ '/aderisci.html' | relative_url }}">Come aderire</a> <a class="btn btn-outline-primary" href="comunita.html">Tutti i canali</a></p>
