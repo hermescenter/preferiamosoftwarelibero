@@ -1,6 +1,6 @@
 ---
 title: Chi siamo
-description: "Chi promuove Preferiamo Software Libero: ASSOLI come associazione di rappresentanza che guida le campagne di richieste, Hermes Center e Copernicani come sostenitori, le imprese del software libero aderenti. Come unirsi."
+description: "Chi promuove Preferiamo Software Libero: ASSOLI come associazione di rappresentanza che guida le campagne di richieste, Hermes Center, Copernicani e Software Libero Liguria come sostenitori, le imprese del software libero aderenti. Come unirsi."
 last_modified_at: 2026-12-21
 ---
 {% assign p = site.data.partecipanti %}

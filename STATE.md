@@ -56,3 +56,5 @@ Si aprono solo dopo la base dati di valutazioni comparative pre-fatte pro open s
 **Adesione dalla chat (#29, D-16).** La pagina «Aderisci» porta a entrare nella chat Telegram e a scrivere un messaggio (modelli per aziende e associazioni, `aderisci.html#chat`). Il modulo con servizio proprio è stato **scartato** il 21/12/2026 perché troppo complicato. «Chi siamo» ha la capofila in evidenza e l'invito alla chat; il messaggio fissato su Telegram rimanda ai modelli.
 
 **Telegram (#30, D-17).** Dal 21/12/2026 nel gruppo non escono più le voci una per una (cron `telegram.py voci` spento): vanno solo su @osservatoriops dal registro dell'Osservatorio. Nel gruppo resta il riepilogo settimanale del lunedì alle 8:45 (`telegram.py rendiconto`).
+
+**Sostenitori (#31, D-18).** Dal 22/12/2026 anche Software Libero Liguria tra le associazioni a supporto (oltre a Hermes Center e Copernicani; capofila ASSOLI).

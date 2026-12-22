@@ -44,3 +44,7 @@ L'elenco aggiornato dei passi che richiedono l'account di Fabio (console dei mot
 ## Telegram: voci solo su @osservatoriops (#30, 21/12/2026)
 
 - **D-17 (21/12/2026, Fabio).** Nel gruppo «Preferiamo Software Libero» **non** si mandano più gli aggiornamenti feature per feature: le voci del registro vanno **solo su @osservatoriops** (Security Ops), dove le pubblica già il registro dell'Osservatorio. Nel gruppo resta un **riepilogo settimanale** (lunedì 8:45, `telegram.py rendiconto`). Il cron orario `telegram.py voci` è spento dal 21/12/2026 (riga commentata nel crontab di `ubuntu`, copia di prima in `lavoro/`). Sostituisce la parte «voci una per una» di D-09.
+
+## Software Libero Liguria tra i sostenitori (#31, 22/12/2026)
+
+- **D-18 (22/12/2026, Fabio).** Software Libero Liguria (https://softwareliberoliguria.org/) è aggiunta tra le associazioni a supporto, come sostenitore. Eccezione a D-03 decisa da Fabio, come per D-11. Resta da chiedere all'associazione un riscontro scritto, se Fabio lo vuole.

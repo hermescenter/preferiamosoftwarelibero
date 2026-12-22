@@ -18,7 +18,7 @@ Stato al **14/12/2026**. Ogni voce ha un ticket su GitHub; ogni versione è una 
 - Gruppo Telegram, bot e messaggio fissato ([#2]({{ site.repo }}/issues/2)) {:.fatto}
 - Dominio preferiamosoftwarelibero.it ([#3]({{ site.repo }}/issues/3)) {:.fatto}
 - Schema giuridico della richiesta e della procura, con i legali ([#4]({{ site.repo }}/issues/4)) {:.da}
-- Associazione capofila (ASSOLI) e sostenitori (Hermes Center, Copernicani) decisi; altre associazioni da definire ([#5]({{ site.repo }}/issues/5)) {:.corso}
+- Associazione capofila (ASSOLI) e sostenitori (Hermes Center, Copernicani, Software Libero Liguria) decisi; altre associazioni da definire ([#5]({{ site.repo }}/issues/5)) {:.corso}
 - Pagine «Chi siamo» e «Aderisci» con istruzioni e moduli di adesione ([#20]({{ site.repo }}/issues/20)) {:.fatto}
 - Adesione dalla chat di comunità, con messaggi modello nella pagina «Aderisci»; capofila in evidenza in «Chi siamo» ([#29]({{ site.repo }}/issues/29)) {:.fatto}
 - Criteri verificabili e procedura di adesione delle imprese ([#6]({{ site.repo }}/issues/6)) {:.corso}
