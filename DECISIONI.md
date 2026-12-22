@@ -48,3 +48,7 @@ L'elenco aggiornato dei passi che richiedono l'account di Fabio (console dei mot
 ## Software Libero Liguria tra i sostenitori (#31, 22/12/2026)
 
 - **D-18 (22/12/2026, Fabio).** Software Libero Liguria (https://softwareliberoliguria.org/) è aggiunta tra le associazioni a supporto, come sostenitore. Eccezione a D-03 decisa da Fabio, come per D-11. Resta da chiedere all'associazione un riscontro scritto, se Fabio lo vuole.
+
+## Open Genova APS tra i sostenitori (#32, 22/12/2026)
+
+- **D-19 (22/12/2026, Fabio).** Open Genova APS (https://associazione.opengenova.org/) aderisce come sostenitore. Eccezione a D-03 decisa da Fabio, come D-18. La descrizione sul sito è generica ([da verificare] con l'associazione).

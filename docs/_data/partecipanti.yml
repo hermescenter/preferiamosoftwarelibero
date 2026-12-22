@@ -22,6 +22,11 @@ associazioni:
     sito: https://softwareliberoliguria.org/
     ruolo: sostenitore
     descrizione: "Rete regionale che promuove il software libero e l'open source: sostiene l'iniziativa."
+  - nome: Open Genova APS
+    breve: Open Genova
+    sito: https://associazione.opengenova.org/
+    ruolo: sostenitore
+    descrizione: "Associazione di promozione sociale di Genova: sostiene l'iniziativa."
 imprese:
   - nome: Continuity Srl
     sito: https://continuity.space/

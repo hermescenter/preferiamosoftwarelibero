@@ -57,4 +57,4 @@ Si aprono solo dopo la base dati di valutazioni comparative pre-fatte pro open s
 
 **Telegram (#30, D-17).** Dal 21/12/2026 nel gruppo non escono più le voci una per una (cron `telegram.py voci` spento): vanno solo su @osservatoriops dal registro dell'Osservatorio. Nel gruppo resta il riepilogo settimanale del lunedì alle 8:45 (`telegram.py rendiconto`).
 
-**Sostenitori (#31, D-18).** Dal 22/12/2026 anche Software Libero Liguria tra le associazioni a supporto (oltre a Hermes Center e Copernicani; capofila ASSOLI).
+**Sostenitori (#31, D-18).** Dal 22/12/2026 anche Software Libero Liguria tra le associazioni a supporto (oltre a Hermes Center e Copernicani; capofila ASSOLI). Dal 22/12/2026 aderisce anche Open Genova APS (#32, D-19).
