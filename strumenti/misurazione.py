@@ -214,9 +214,10 @@ def barre(k, vista, gruppi):
     else:
         righe.sort(key=lambda x: (-x[2], str(x[0])))
     massimo = 100 if k["unita"] == "%" else (max([x[1] for x in righe] or [1]) or 1)
+    senza_n = k["misura"] in ("conteggio", "somma")
     li = "".join(
         f'<tr data-tip="{e(etichetta(g))}: {e(fmt(v, k["unita"]))}{"" if k["misura"] == "conteggio" else f" (su {n} richieste)"}">'
-        f'<th scope="row">{e(etichetta(g))}{"" if k["misura"] in ("conteggio", "somma") else f" <span class=vc-n>({n})</span>"}</th><td class="vc-bv">{e(fmt(v, k["unita"]))}</td>'
+        f'<th scope="row">{e(etichetta(g))}{"" if senza_n else f' <span class="vc-n">({n})</span>'}</th><td class="vc-bv">{e(fmt(v, k["unita"]))}</td>'
         f'<td class="vc-bb"><span class="vc-barra" style="width:{max(1, round(100 * v / massimo))}%"></span></td></tr>'
         for g, v, n in righe)
     return (f'<table class="vc-barre"><caption>per {e(DIMENSIONI.get(dim, dim))}</caption><tbody>{li}</tbody></table>')
