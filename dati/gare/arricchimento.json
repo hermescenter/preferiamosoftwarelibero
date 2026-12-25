@@ -1,59 +1,7 @@
 {
  "versione": "arricchisci-0.1 (2026-12-14)",
- "generato": "2026-12-24T05:14:04+00:00",
+ "generato": "2026-12-25T05:12:06+00:00",
  "avvisi": [
-  {
-   "id_avviso": "1f414659-880b-4a56-a4bf-013399296734",
-   "url": "https://www.acquistinretepa.it",
-   "piattaforma": "MEPA / Acquisti in rete (Consip)",
-   "link_generico": true,
-   "controllato": "2026-12-22T05:10:02+00:00",
-   "stato_http": 200,
-   "url_finale": "https://www.acquistinretepa.it/opencms/opencms/",
-   "sha256_pagina": "fd4b5c98f754a7e8a9b333312261061630a78343bbc5d0deccedbb846153c0b1",
-   "titolo": "Homepage | Acquisti in rete",
-   "login": false,
-   "chiarimenti": {
-    "documenti_pubblicati": [],
-    "sezioni": [],
-    "faq_piattaforma": [],
-    "frasi": []
-   },
-   "pec_nella_pagina": [],
-   "documenti_trovati": 0,
-   "documenti": [],
-   "esito": "pagina generica",
-   "chiarimenti_trovati": false,
-   "cig": [
-    "BDEA48340F"
-   ]
-  },
-  {
-   "id_avviso": "5ebae67e-51bb-4abc-9128-eb2c0b1b624d",
-   "url": "https://app.albofornitori.it/alboeproc/albo_servizicivici",
-   "piattaforma": "Albofornitori.it",
-   "link_generico": false,
-   "controllato": "2026-12-23T05:10:01+00:00",
-   "stato_http": 200,
-   "url_finale": "https://app.albofornitori.it/alboeproc/albo_servizicivici",
-   "sha256_pagina": "4a67a974a33c15bc007c8baa6bd458ceb50d4cff26ce11f871ff451a6e693022",
-   "titolo": "Net4market",
-   "login": false,
-   "chiarimenti": {
-    "documenti_pubblicati": [],
-    "sezioni": [],
-    "faq_piattaforma": [],
-    "frasi": []
-   },
-   "pec_nella_pagina": [],
-   "documenti_trovati": 0,
-   "documenti": [],
-   "esito": "pagina senza documenti",
-   "chiarimenti_trovati": false,
-   "cig": [
-    "BE48545801"
-   ]
-  },
   {
    "id_avviso": "033c5f6f-01ae-4bf6-ba79-bb0124033aa0",
    "url": "https://acquisti.gruppocap.it/",
@@ -955,6 +903,125 @@
    ]
   },
   {
+   "id_avviso": "71dd0071-81b1-4e09-b536-21265c41e777",
+   "url": "https://tea.tle.app.jaggaer.com/esop/guest/go/opportunity/detail?opportunityId=20226",
+   "piattaforma": "Jaggaer / BravoSolution",
+   "link_generico": false,
+   "controllato": "2026-12-25T05:10:01+00:00",
+   "stato_http": 200,
+   "url_finale": "https://tea.tle.app.jaggaer.com/esop/toolkit/opportunity/ns/20226/detail.si?isOnModification=false&_ncp=1798175403517.1451039-2",
+   "sha256_pagina": "70749f690ebb73948736a5e468bca6076dc982d35a7b88284f222c65b08463ee",
+   "titolo": "Bando di Gara: tender_305 - Servizio di manutenzione dei sistemi di telecontrollo gas (Gruppo TEA)",
+   "login": false,
+   "chiarimenti": {
+    "documenti_pubblicati": [
+     "18_Chiarimenti al 23.11.2026.pdf"
+    ],
+    "sezioni": [],
+    "faq_piattaforma": [],
+    "frasi": [
+     "008 KB) 06/11/2026 10:54 17 18_Chiarimenti al 23"
+    ]
+   },
+   "pec_nella_pagina": [],
+   "documenti_trovati": 21,
+   "documenti": [
+    {
+     "testo": "18_Chiarimenti al 23.11.2026.pdf",
+     "url": "https://tea.tle.app.jaggaer.com/esop/toolkit/DownloadProxy/48673809?verify=15&oid=92979226&fileId=53600037",
+     "chiarimento": true,
+     "stato_http": 200,
+     "esito": "scaricato",
+     "nome_file": "18_Chiarimenti al 23.11.2026.pdf",
+     "bytes": 132354,
+     "sha256": "8869951a4b8aa133c9545a04b03dac4bf31a815fab5b94bfbec165b272ab6f22",
+     "caratteri_testo": 1304
+    },
+    {
+     "testo": "02_Disciplinare di gara_signed.pdf",
+     "url": "https://tea.tle.app.jaggaer.com/esop/toolkit/DownloadProxy/48368588?verify=15&oid=92462422&fileId=53275106",
+     "chiarimento": false,
+     "stato_http": 200,
+     "esito": "scaricato",
+     "nome_file": "02_Disciplinare di gara_signed.pdf",
+     "bytes": 691017,
+     "sha256": "3e0977c4f8dff415f67d782d764e64d09bb588f7179515972091692c66a78178",
+     "caratteri_testo": 103487
+    },
+    {
+     "testo": "01_Bando di gara.pdf",
+     "url": "https://tea.tle.app.jaggaer.com/esop/toolkit/DownloadProxy/48368587?verify=15&oid=92462421&fileId=53275105",
+     "chiarimento": false,
+     "stato_http": 200,
+     "esito": "scaricato",
+     "nome_file": "01_Bando di gara.pdf",
+     "bytes": 138460,
+     "sha256": "0a1a30553607b2ae4bef5e7f58d493788f8a2b4f1a68c5d8540fc8395b7287d0",
+     "caratteri_testo": 7091
+    },
+    {
+     "testo": "20_Bando di gara rettificato.pdf",
+     "url": "https://tea.tle.app.jaggaer.com/esop/toolkit/DownloadProxy/48695314?verify=15&oid=93020881&fileId=53631669",
+     "chiarimento": false,
+     "stato_http": 200,
+     "esito": "scaricato",
+     "nome_file": "20_Bando di gara rettificato.pdf",
+     "bytes": 140330,
+     "sha256": "79cf518e8591879330b5bb1f58e30f401a001d97e28c7c484270105ca3cd59dd",
+     "caratteri_testo": 7447
+    },
+    {
+     "testo": "22_Bando di gara rettificato 2.pdf",
+     "url": "https://tea.tle.app.jaggaer.com/esop/toolkit/DownloadProxy/49260349?verify=15&oid=93984476&fileId=54253978",
+     "chiarimento": false,
+     "stato_http": 200,
+     "esito": "scaricato",
+     "nome_file": "22_Bando di gara rettificato 2.pdf",
+     "bytes": 140311,
+     "sha256": "e4830fa012d2c66d3080a2b68755abf151aa8742dc4597a30302f0ddb84acb1b",
+     "caratteri_testo": 7444
+    },
+    {
+     "testo": "07_Capitolato Speciale d'Appalto.pdf",
+     "url": "https://tea.tle.app.jaggaer.com/esop/toolkit/DownloadProxy/48368603?verify=15&oid=92462426&fileId=53275110",
+     "chiarimento": false,
+     "stato_http": 200,
+     "esito": "scaricato",
+     "nome_file": "07_Capitolato Speciale d'Appalto.pdf",
+     "bytes": 442665,
+     "sha256": "0c3c443f8ec7515dbce29fff64226d342edb01a2251bb5d78df2f9953316f6fc",
+     "caratteri_testo": 73249
+    },
+    {
+     "testo": "19_Avviso di proroga_signed.pdf",
+     "url": "https://tea.tle.app.jaggaer.com/esop/toolkit/DownloadProxy/48673814?verify=15&oid=92979231&fileId=53600040",
+     "chiarimento": false,
+     "stato_http": 200,
+     "esito": "scaricato",
+     "nome_file": "19_Avviso di proroga_signed.pdf",
+     "bytes": 349464,
+     "sha256": "59e2873a6580112b0525ad063975edf75d2cfad40cb187130fadcf7e5ac1d376",
+     "caratteri_testo": 2916
+    },
+    {
+     "testo": "21_Avviso di proroga n.2_signed.pdf",
+     "url": "https://tea.tle.app.jaggaer.com/esop/toolkit/DownloadProxy/49233215?verify=15&oid=93936096&fileId=54219981",
+     "chiarimento": false,
+     "stato_http": 200,
+     "esito": "scaricato",
+     "nome_file": "21_Avviso di proroga n.2_signed.pdf",
+     "bytes": 349836,
+     "sha256": "19af563e9512f69f93f030f547884a8d02426df06110c71b5bad396e1545a7ee",
+     "caratteri_testo": 2938
+    }
+   ],
+   "esito": "ok",
+   "chiarimenti_trovati": true,
+   "cig": [
+    "BD963247CE"
+   ]
+  },
+  {
    "id_avviso": "253abed6-3d05-4849-99be-5478194de607",
    "url": "https://procurement-gruppoacea.app.jaggaer.com/",
    "piattaforma": "Jaggaer / BravoSolution",
@@ -1063,10 +1130,10 @@
    "url": "https://capannori.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=451&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=453",
    "piattaforma": "Traspare",
    "link_generico": false,
-   "controllato": "2026-12-21T05:10:04+00:00",
+   "controllato": "2026-12-25T05:10:01+00:00",
    "stato_http": 200,
    "url_finale": "https://capannori.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=451&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=453",
-   "sha256_pagina": "dcfa2d9356d32de908f1cdb3dcd9e2b62bd5a97d39f9b017d988f1d68c9108ec",
+   "sha256_pagina": "3414aa30bf7474e6d99b757555b250f5e76be76d16be73e889d64f4adf4053b3",
    "titolo": "dettaglio-trasparenza",
    "login": false,
    "chiarimenti": {
@@ -1192,6 +1259,79 @@
    ]
   },
   {
+   "id_avviso": "e1b36200-ba9f-4bd9-90bf-d962c441d46c",
+   "url": "https://crui.acquistitelematici.it/tender/182",
+   "piattaforma": "DigitalPA acquistitelematici",
+   "link_generico": false,
+   "controllato": "2026-12-25T05:10:01+00:00",
+   "stato_http": 200,
+   "url_finale": "https://crui.acquistitelematici.it/tender/182",
+   "sha256_pagina": "cea3aa4b08eaddb639f7fb06b8d257318950a65bb24cfe7d49295aa2202c6248",
+   "titolo": "Albo fornitori e Professionisti del CRUI - Conferenza dei Rettori delle Università italiane",
+   "login": false,
+   "chiarimenti": {
+    "documenti_pubblicati": [],
+    "sezioni": [],
+    "faq_piattaforma": [
+     "https://crui.acquistitelematici.it/faq"
+    ],
+    "frasi": [
+     "000,00 € CIG: BDCC0FAD6F Stato: In corso Centro di costo: Risorse Informatiche Data pubblicazione                                    : 13 novembre 2026 16:00:00 Termine ultimo per la presentazione di quesiti: 22 gennaio 2027 12:00:00 Data scadenza: 01 febbraio 2027 15:00:00 Documentazione amministrativa richiesta: DGUE (Fac-simile o modulo da compilare) Domanda di partecipazione (Fac-simile o modulo da compilare) Garanzia Provvisoria Documento di Ident",
+     "26 (Fac-simile o modulo da compilare) Eventuali documenti integrativi Pubblicazioni Torna alla lista Effettua il login per partecipare Stampa riepilogo Elenco chiarimenti Procedura aperta per l’appalto relativo alla fornitura triennale di soluzioni software Microsoft e servizi connessi, per la CRUI/Università italiane Chiarimento n",
+     "Guido Sperduti Chiarimento n",
+     "Chiarimento n",
+     "5 Domanda: Quesito 1 - Benestare alla fatturazione Si chiede di chiarire se l｀emissione della fattura sia subordinata al rilascio di certificati di conformità, attestazioni di regolare esecuzione, benestari o altre autorizzazioni da parte della CRUI e/o degli Enti ad",
+     "dal Modulo 8: Servizi Professionali Certificati Microsoft erogati dall’operatore economico aggiudicatario per l｀emissione della fattura l｀OE aggiudicatario non dovrà produrre ulteriore documentazione Chiarimento n",
+     "6 Domanda: Quesito 2 - Calcolo delle garanzie provvisoria e definitiva Con riferimento alle garanzie richieste dalla procedura, si chiede di confermare: a) se la garanzia provvisoria debba essere calcolata nella misura del 2% dell｀importo a base di gara pari a € 120",
+     "Risposta: Quesito a): si faccia riferimento a quanto riportato nell｀art"
+    ]
+   },
+   "pec_nella_pagina": [
+    "segreteria.crui@pec.it"
+   ],
+   "documenti_trovati": 3,
+   "documenti": [
+    {
+     "testo": "(Fac-simile o modulo da compilare)",
+     "url": "https://crui.acquistitelematici.it/tender/moduli/2329/20261120154618-Schema-di-Domanda-di-partecipazione-gara-MICROSOFT-rettificato-20.11.2026.docx",
+     "chiarimento": false,
+     "stato_http": 200,
+     "esito": "scaricato",
+     "nome_file": "Domanda di partecipazione.11.2026.docx",
+     "bytes": 86231,
+     "sha256": "a0f59261145aa12097a32998733af8a911d90a818b4d3714e5de6f97c967a30b",
+     "caratteri_testo": 39227
+    },
+    {
+     "testo": "(Fac-simile o modulo da compilare)",
+     "url": "https://crui.acquistitelematici.it/tender/moduli/2336/20261222143140-Allegato-1-Modello-di-Offerta-Economica-Pesata-rettificato-22.12.26.xlsx",
+     "chiarimento": false,
+     "stato_http": 200,
+     "esito": "scaricato",
+     "nome_file": "Modello di Offerta Economica Pesata_rettificato_22.12.26.12.26.xlsx",
+     "bytes": 19418,
+     "sha256": "c13868fbd920b74074de64ac5a53bc061a2343640731ba56a128c24023dd6979",
+     "caratteri_testo": 0
+    },
+    {
+     "testo": "(Fac-simile o modulo da compilare)",
+     "url": "https://crui.acquistitelematici.it/tender/moduli/2335/20261113120156-Allegato-2-Schema-di-offerta-economica.docx",
+     "chiarimento": false,
+     "stato_http": 200,
+     "esito": "scaricato",
+     "nome_file": "Schema di offerta economica.docx",
+     "bytes": 49597,
+     "sha256": "e2a2ffcb9fc889d8a7840048604ffff61d20d7c2b3699597d2b37ec43b82897a",
+     "caratteri_testo": 5234
+    }
+   ],
+   "esito": "ok",
+   "chiarimenti_trovati": true,
+   "cig": [
+    "BDCC0FAD6F"
+   ]
+  },
+  {
    "id_avviso": "913e1586-0d2b-4d54-8bdd-4701494a2a47",
    "url": "https://ambientespa.acquistitelematici.it/tender/1427",
    "piattaforma": "DigitalPA acquistitelematici",
@@ -1313,6 +1453,68 @@
    "chiarimenti_trovati": true,
    "cig": [
     "BDFE440F47"
+   ]
+  },
+  {
+   "id_avviso": "d0106b4b-e071-4952-9afd-6334c716638f",
+   "url": "https://comunetermoli.traspare.com/announcements/3234",
+   "piattaforma": "Traspare",
+   "link_generico": false,
+   "controllato": "2026-12-25T05:10:01+00:00",
+   "stato_http": 200,
+   "url_finale": "https://comunetermoli.traspare.com/announcements",
+   "sha256_pagina": "62867685221b1d90e98981dee27cfd5d3a47893cb9bda5d5e3acbe4ff97aae44",
+   "titolo": "C.U.C. Termoli - Bandi di Gara",
+   "login": false,
+   "chiarimenti": {
+    "documenti_pubblicati": [],
+    "sezioni": [],
+    "faq_piattaforma": [],
+    "frasi": []
+   },
+   "pec_nella_pagina": [
+    "cuctermoli@pec.comune.termoli.cb.it"
+   ],
+   "documenti_trovati": 1,
+   "documenti": [
+    {
+     "testo": "LIVECARE",
+     "url": "http://www.livecare.it/it/download-software-assistenza-remota.php",
+     "chiarimento": false,
+     "stato_http": 200,
+     "esito": "pagina HTML, non un documento (login o sessione?)"
+    }
+   ],
+   "esito": "ok",
+   "chiarimenti_trovati": false,
+   "cig": [
+    "BE7A3B9F83"
+   ]
+  },
+  {
+   "id_avviso": "291938bd-a30b-4cff-b338-2f11196de704",
+   "url": "https://www.acquistinretepa.it/bandi/negoziata/adi/335a8acdf991e158",
+   "piattaforma": "MEPA / Acquisti in rete (Consip)",
+   "link_generico": false,
+   "controllato": "2026-12-25T05:10:01+00:00",
+   "stato_http": 200,
+   "url_finale": "https://www.acquistinretepa.it/opencms/opencms/index.html?force=true&bmctx=34C73F88694E3FCE1D56952215F1A1A2AD95E28F389E633789E68EC47C950034&password=secure_string&contextType=external&contextValue=%2Foam&OverrideRetryLimit=1&username=string&challenge_url=https%3A%2F%2Fwww.acquistinretepa.it%2Fopencms%2Fopencms%2Findex.html%3Fforce%3Dtrue&request_id=-8822236385729009172&authn_try_count=0&locale=it_IT&resource_url=https%253A%252F%252Fwww.acquistinretepa.it%252Fbandi%252Fnegoziata%252Fadi%252F335a8acdf991e158",
+   "sha256_pagina": "8e076f22832cb96c85ac38104d4b567c8a70443bb0fb9820becce50dc48bf2fb",
+   "titolo": "Homepage | Acquisti in rete",
+   "login": false,
+   "chiarimenti": {
+    "documenti_pubblicati": [],
+    "sezioni": [],
+    "faq_piattaforma": [],
+    "frasi": []
+   },
+   "pec_nella_pagina": [],
+   "documenti_trovati": 0,
+   "documenti": [],
+   "esito": "pagina senza documenti",
+   "chiarimenti_trovati": false,
+   "cig": [
+    "BE75041E15"
    ]
   },
   {
@@ -3490,6 +3692,32 @@
    ]
   },
   {
+   "id_avviso": "4747c7b0-5e91-41d1-9b59-acc1c5e9aefd",
+   "url": "https://portaleacquisti.terna.it/",
+   "piattaforma": "sito dell'ente o altra piattaforma",
+   "link_generico": true,
+   "controllato": "2026-12-25T05:10:01+00:00",
+   "stato_http": 200,
+   "url_finale": "https://portaleacquisti.terna.it/esop/ter-host/public/web/login.html?_ncp=1798175402968.439357-1",
+   "sha256_pagina": "d31c3838b848f7baea10ba242e48f53bf55e1f470cc5d4d7f0c2599aca6980ce",
+   "titolo": "",
+   "login": true,
+   "chiarimenti": {
+    "documenti_pubblicati": [],
+    "sezioni": [],
+    "faq_piattaforma": [],
+    "frasi": []
+   },
+   "pec_nella_pagina": [],
+   "documenti_trovati": 0,
+   "documenti": [],
+   "esito": "login richiesto",
+   "chiarimenti_trovati": false,
+   "cig": [
+    "BDF9F2CDFB"
+   ]
+  },
+  {
    "id_avviso": "0ecb7e25-eaed-4a35-95c5-9c3bc1593f9d",
    "url": "https://ivass.traspare.com",
    "piattaforma": "Traspare",
@@ -5059,6 +5287,17 @@
    ]
   },
   {
+   "id_avviso": "0b82c07d-da7d-4405-a728-5a6cf4f2dec1",
+   "url": "https://portaleappalti.sace.it/PortaleAppalti/it/procedure/codice/G02893",
+   "piattaforma": "PortaleAppalti (Maggioli)",
+   "link_generico": false,
+   "controllato": "2026-12-25T05:10:01+00:00",
+   "esito": "non raggiungibile (ConnectTimeout)",
+   "cig": [
+    "BE6C255FF7"
+   ]
+  },
+  {
    "id_avviso": "e06bc873-f9fa-4780-bab4-f165bd52214c",
    "url": "https://acquisti.stradeanas.it/web/login.html",
    "piattaforma": "sito dell'ente o altra piattaforma",
@@ -5298,6 +5537,17 @@
    ]
   },
   {
+   "id_avviso": "c37e1446-f1bc-487a-bf70-b14450e9f269",
+   "url": "https://portaleappalti.sace.it/PortaleAppalti/it/procedure/codice/G02896",
+   "piattaforma": "PortaleAppalti (Maggioli)",
+   "link_generico": false,
+   "controllato": "2026-12-25T05:10:43+00:00",
+   "esito": "non raggiungibile (ConnectTimeout)",
+   "cig": [
+    "BE708904B8"
+   ]
+  },
+  {
    "id_avviso": "ceaad018-832d-43df-92ce-ed55057e17a2",
    "url": "https://portaleappalti.comune.bari.it/PortaleAppalti/it/procedure/codice/S26014",
    "piattaforma": "PortaleAppalti (Maggioli)",
@@ -5384,6 +5634,37 @@
    "chiarimenti_trovati": false,
    "cig": [
     "BE5681C9B5"
+   ]
+  },
+  {
+   "id_avviso": "2dcbbf4b-5c1d-4841-a8f8-284315392c8c",
+   "url": "https://centraleacquisti.regione.lazio.it/bandi-e-strumenti-di-acquisto/dettaglio-bando?tipo_doc=BANDO_GARA_PORTALE&id_doc=26990715",
+   "piattaforma": "sito dell'ente o altra piattaforma",
+   "link_generico": false,
+   "controllato": "2026-12-25T05:10:01+00:00",
+   "stato_http": 200,
+   "url_finale": "https://centraleacquisti.regione.lazio.it/bandi-e-strumenti-di-acquisto/dettaglio-bando?tipo_doc=BANDO_GARA_PORTALE&id_doc=26990715",
+   "sha256_pagina": "5ea9c0cca447e62c23d20d5e413cafb0aab44774caa82f6c3ab3ec3787a16d48",
+   "titolo": "Dettaglio Bando - Centrale Acquisti",
+   "login": false,
+   "chiarimenti": {
+    "documenti_pubblicati": [],
+    "sezioni": [
+     {
+      "testo": "FAQ",
+      "url": "https://centraleacquisti.regione.lazio.it/supporto/risorse-utili/faq"
+     }
+    ],
+    "faq_piattaforma": [],
+    "frasi": []
+   },
+   "pec_nella_pagina": [],
+   "documenti_trovati": 0,
+   "documenti": [],
+   "esito": "pagina senza documenti",
+   "chiarimenti_trovati": true,
+   "cig": [
+    "BE72355BFC"
    ]
   },
   {
@@ -5492,6 +5773,17 @@
    "chiarimenti_trovati": false,
    "cig": [
     "BE6A3733BE"
+   ]
+  },
+  {
+   "id_avviso": "a86b5b57-55c2-4e94-b747-f379cd55fdf6",
+   "url": "http://www.ariaspa.it",
+   "piattaforma": "Sintel / ARIA (Lombardia)",
+   "link_generico": true,
+   "controllato": "2026-12-25T05:10:03+00:00",
+   "esito": "non raggiungibile (ConnectTimeout)",
+   "cig": [
+    "BE6F041556"
    ]
   },
   {
@@ -5755,6 +6047,32 @@
    ]
   },
   {
+   "id_avviso": "f895335e-dc95-445d-b2f3-b68b56983e0a",
+   "url": "https://portaleacquisti.cdp.it",
+   "piattaforma": "sito dell'ente o altra piattaforma",
+   "link_generico": true,
+   "controllato": "2026-12-25T05:10:04+00:00",
+   "stato_http": 200,
+   "url_finale": "https://portaleacquisti.cdp.it/",
+   "sha256_pagina": "d12c410869f0c9eba993cf9c9ab71d036e97afa8f1b63d523f9f205648df24a2",
+   "titolo": "",
+   "login": false,
+   "chiarimenti": {
+    "documenti_pubblicati": [],
+    "sezioni": [],
+    "faq_piattaforma": [],
+    "frasi": []
+   },
+   "pec_nella_pagina": [],
+   "documenti_trovati": 0,
+   "documenti": [],
+   "esito": "pagina generica",
+   "chiarimenti_trovati": false,
+   "cig": [
+    "BE6F65F1A5"
+   ]
+  },
+  {
    "id_avviso": "0eb9d908-9b7e-4def-b51b-57c4ce29f27b",
    "url": "http://www.ariaspa.it",
    "piattaforma": "Sintel / ARIA (Lombardia)",
@@ -5763,6 +6081,99 @@
    "esito": "non raggiungibile (ConnectTimeout)",
    "cig": [
     "BE5E33925E"
+   ]
+  },
+  {
+   "id_avviso": "1c11dcbe-f16e-46bc-9163-ede48ca1693c",
+   "url": "https://anconaentrate.tuttogare.it/gare/dettaglio.php?codice=81",
+   "piattaforma": "TuttoGare / Asmecomm",
+   "link_generico": false,
+   "controllato": "2026-12-25T05:10:06+00:00",
+   "stato_http": 200,
+   "url_finale": "https://anconaentrate.tuttogare.it/gare/dettaglio.php?codice=81",
+   "sha256_pagina": "a63e1fec3baa842909ba217237c6c77013474468727f71cb0c1ec038e55d0efe",
+   "titolo": "ANCONA ENTRATE SRL - TUTTOGARE",
+   "login": false,
+   "chiarimenti": {
+    "documenti_pubblicati": [],
+    "sezioni": [],
+    "faq_piattaforma": [],
+    "frasi": [
+     "500,00 Costi di sicurezza non soggetti a ribasso € 0,00 Scadenze Richiesta chiarimenti 26/01/2027 12:00 Scadenza presentazione 05/02/2027 12:00 Apertura offerte 09/02/2027 10:00 Allegati determina-gara-europea-a-procedura-aperta"
+    ]
+   },
+   "pec_nella_pagina": [
+    "anconaentrate@pec.anconaentrate.it"
+   ],
+   "documenti_trovati": 6,
+   "documenti": [
+    {
+     "testo": "disciplinare-di-gara-software-2026.pdf",
+     "url": "https://anconaentrate.tuttogare.it/allegati/open.php?codice=195&filename=ZGlzY2lwbGluYXJlLWRpLWdhcmEtc29mdHdhcmUtMjAyNi5wZGY=&sourceID=83&sourceType=Z2FyZS1wdWJsaWM=&general_connection=1",
+     "chiarimento": false,
+     "stato_http": 200,
+     "esito": "scaricato",
+     "nome_file": "disciplinare.di.gara.software.2026.pdf",
+     "bytes": 897166,
+     "sha256": "ac3a002e7bef7cfd2ce43a1e40302afb3f6a6b492ab88bfb4311f2154f676c3f",
+     "caratteri_testo": 170512
+    },
+    {
+     "testo": "capitolato-tecnico.pdf",
+     "url": "https://anconaentrate.tuttogare.it/allegati/open.php?codice=196&filename=Y2FwaXRvbGF0by10ZWNuaWNvLnBkZg==&sourceID=83&sourceType=Z2FyZS1wdWJsaWM=&general_connection=1",
+     "chiarimento": false,
+     "stato_http": 200,
+     "esito": "scaricato",
+     "nome_file": "capitolato.tecnico.pdf",
+     "bytes": 631406,
+     "sha256": "71628e6616a7e1a219c8560ee123124e511baa4c60573e5cbc3a1adf2027e007",
+     "caratteri_testo": 183989
+    },
+    {
+     "testo": "determina-gara-europea-a-procedura-aperta.pdf",
+     "url": "https://anconaentrate.tuttogare.it/allegati/open.php?codice=194&filename=ZGV0ZXJtaW5hLWdhcmEtZXVyb3BlYS1hLXByb2NlZHVyYS1hcGVydGEucGRm&sourceID=83&sourceType=Z2FyZS1wdWJsaWM=&general_connection=1",
+     "chiarimento": false,
+     "stato_http": 200,
+     "esito": "scaricato",
+     "nome_file": "determina.gara.europea.a.procedura.aperta.pdf",
+     "bytes": 479095,
+     "sha256": "05571d95e68c3fe84c233f62b9d95aed9a6fd4f1ff2ce4ab611b72ad3ea150be",
+     "caratteri_testo": 31334
+    },
+    {
+     "testo": "schema-contratto-software-2026.pdf",
+     "url": "https://anconaentrate.tuttogare.it/allegati/open.php?codice=197&filename=c2NoZW1hLWNvbnRyYXR0by1zb2Z0d2FyZS0yMDI2LnBkZg==&sourceID=83&sourceType=Z2FyZS1wdWJsaWM=&general_connection=1",
+     "chiarimento": false,
+     "stato_http": 200,
+     "esito": "scaricato",
+     "nome_file": "schema.contratto.software.2026.pdf",
+     "bytes": 248523,
+     "sha256": "334e98d44f6d6b5a7d6389bd51b3dac8ab535a3e46d0428c0c46dd7b8a476767",
+     "caratteri_testo": 34861
+    },
+    {
+     "testo": "domanda-di-partecipazione-software-2026.docx",
+     "url": "https://anconaentrate.tuttogare.it/allegati/open.php?codice=198&filename=ZG9tYW5kYS1kaS1wYXJ0ZWNpcGF6aW9uZS1zb2Z0d2FyZS0yMDI2LmRvY3g=&sourceID=83&sourceType=Z2FyZS1wdWJsaWM=&general_connection=1",
+     "chiarimento": false,
+     "stato_http": 200,
+     "esito": "scaricato",
+     "nome_file": "domanda.di.partecipazione.software.2026.docx",
+     "bytes": 50982,
+     "sha256": "d87bb3930b348bcc111994c2950cccf1644954788c6d300fd66f196030aa4ac8",
+     "caratteri_testo": 35064
+    },
+    {
+     "testo": "Verifica documento",
+     "url": "https://anconaentrate.tuttogare.it/allegati/verifica/form.php",
+     "chiarimento": false,
+     "stato_http": 200,
+     "esito": "pagina HTML, non un documento (login o sessione?)"
+    }
+   ],
+   "esito": "ok",
+   "chiarimenti_trovati": true,
+   "cig": [
+    "BE721652AF"
    ]
   },
   {
@@ -6236,6 +6647,34 @@
    ]
   },
   {
+   "id_avviso": "631e232f-bbac-4efc-813e-675af2345bf6",
+   "url": "https://www.sintel.regione.lombardia.it/eprocdata/arcaSearch.xhtml",
+   "piattaforma": "Sintel / ARIA (Lombardia)",
+   "link_generico": false,
+   "controllato": "2026-12-25T05:10:07+00:00",
+   "stato_http": 200,
+   "url_finale": "https://www.sintel.regione.lombardia.it/eprocdata/arcaSearch.xhtml",
+   "sha256_pagina": "913a3508164db58a324d994ff83fadfd751aa4abf3b62f9c687c4a1add77a5ff",
+   "titolo": "ARIA SpA",
+   "login": false,
+   "chiarimenti": {
+    "documenti_pubblicati": [],
+    "sezioni": [],
+    "faq_piattaforma": [],
+    "frasi": []
+   },
+   "pec_nella_pagina": [
+    "protocollo@pec.ariaspa.it"
+   ],
+   "documenti_trovati": 0,
+   "documenti": [],
+   "esito": "pagina senza documenti",
+   "chiarimenti_trovati": false,
+   "cig": [
+    "BE6F3322BC"
+   ]
+  },
+  {
    "id_avviso": "9efccea4-9e7e-44fd-bde1-00d83d4ee92a",
    "url": "https://eappalti-bandigara.regione.fvg.it/include/it/bandi-di-gara/80014930327/0/PROCEDURE?cartella=24cdbf64-10f5-443b-ae37-7d0fa93bf5eb",
    "piattaforma": "sito dell'ente o altra piattaforma",
@@ -6287,6 +6726,32 @@
     "BE68D682FE",
     "BE68D693D1",
     "BE68D6A4A4"
+   ]
+  },
+  {
+   "id_avviso": "74bfe33e-5750-4185-815f-a894811fdb05",
+   "url": "https://servizi.comune.milano.it/web/guest/ricerca-bandi-gara",
+   "piattaforma": "sito dell'ente o altra piattaforma",
+   "link_generico": false,
+   "controllato": "2026-12-25T05:10:08+00:00",
+   "stato_http": 200,
+   "url_finale": "https://servizi.comune.milano.it/web/guest/ricerca-bandi-gara",
+   "sha256_pagina": "8d2bfb5a9ed16a2d2c2092f98fbbec9ba0655c7323b422e6f8a0ed1360c1cde7",
+   "titolo": "Bandi e avvisi di gare, assegnazioni, progetti - Comune Milano",
+   "login": false,
+   "chiarimenti": {
+    "documenti_pubblicati": [],
+    "sezioni": [],
+    "faq_piattaforma": [],
+    "frasi": []
+   },
+   "pec_nella_pagina": [],
+   "documenti_trovati": 0,
+   "documenti": [],
+   "esito": "pagina senza documenti",
+   "chiarimenti_trovati": false,
+   "cig": [
+    "BE717A56EA"
    ]
   },
   {
