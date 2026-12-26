@@ -1,6 +1,6 @@
 # Preferiamo Software Libero — testo completo del sito
 
-Generato il 2026-12-25 da strumenti/llms_full.py. Indice: https://preferiamosoftwarelibero.it/llms.txt · Licenza dei testi: CC BY-SA 4.0.
+Generato il 2026-12-26 da strumenti/llms_full.py. Indice: https://preferiamosoftwarelibero.it/llms.txt · Licenza dei testi: CC BY-SA 4.0.
 
 
 ---
@@ -649,10 +649,10 @@ Fonte: https://preferiamosoftwarelibero.it/gare/index.html
 
 Gare aperte di software
 Stato al
-25/12/2026
+26/12/2026
 :
 141 gare
-(163 lotti) con il termine per le offerte non ancora scaduto, per 3.550 milioni di euro di valore stimato. Fonte: Pubblicità a valore legale di ANAC (PVL), scaricata fino al 24/12/2026. La pagina si aggiorna ogni mattina; le gare già viste si ricontrollano ogni 3 giorni.
+(163 lotti) con il termine per le offerte non ancora scaduto, per 3.550 milioni di euro di valore stimato. Fonte: Pubblicità a valore legale di ANAC (PVL), scaricata fino al 25/12/2026. La pagina si aggiorna ogni mattina; le gare già viste si ricontrollano ogni 3 giorni.
 Analisi, nessun invio.
 Questa pagina serve a preparare le richieste di chiarimento: nessuna richiesta è stata mandata agli enti. I dati estratti con l'LLM hanno sempre la citazione del documento; vanno controllati prima dell'uso.
 Backtesting dal 1/1/2026
@@ -660,20 +660,20 @@ Backtesting dal 1/1/2026
 #16
 .
 In sintesi
-34%
-pagina del bando trovata, con documenti (48 su 141)
-31%
-documenti scaricati (44)
-34%
-chiarimenti citati o pubblicati nella pagina (48); risposte già pubblicate in 5
-33%
-termine dei chiarimenti trovato dall'LLM (42 su 129 gare analizzate)
+29%
+pagina del bando trovata, con documenti (41 su 141)
+26%
+documenti scaricati (37)
+28%
+chiarimenti citati o pubblicati nella pagina (40); risposte già pubblicate in 7
+28%
+termine dei chiarimenti trovato dall'LLM (35 su 123 gare analizzate)
 Come si chiedono i chiarimenti
-(estrazione LLM su 129 gare): non indicato 90, tramite la piattaforma 39.
+(estrazione LLM su 123 gare): non indicato 89, tramite la piattaforma 34.
 Dove si pubblicano le risposte
-: non indicato 92, pagina della gara sulla piattaforma 25, sezione comunicazioni 7, altro 4, profilo del committente 1.
+: non indicato 90, pagina della gara sulla piattaforma 23, altro 6, sezione comunicazioni 4.
 Prodotti di un produttore indicati
-nei documenti: 145, di cui 6 con «o equivalente». Citano software libero, riuso o art. 68 CAD: 9 gare.
+nei documenti: 119, di cui 4 con «o equivalente». Citano software libero, riuso o art. 68 CAD: 8 gare.
 Lotti di software per CPV 48/72: 143; solo per parole dell'oggetto (da controllare): 20.
 Per piattaforma
 piattaforma
@@ -690,10 +690,10 @@ sito dell'ente o altra piattaforma
 3
 PortaleAppalti (Maggioli)
 20
-14
-14
-13
-13
+7
+7
+6
+6
 MEPA / Acquisti in rete (Consip)
 17
 0
@@ -734,7 +734,7 @@ Sintel / ARIA (Lombardia)
 8
 0
 0
-1
+0
 0
 START (Toscana)
 4
