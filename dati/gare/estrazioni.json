@@ -858,14 +858,15 @@
    "esito": "ok",
    "prompt": "estrazione-gara 0.1",
    "modello": "claude-sonnet-5-5",
-   "data": "2026-12-23",
+   "data": "2026-12-27",
    "caratteri_ingresso": 10733,
-   "sha256_ingresso": "0e727cad601bd5395af71d343af7416d6deef93d839dae57629a3e8b371e4881",
-   "costo_usd": 0.066538,
+   "sha256_ingresso": "2834cbe29883429633655efc57ae48891085b9d9226cff8bcd449a528b459ddd",
+   "costo_usd": 0.065798,
    "estrazione": {
-    "oggetto_sintetico": "Licenze software Veeam Data Cloud for M365 Advanced (cod. VDC-M365-ADV-2Y) per le strutture dell'ASL TO4, per 24 mesi.",
+    "oggetto_sintetico": "Fornitura di licenze software Veeam Data Cloud for M365 Advanced (cod. VDC-M365-ADV-2Y) per le strutture dell'ASL TO4, per 24 mesi.",
     "tipo_acquisto": [
-     "licenze"
+     "licenze",
+     "saas_cloud"
     ],
     "stato_procedura": "in_corso",
     "termine_offerte": {
@@ -915,18 +916,17 @@
     "criterio_aggiudicazione": "non_indicato",
     "durata_mesi": 24,
     "problemi": [
-     "La pagina della gara non è utilizzabile: contiene solo la homepage di Acquisti in rete (reindirizzamento al login), senza dati della gara.",
-     "Nessun documento di gara fornito (bando, disciplinare, capitolato, quesiti).",
+     "La pagina della gara non è stata acquisita: il testo ottenuto è la homepage di Acquisti in rete (pagina di login), senza contenuti della gara.",
+     "Nessun documento di gara (bando, disciplinare, capitolato) fornito.",
      "Termine per i chiarimenti non indicato.",
-     "Canale per i chiarimenti non indicato.",
-     "Luogo di pubblicazione delle risposte non indicato.",
-     "Non è indicato se serva registrazione alla piattaforma.",
+     "Canale e luogo di pubblicazione delle risposte non indicati.",
      "Criterio di aggiudicazione non indicato.",
      "Procedura non indicata nella PVL (campo vuoto); tipologia: indagine di mercato sotto soglia.",
-     "Il testo del prodotto non dice «o equivalente» (verificabile solo nei documenti, non disponibili).",
-     "Nessun riferimento a software libero, riuso o artt. 68-69 CAD nei materiali forniti."
+     "Non è indicato se sia ammesso un prodotto equivalente.",
+     "Non è indicato se serva registrazione alla piattaforma per inviare quesiti.",
+     "Termine offerte molto ravvicinato (2026-12-28) rispetto alla data odierna (2026-12-27)."
     ],
-    "note": "Dati ricavati solo dalla scheda PVL. CIG BE65868652, importo 200000.0, pubblicazione 2026-12-22, tipologia INDAGINI_DI_MERCATO_SOTTO_SOGLIA. Scadenza offerte alle 12:00 del 2026-12-28 secondo la PVL (l'orario è riportato con fuso +00:00). Durata di 24 mesi ricavata dall'oggetto della PVL. Stato «in_corso» dedotto dalla scadenza futura rispetto al 2026-12-23."
+    "note": "Dati ricavati solo dalla scheda PVL (CIG BE65868652, importo 200000.0, CPV 48517000-5, pubblicazione 2026-12-22, lotto 1). Link ai documenti: https://www.acquistinretepa.it/bandi/negoziata/adi/6feae7f6d97f7caa. L'orario del termine offerte è riportato nella PVL con offset +00:00."
    },
    "controlli_falliti": [
     "citazione_non_trovata:prodotti_indicati[0]"
@@ -1232,19 +1232,19 @@
    "esito": "ok",
    "prompt": "estrazione-gara 0.1",
    "modello": "claude-sonnet-5-5",
-   "data": "2026-12-24",
-   "caratteri_ingresso": 9754,
-   "sha256_ingresso": "144272ead3d51ac08414fc3b734e30d0c5ba7778a4b2625422fcae7bfad4bd94",
-   "costo_usd": 0.07283200000000001,
+   "data": "2026-12-27",
+   "caratteri_ingresso": 9889,
+   "sha256_ingresso": "0b08dae03c665fdf10c51ccf523a9beb7cfec0331730292215b32b9d73e53498",
+   "costo_usd": 0.069796,
    "estrazione": {
-    "oggetto_sintetico": "Servizi di manutenzione e assistenza dell'applicativo Medware di SINED S.r.l. in uso presso l'ASST di Cremona, con procedura negoziata ex art. 76 c.2 lett. b) D.Lgs. 36/2023.",
+    "oggetto_sintetico": "Servizi di manutenzione e assistenza dell'applicativo Medware di SINED S.r.l., già in uso presso l'ASST di Cremona, tramite procedura negoziata.",
     "tipo_acquisto": [
      "manutenzione_assistenza"
     ],
     "stato_procedura": "in_corso",
     "termine_offerte": {
      "data": "2026-12-29T12:00",
-     "citazione": "\"termine_offerte\": \"2026-12-29T12:00:00.000+00:00\"",
+     "citazione": "2026-12-29T12:00:00.000+00:00",
      "fonte": "PVL"
     },
     "termine_chiarimenti": {
@@ -1280,7 +1280,7 @@
       "prodotto": "Medware (applicativo di SINED S.r.l.)",
       "ruolo": "ambiente_esistente",
       "o_equivalente": false,
-      "citazione": "servizi di manutenzione ed assistenza dell’applicativo Medware dell’operatore economico SINED S.r.l. in uso presso l’ASST di Cremona",
+      "citazione": "manutenzione ed assistenza dell’applicativo Medware dell’operatore economico SINED S.r.l. in uso presso l’ASST di Cremona",
       "fonte": "PVL"
      }
     ],
@@ -1288,17 +1288,17 @@
     "criterio_aggiudicazione": "non_indicato",
     "durata_mesi": null,
     "problemi": [
-     "Nessun documento di gara fornito (bando, disciplinare, capitolato).",
-     "La pagina fornita è l'elenco generale dei bandi dell'ASST e non contiene la gara in oggetto.",
+     "Nessun documento di gara fornito: solo scheda PVL e pagina elenco bandi.",
+     "La pagina https://www.asst-cremona.it/bandi è un elenco generico e non contiene questa gara.",
      "Termine per i chiarimenti non indicato.",
      "Canale per i chiarimenti non indicato.",
      "Luogo di pubblicazione delle risposte non indicato.",
      "Criterio di aggiudicazione e durata non indicati.",
-     "Campo «procedura» vuoto nella PVL; tipologia PVL «INDAGINI_DI_MERCATO_SOTTO_SOGLIA» mentre l'oggetto parla di procedura negoziata.",
-     "Link ai documenti di gara punta alla pagina generale dei bandi, non alla gara.",
-     "Nell'elenco della pagina compare una data di pubblicazione anomala («04/08/2192») riferita a un'altra gara."
+     "Il campo procedura del PVL è vuoto; la tipologia PVL è «INDAGINI_DI_MERCATO_SOTTO_SOGLIA» mentre l'oggetto parla di procedura negoziata ex art. 76 c. 2 lett. b) D.Lgs. 36/2023.",
+     "Il termine offerte (29/12/2026) è molto vicino alla pubblicazione (23/12/2026) e alla data odierna (27/12/2026).",
+     "Importo PVL 202884.8 senza indicazione se IVA esclusa."
     ],
-    "note": "Scadenza offerte dalla sola PVL (2026-12-29 ore 12:00, con fuso +00:00 indicato). Importo PVL: 202884.8. Pubblicazione PVL: 2026-12-23. Stato «in_corso» dedotto dalla scadenza futura rispetto al 2026-12-24. Procedura riservata di fatto a un operatore indicato nell'oggetto (SINED S.r.l.), ma i materiali non lo esplicitano oltre l'oggetto."
+    "note": "Estrazione basata solo sulla scheda PVL (CIG BE710D8A31, CPV 72600000-6, importo 202884.8, pubblicazione 2026-12-23). Stato «in_corso» dedotto dalla scadenza offerte (2026-12-29) successiva alla data odierna (2026-12-27); nei materiali non c'è uno stato esplicito. L'orario 12:00 è riportato come nel PVL (offset +00:00)."
    },
    "controlli_falliti": []
   },
@@ -1635,76 +1635,6 @@
    "controlli_falliti": []
   },
   {
-   "id_avviso": "253abed6-3d05-4849-99be-5478194de607",
-   "esito": "ok",
-   "prompt": "estrazione-gara 0.1",
-   "modello": "claude-sonnet-5-5",
-   "data": "2026-12-26",
-   "caratteri_ingresso": 1869,
-   "sha256_ingresso": "e201459853476d10a4d343f50b6180e4fd03771fdb9807f6f0b024f70a0d8a2e",
-   "costo_usd": 0.0295668,
-   "estrazione": {
-    "oggetto_sintetico": "Adattamento, integrazione, gestione e manutenzione della Market Platform per areti SpA (RdA 200092709), importo indicato 300.000 euro.",
-    "tipo_acquisto": [
-     "sviluppo",
-     "manutenzione_assistenza",
-     "servizi_professionali"
-    ],
-    "stato_procedura": "in_corso",
-    "termine_offerte": {
-     "data": "2026-12-31T11:00",
-     "citazione": "\"termine_offerte\": \"2026-12-31T11:00:00.000+00:00\"",
-     "fonte": "PVL"
-    },
-    "termine_chiarimenti": {
-     "data": null,
-     "regola": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "canale_chiarimenti": {
-     "canale": "non_indicato",
-     "indirizzo": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "pubblicazione_risposte": {
-     "dove": "non_indicato",
-     "url": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "quesiti_gia_pubblicati": {
-     "presenti": false,
-     "numero": null,
-     "fonte": null
-    },
-    "registrazione_necessaria": {
-     "valore": "non_indicato",
-     "citazione": null,
-     "fonte": null
-    },
-    "prodotti_indicati": [],
-    "software_libero_riuso": [],
-    "criterio_aggiudicazione": "non_indicato",
-    "durata_mesi": null,
-    "problemi": [
-     "Documenti di gara (bando, disciplinare, capitolato) non forniti: ci sono solo la scheda PVL e la pagina di login del portale.",
-     "La pagina web è la home di login del portale Acea, non la pagina della gara.",
-     "Termine chiarimenti non indicato.",
-     "Canale per i chiarimenti non indicato.",
-     "Luogo di pubblicazione delle risposte non indicato.",
-     "Criterio di aggiudicazione non indicato.",
-     "Durata del contratto non indicata.",
-     "Prodotti o marchi richiesti non verificabili senza i documenti.",
-     "Procedura non indicata nella PVL (campo vuoto); la tipologia è «INDAGINI_DI_MERCATO_SOTTO_SOGLIA».",
-     "Registrazione al portale: la pagina mostra solo «Non sei ancora registrato? Registrati», ma non dice se serva per inviare quesiti."
-    ],
-    "note": "Lo stato «in_corso» deriva solo dal termine offerte della PVL (2026-12-31T11:00), successivo alla data odierna (2026-12-26). Nessuna proroga o rettifica nei materiali. La PVL indica il link ai documenti: https://procurement-gruppoacea.app.jaggaer.com/. CIG BCCBC0BAE3, CPV 72227000-2."
-   },
-   "controlli_falliti": []
-  },
-  {
    "id_avviso": "72219453-8e94-4f79-a673-6cfe2ea399cd",
    "esito": "ok",
    "prompt": "estrazione-gara 0.1",
@@ -1935,10 +1865,10 @@
    "esito": "ok",
    "prompt": "estrazione-gara 0.1",
    "modello": "claude-sonnet-5-5",
-   "data": "2026-12-23",
-   "caratteri_ingresso": 10788,
-   "sha256_ingresso": "8f8cb1a5d39c6737b54f437384a6a1154a90e38186b9657907390c56f2b3cbeb",
-   "costo_usd": 0.050000800000000005,
+   "data": "2026-12-27",
+   "caratteri_ingresso": 10787,
+   "sha256_ingresso": "be13daeebdbb894cb8c407716a8a181c227bb85359be5210362ad2f2bdbe592c",
+   "costo_usd": 0.066444,
    "estrazione": {
     "oggetto_sintetico": "Licenze software Veeam Data Platform Advanced e Veeam Data Cloud Vault Advanced per le strutture dell'ASL TO4, per 48 mesi.",
     "tipo_acquisto": [
@@ -1991,7 +1921,7 @@
       "prodotto": "Veeam Data Cloud Vault Advanced (cod. VDC-VLT-ADV-4Y)",
       "ruolo": "richiesto",
       "o_equivalente": false,
-      "citazione": "\"VEEAM DATA CLOUD VAULT ADVANCED\" (COD. VDC-VLT-ADV-4Y) DESTINATE ALLE STRUTTURE DELL'ASL TO4 PER UN PERIODO DI 48 MESI",
+      "citazione": "\"VEEAM DATA CLOUD VAULT ADVANCED\" (COD. VDC-VLT-ADV-4Y) DESTINATE ALLE STRUTTURE DELL'ASL TO4",
       "fonte": "PVL",
       "citazione_non_trovata": true
      }
@@ -2000,17 +1930,17 @@
     "criterio_aggiudicazione": "non_indicato",
     "durata_mesi": 48,
     "problemi": [
-     "La pagina della gara non contiene la gara: è la homepage di Acquisti in rete (probabile reindirizzamento al login).",
-     "Nessun documento di gara fornito (bando, lettera d'invito, capitolato).",
-     "Termine per i chiarimenti non indicato.",
+     "Il testo della pagina è la homepage generica di Acquisti in rete, non la pagina della gara.",
+     "Nessun documento di gara fornito (bando, disciplinare, capitolato).",
+     "Termine chiarimenti non indicato.",
      "Canale per i chiarimenti non indicato.",
      "Luogo di pubblicazione delle risposte non indicato.",
      "Criterio di aggiudicazione non indicato.",
-     "Nessun riferimento a software libero, riuso, art. 68/69 CAD o valutazione comparativa nei materiali.",
-     "Procedura non indicata nella PVL (campo vuoto); tipologia: indagine di mercato sotto soglia.",
-     "Possibile accesso ai documenti solo con registrazione alla piattaforma: non verificabile."
+     "Procedura non indicata nella PVL (campo vuoto).",
+     "Nessuna indicazione sulla formula «o equivalente» per i prodotti Veeam.",
+     "Non è indicato se serva registrazione alla piattaforma."
     ],
-    "note": "Dati ricavati solo dalla scheda PVL (CIG BE67D2CD57, importo 214000.0, CPV 48517000-5, pubblicazione 2026-12-22, tipologia INDAGINI_DI_MERCATO_SOTTO_SOGLIA). Il termine offerte è quello della PVL, senza rettifiche o proroghe nei materiali. La durata di 48 mesi è nell'oggetto della PVL. Stato «in_corso» dedotto dalla data odierna (2026-12-23) anteriore al termine offerte."
+    "note": "Importo PVL: 214000 euro. Tipologia PVL: indagini di mercato sotto soglia. Pubblicazione: 2026-12-22. Lotto 1. Link ai documenti di gara indicato nella PVL: https://www.acquistinretepa.it/bandi/negoziata/adi/f2764dabe1d1b06e. Termine offerte ricavato solo dalla PVL. Lo stato «in_corso» deriva dalla scadenza (2027-01-04) successiva alla data odierna (2026-12-27)."
    },
    "controlli_falliti": [
     "citazione_non_trovata:prodotti_indicati[0]",
@@ -2022,12 +1952,12 @@
    "esito": "ok",
    "prompt": "estrazione-gara 0.1",
    "modello": "claude-sonnet-5-5",
-   "data": "2026-12-24",
-   "caratteri_ingresso": 10686,
-   "sha256_ingresso": "2d3f97cac51f1ec3b35ad99dd970c468efb2f2f9a458c48fbf3a7120b170665c",
-   "costo_usd": 0.065266,
+   "data": "2026-12-27",
+   "caratteri_ingresso": 10687,
+   "sha256_ingresso": "b960e1ac18a585e4ccd815ee5da4aa5401ae34088b919d871424ce51f5ed3546",
+   "costo_usd": 0.064678,
    "estrazione": {
-    "oggetto_sintetico": "Licenze software Veeam Data Cloud for M365 Advanced (cod. VDC-M365-ADV-2Y), durata 24 mesi, per ASL TO4.",
+    "oggetto_sintetico": "Licenze software Veeam Data Cloud for M365 Advanced (VDC-M365-ADV-2Y), durata 24 mesi, per ASL TO4.",
     "tipo_acquisto": [
      "licenze"
     ],
@@ -2067,7 +1997,7 @@
     },
     "prodotti_indicati": [
      {
-      "prodotto": "Veeam Data Cloud for M365 Advanced (cod. VDC-M365-ADV-2Y)",
+      "prodotto": "Veeam Data Cloud for M365 Advanced (VDC-M365-ADV-2Y)",
       "ruolo": "richiesto",
       "o_equivalente": false,
       "citazione": "LICENZE SOFTWARE \"VEEAM DATA CLOUD FOR M365 ADVANCED\" (COD. VDC-M365-ADV-2Y) (DURATA 24 MESI)",
@@ -2079,17 +2009,16 @@
     "criterio_aggiudicazione": "non_indicato",
     "durata_mesi": 24,
     "problemi": [
-     "La pagina fornita è la homepage generica di Acquisti in rete, senza contenuti della gara.",
+     "La pagina fornita è la homepage generica di Acquisti in rete, non la pagina della gara.",
      "Nessun documento di gara fornito (bando, disciplinare, capitolato, quesiti).",
      "Termine per i chiarimenti non indicato.",
      "Canale per i chiarimenti non indicato.",
      "Luogo di pubblicazione delle risposte non indicato.",
      "Criterio di aggiudicazione non indicato.",
-     "Campo procedura vuoto nella PVL; tipologia: indagine di mercato sotto soglia.",
-     "Nessun riferimento a software libero, riuso o CAD nei materiali.",
-     "Il prodotto è indicato senza la formula «o equivalente» nel solo titolo PVL."
+     "Procedura vuota nella PVL; tipologia: indagine di mercato sotto soglia.",
+     "Possibile necessità di registrazione alla piattaforma non verificabile."
     ],
-    "note": "Dati ricavati solo dalla scheda PVL: CIG BE6D75A884, Lotto 1, importo 200000.0, CPV 48517000-5, pubblicazione 2026-12-23, tipologia INDAGINI_DI_MERCATO_SOTTO_SOGLIA. La durata di 24 mesi è dedotta dal titolo («DURATA 24 MESI»). Stato «in_corso» perché il termine offerte (2027-01-04) è successivo alla data odierna (2026-12-24)."
+    "note": "Dati ricavati solo dalla PVL. Importo 200000.0, CIG BE6D75A884, pubblicazione 2026-12-23. Link ai documenti di gara: https://www.acquistinretepa.it/bandi/negoziata/adi/c46ac5e0b8cd82ec. Stato 'in_corso' dedotto dalla scadenza offerte (2027-01-04) successiva alla data odierna (2026-12-27). Nei materiali non c'è «o equivalente» accanto al prodotto."
    },
    "controlli_falliti": [
     "citazione_non_trovata:prodotti_indicati[0]"
@@ -2922,12 +2851,12 @@
    "esito": "ok",
    "prompt": "estrazione-gara 0.1",
    "modello": "claude-sonnet-5-5",
-   "data": "2026-12-24",
+   "data": "2026-12-27",
    "caratteri_ingresso": 160323,
-   "sha256_ingresso": "86f68f827873c1972aacf94f5b62eba2c699e5bb32f54cedd6939c7c906bbea7",
-   "costo_usd": 0.2918846,
+   "sha256_ingresso": "31ea7ac239e670dcdf02ebb0a9c0a4b7a353bda71ce06147c1953294c1caefb3",
+   "costo_usd": 0.2911426,
    "estrazione": {
-    "oggetto_sintetico": "Manutenzione evolutiva di App mobile, Web App e Web GIS ARIF per il monitoraggio della Xylella, con supporto tecnico-operativo e formazione, per 24 mesi.",
+    "oggetto_sintetico": "Manutenzione evolutiva di App mobile, Web App e Web GIS ARIF per il monitoraggio della Xylella fastidiosa, con supporto tecnico-operativo, formazione e documentazione (24 mesi).",
     "tipo_acquisto": [
      "sviluppo",
      "manutenzione_assistenza",
@@ -2941,7 +2870,7 @@
     },
     "termine_chiarimenti": {
      "data": "2027-01-05T11:00",
-     "regola": "Richieste almeno 6 giorni prima della scadenza delle offerte; risposte almeno 4 giorni prima della scadenza. La pagina della piattaforma indica come scadenza richiesta chiarimenti il 06/01/2027 11:00.",
+     "regola": "Richieste almeno 6 giorni prima della scadenza delle offerte (11/01/2027 ore 11:00); risposte almeno 4 giorni prima. La pagina della piattaforma indica come scadenza richiesta chiarimenti 06/01/2027 11:00, diversa dal calcolo (05/01/2027).",
      "citazione": "Le richieste di chiarimenti possono essere presentate esclusivamente tramite la piattaforma almeno 6 giorni prima della scadenza del termine per la presentazione delle offerte.",
      "fonte": "bando.di.gara.signed.pdf"
     },
@@ -2969,17 +2898,17 @@
     },
     "prodotti_indicati": [
      {
-      "prodotto": "ArcGIS (strumenti GIS desktop)",
-      "ruolo": "richiesto",
+      "prodotto": "ArcGIS (strumento GIS desktop)",
+      "ruolo": "ambiente_esistente",
       "o_equivalente": false,
-      "citazione": "con comprovata esperienza sui tool informatici desktop gis più utilizzati (ArcGIS, QuantumGIS)",
+      "citazione": "comprovata esperienza sui tool informatici desktop gis più utilizzati (ArcGIS, QuantumGIS)",
       "fonte": "capitolato.tecnico.signed.pdf"
      },
      {
       "prodotto": "QuantumGIS (QGIS)",
-      "ruolo": "richiesto",
+      "ruolo": "ambiente_esistente",
       "o_equivalente": false,
-      "citazione": "con comprovata esperienza sui tool informatici desktop gis più utilizzati (ArcGIS, QuantumGIS)",
+      "citazione": "comprovata esperienza sui tool informatici desktop gis più utilizzati (ArcGIS, QuantumGIS)",
       "fonte": "capitolato.tecnico.signed.pdf"
      },
      {
@@ -3005,18 +2934,17 @@
     "criterio_aggiudicazione": "offerta_economicamente_piu_vantaggiosa",
     "durata_mesi": 24,
     "problemi": [
-     "Nessuna citazione dell'art. 68/69 CAD, del riuso, del software libero/open source o di Developers Italia.",
-     "Termine chiarimenti: la pagina indica 06/01/2027 11:00, mentre la regola 'almeno 6 giorni prima' del 11/01/2027 dà 05/01/2027 11:00.",
-     "Il disciplinare è troncato al punto 13.1: criteri di valutazione tecnica non visibili.",
-     "Gli allegati A, B, C parlano di procedura «sopra soglia comunitaria», mentre bando e disciplinare indicano importo sotto soglia.",
-     "Il capitolato (13.3, 13.5) dice che CCNL e qualificazione vanno verificati/completati prima della pubblicazione; il CCNL è poi indicato in bando e disciplinare.",
-     "Importo 160.000 € a base di gara; valore stimato 200.000 € con proroga.",
-     "Registrazione alla piattaforma richiesta per partecipare, ma non indicato espressamente per inviare quesiti.",
-     "Nessun quesito già pubblicato; URL della pagina chiarimenti non indicato.",
-     "Il documento disciplinare riporta una PEC del RUP nominativa; il canale chiarimenti è solo piattaforma.",
-     "Rettifiche o proroghe non presenti nei materiali."
+     "Nessun riferimento ad artt. 68/69 CAD, riuso, software libero/open source o Developers Italia.",
+     "Scadenza chiarimenti: pagina 06/01/2027 11:00, regola dei 6 giorni dà 05/01/2027.",
+     "Registrazione per inviare quesiti non indicata esplicitamente; richiesta per partecipare e la pagina dice di accedere per interagire.",
+     "Nessun quesito o risposta pubblicato nei materiali forniti.",
+     "Allegati A, B, C parlano di procedura «sopra soglia comunitaria», mentre bando e disciplinare indicano sotto soglia.",
+     "Capitolato 13.3 dice che il CCNL va completato prima della pubblicazione e 13.5 chiede verifiche prima della pubblicazione (bando e disciplinare già indicano il CCNL).",
+     "Disciplinare rinvia a punti 12.4 e 13.6 che non compaiono nel testo fornito (testo troncato al punto 13.1).",
+     "Importo: 160.000 € a base di gara, 200.000 € con opzione di proroga.",
+     "Il disciplinare cita offerte 'Documentazione Amministrativa, Tecnica, Economica'; bando prevale in caso di contrasto."
     ],
-    "note": "Termine chiarimenti calcolato: 6 giorni prima di 2027-01-11T11:00 = 2027-01-05T11:00; la pagina della piattaforma riporta 2027-01-06T11:00 (data usata come indicata dalla piattaforma non adottata nel campo data, da verificare). Apertura offerte 2027-01-12T11:00. Garanzia provvisoria non richiesta. Proroga opzionale fino a 6 mesi e 40.000 € IVA esclusa. Il bando prevale sul disciplinare in caso di contrasto."
+    "note": "Importi IVA esclusa. Offerte il 2027-01-11T11:00 (coerente fra PVL, pagina, bando e disciplinare); apertura 2027-01-12T11:00. Data di consultazione della pagina: 27/12/2026. Prima di scadenza: nessuna proroga rilevata. Piattaforma Tuttogare."
    },
    "controlli_falliti": []
   },
@@ -5887,102 +5815,8 @@
   },
   {
    "id_avviso": "ad631dcc-021f-485e-803f-31afedb462d7",
-   "esito": "ok",
-   "prompt": "estrazione-gara 0.1",
-   "modello": "claude-sonnet-5-5",
-   "data": "2026-12-24",
-   "caratteri_ingresso": 160228,
-   "sha256_ingresso": "a6d6021bfc9256aa8c83a8888425c63a46d3b5249a02c199a72fdfdd30df955b",
-   "costo_usd": 0.2783268,
-   "estrazione": {
-    "oggetto_sintetico": "Fornitura di subscription e servizi cloud SAP S/4HANA Cloud, Private Edition (su Azure), con servizi infrastrutturali e tecnici gestiti, per 36 mesi, con opzioni DR, GRC e Cloud Credits.",
-    "tipo_acquisto": [
-     "licenze",
-     "saas_cloud",
-     "manutenzione_assistenza"
-    ],
-    "stato_procedura": "in_corso",
-    "termine_offerte": {
-     "data": "2027-01-25T12:00",
-     "citazione": "Termine per il ricevimento delle offerte: 25/01/2027 12:00:00 (UTC+01:00)",
-     "fonte": "SM-SDM-2026-00003058.pdf"
-    },
-    "termine_chiarimenti": {
-     "data": "2027-01-15",
-     "regola": "quesiti da inoltrare almeno 10 giorni prima della scadenza del termine per la presentazione delle offerte",
-     "citazione": "Data termine richiesta chiarimenti :\n15/01/2027",
-     "fonte": "pagina"
-    },
-    "canale_chiarimenti": {
-     "canale": "piattaforma",
-     "indirizzo": null,
-     "citazione": "attraverso la sezione all’interno della PAD riservata alle richieste di chiarimenti, previa registrazione alla PAD stessa",
-     "fonte": "Disciplinare SAP.pdf"
-    },
-    "pubblicazione_risposte": {
-     "dove": "pagina_gara_piattaforma",
-     "url": null,
-     "citazione": "mediante pubblicazione delle richieste in forma anonima e delle relative risposte sulla PAD nella sezione riservata alle richieste di chiarimenti e sul sito nella sezione Gare e Procedure",
-     "fonte": "Disciplinare SAP.pdf"
-    },
-    "quesiti_gia_pubblicati": {
-     "presenti": false,
-     "numero": null,
-     "fonte": "pagina"
-    },
-    "registrazione_necessaria": {
-     "valore": "si",
-     "citazione": "previa registrazione alla PAD stessa",
-     "fonte": "Disciplinare SAP.pdf"
-    },
-    "prodotti_indicati": [
-     {
-      "prodotto": "SAP S/4HANA Cloud, Private Edition (RISE with SAP S/4HANA Cloud, private edition) / SAP Cloud ERP Private",
-      "ruolo": "richiesto",
-      "o_equivalente": false,
-      "citazione": "La presente procedura è finalizzata ad assicurare la continuità delle subscription, dell’infrastruttura e dei servizi tecnici gestiti già utilizzati da SdM",
-      "fonte": "SdM - Capitolato tecnico gara SAP signed.pdf"
-     },
-     {
-      "prodotto": "SAP Analytics Cloud, SAP BTP, SAP Integration Suite, SAP Business Data Cloud, SAP AI Unit, SAP Signavio, SAP Build, LeanIX, SAP Taulia (codici prodotto SAP)",
-      "ruolo": "richiesto",
-      "o_equivalente": false,
-      "citazione": "Le subscription sono individuate mediante le relative denominazioni commerciali e i codici prodotto SAP",
-      "fonte": "SdM - Capitolato tecnico gara SAP signed.pdf"
-     },
-     {
-      "prodotto": "Microsoft Azure (infrastruttura cloud ospitante)",
-      "ruolo": "ambiente_esistente",
-      "o_equivalente": false,
-      "citazione": "ospitata su infrastruttura cloud Microsoft Azure per supportare i processi aziendali in ambito AFC",
-      "fonte": "SdM - Capitolato tecnico gara SAP signed.pdf"
-     },
-     {
-      "prodotto": "Qualifica SAP PartnerEdge - Sell (requisito del fornitore)",
-      "ruolo": "richiesto",
-      "o_equivalente": false,
-      "citazione": "Possesso della qualifica di SAP Partner Edge – Sell con autorizzazione alla rivendita delle soluzioni SAP oggetto della fornitura",
-      "fonte": "Disciplinare SAP.pdf"
-     }
-    ],
-    "software_libero_riuso": [],
-    "criterio_aggiudicazione": "minor_prezzo",
-    "durata_mesi": 36,
-    "problemi": [
-     "Nessun riferimento a software libero, open source, riuso, artt. 68-69 CAD o Developers Italia",
-     "Scadenza chiarimenti: la regola «almeno 10 giorni prima» dà il 15/01/2027, coerente con la pagina",
-     "Pagina: data pubblicazione 22/12/2026, PVL 2026-12-23",
-     "Importo a base di gara 3.513.000 € nella pagina e nel PVL, ma 2.700.000 € nel disciplinare (3.513.000 € è il valore globale con opzioni)",
-     "Capitolato art. 12 indica 3.513.000 € come base d'asta, contro 2.700.000 € del disciplinare",
-     "Quantità Cloud Credits: 135.000 in tabella, opzione fino a 120.000 aggiuntivi",
-     "Nessun quesito o comunicazione pubblicati finora",
-     "Disciplinare: risposte «almeno 6 prima» della scadenza, unità non indicata",
-     "Documenti di gara ricevuti troncati; disciplinare e allegato 1 incompleti",
-     "Bando: durata dal 11/05/2027 al 10/05/2030, mentre il disciplinare lega la decorrenza al verbale di avvio"
-    ],
-    "note": "Scadenza offerte 25/01/2027 ore 12:00 (apertura pubblica 27/01/2027 ore 12:00). Il testo del disciplinare è troncato al par. 10. Nessuna proroga o rettifica rilevata. Il disciplinare precisa che la durata del contratto decorre dal verbale di avvio con attivazione entro l'11/05/2027."
-   },
-   "controlli_falliti": []
+   "esito": "nessun materiale oltre la PVL",
+   "sha256_ingresso": "a9a4b01a12a5211239ed52ddbf448f52690a7d9af58a06234f358f0d4001aadc"
   },
   {
    "id_avviso": "a713beaf-9f57-464f-b58a-bcc560608db1",
@@ -6887,15 +6721,15 @@
    "esito": "ok",
    "prompt": "estrazione-gara 0.1",
    "modello": "claude-sonnet-5-5",
-   "data": "2026-12-23",
+   "data": "2026-12-27",
    "caratteri_ingresso": 160247,
-   "sha256_ingresso": "13c54419fb4c75f0528cb189ebcb747b91adae8822b917b6fb5189688615a542",
-   "costo_usd": 0.2636088,
+   "sha256_ingresso": "4e4d02f7952f0702d60597386864ad93fd73541e36e4493404ff698577d6a033",
+   "costo_usd": 0.2697986,
    "estrazione": {
-    "oggetto_sintetico": "Magazzino a clima controllato (min. 500 Europallet) per conservare pellicole cinematografiche 16/35 mm di RAI, con servizi di stoccaggio, movimentazione, tracciabilità e Way-Out.",
+    "oggetto_sintetico": "Messa a disposizione di un magazzino a microclima controllato (almeno 500 Europallet) per conservare pellicole 16/35 mm di RAI, con servizi di stoccaggio, movimentazione e Way-Out.",
     "tipo_acquisto": [
-     "altro",
-     "manutenzione_assistenza"
+     "servizi_professionali",
+     "altro"
     ],
     "stato_procedura": "in_corso",
     "termine_offerte": {
@@ -6905,7 +6739,7 @@
     },
     "termine_chiarimenti": {
      "data": "2027-01-20T23:59",
-     "regola": "quesiti da inoltrare almeno 10 giorni prima della scadenza del termine per la presentazione delle offerte; data indicata: 20/01/2027 ore 23:59",
+     "regola": "Quesiti da inoltrare almeno 10 giorni prima della scadenza delle offerte; data indicata: 20/01/2027 ore 23:59",
      "citazione": "termine per la richiesta di chiarimenti: 20/01/2027 - ore 23:59:00.",
      "fonte": "Allegato b_Disciplinare di gara.pdf"
     },
@@ -6923,7 +6757,7 @@
     },
     "quesiti_gia_pubblicati": {
      "presenti": false,
-     "numero": null,
+     "numero": 0,
      "fonte": "pagina"
     },
     "registrazione_necessaria": {
@@ -6936,14 +6770,16 @@
     "criterio_aggiudicazione": "minor_prezzo",
     "durata_mesi": 24,
     "problemi": [
-     "Importo a base di gara: 275.200 € nella pagina e nel disciplinare (voce A 265.200 + B 10.000), ma il PVL riporta 407.800 €, valore globale con la proroga.",
-     "Durata: 24 mesi di base più 12 mesi di proroga opzionale (36 in tutto); il bando TED indica 24 mesi.",
-     "Data di pubblicazione: 21/12/2026 nella pagina e nel bando TED, 22/12/2026 nel PVL.",
-     "Il capitolato tecnico non indica prodotti software di specifici produttori; richiede solo una banca dati gestionale del fornitore e un portale web per il monitoraggio.",
-     "Nella pagina non risultano comunicazioni della stazione appaltante né quesiti pubblicati.",
-     "Il disciplinare fornito è troncato al paragrafo 14 (avvalimento): mancano i paragrafi successivi."
+     "Appalto non informatico: nessun software o prodotto di produttore indicato.",
+     "Nessun riferimento a CAD art. 68/69, riuso, software libero o open source.",
+     "Nessun indirizzo PEC o email per i chiarimenti: solo piattaforma.",
+     "Registrazione alla piattaforma richiesta per inviare quesiti.",
+     "Nessuna comunicazione o risposta ai quesiti ancora pubblicata sulla pagina.",
+     "Importo a base di gara: 275.200 € nella pagina e nel disciplinare; la tabella del disciplinare indica 265.200 € soggetti a ribasso più 10.000 € non ribassabili.",
+     "Il PVL indica la data di pubblicazione 2026-12-22, mentre pagina e bando indicano 21/12/2026.",
+     "Il testo del disciplinare fornito è troncato al par. 14 (avvalimento)."
     ],
-    "note": "Gara RAI, procedura aperta sopra soglia, lotto unico (CIG BE5D910FF0). Prima apertura delle offerte il 01/02/2027 alle 12:00, in seduta telematica. Per il termine dei chiarimenti il disciplinare e il bando TED indicano la data 20/01/2027 ore 23:59 (la pagina indica solo la data). Il termine «almeno 10 giorni prima» coincide con 19/01/2027 per la scadenza del 29/01; la data indicata è il 20/01. Opzione di proroga di 12 mesi per 132.600 €. Abilitazione al Portale consigliata entro il 25/01/2027. Non sono emerse rettifiche o proroghe."
+    "note": "Durata base 24 mesi, più opzione di proroga di 12 mesi (36 mesi complessivi). Valore globale stimato 407.800 € (base 275.200 €, opzione 132.600 €). Termine chiarimenti: il disciplinare dice «almeno 10 giorni prima» della scadenza, che corrisponde al 19/01/2027. Le date indicate (20/01/2027 ore 23:59) sono quelle esplicite in disciplinare, bando e pagina. Prima seduta telematica di apertura offerte: 01/02/2027 ore 12:00. Risposte ai quesiti entro almeno 6 giorni prima della scadenza. Nessuna proroga o rettifica nei materiali."
    },
    "controlli_falliti": []
   },
@@ -6952,12 +6788,12 @@
    "esito": "ok",
    "prompt": "estrazione-gara 0.1",
    "modello": "claude-sonnet-5-5",
-   "data": "2026-12-23",
-   "caratteri_ingresso": 4456,
-   "sha256_ingresso": "7e86331c54b19378abdb28ff355efb380216f2ebf61757ef077863fc9c5a07ac",
-   "costo_usd": 0.033784800000000004,
+   "data": "2026-12-27",
+   "caratteri_ingresso": 4438,
+   "sha256_ingresso": "c38a78480effb9cef55987effd09ffe55052b0155561ad7a4c1ba95e6cb91fe6",
+   "costo_usd": 0.0403726,
    "estrazione": {
-    "oggetto_sintetico": "Nuovo software tributi per AEMME Linea Ambiente S.r.l. (CPV 72253000-3, servizi di assistenza informatica e di supporto), procedura aperta.",
+    "oggetto_sintetico": "Fornitura di un nuovo software per la gestione dei tributi per AMGA Legnano / Aemme Linea Ambiente S.r.l.; procedura aperta.",
     "tipo_acquisto": [
      "altro"
     ],
@@ -7000,17 +6836,17 @@
     "criterio_aggiudicazione": "non_indicato",
     "durata_mesi": null,
     "problemi": [
-     "Nessun documento di gara fornito (bando, disciplinare, capitolato).",
+     "Documenti di gara (bando, disciplinare, capitolato) non forniti: solo scheda PVL e home page della piattaforma.",
      "La pagina fornita è la home della piattaforma, non la pagina della gara.",
      "Termine per i chiarimenti non indicato.",
      "Canale per i chiarimenti non indicato.",
      "Luogo di pubblicazione delle risposte non indicato.",
      "Criterio di aggiudicazione e durata non indicati.",
+     "Prodotti richiesti e riferimenti a software libero/riuso non verificabili senza i documenti.",
      "Ora di scadenza delle offerte non indicata nella PVL.",
-     "Nessun prodotto o marchio indicato.",
-     "Stazione appaltante in PVL (AEMME Linea Ambiente S.r.l.) diversa dal gestore della piattaforma (AMGA Legnano S.p.A.)."
+     "Tipo di acquisto non chiaro dal solo oggetto (licenze, SaaS o sviluppo)."
     ],
-    "note": "Dati ricavati solo dalla scheda PVL (CIG BE60E1B5B2, importo 1298681.82, pubblicazione 2026-12-22, procedura aperta). La pagina è generica e non riporta dettagli della gara. Tipo di acquisto non desumibile con certezza dall'oggetto («Nuovo software tributi»), indicato come «altro»."
+    "note": "Dati dalla sola PVL: CIG BE60E1B5B2, importo 1298681.82, CPV 72253000-3, pubblicazione 2026-12-22. Stato «in_corso» dedotto dalla scadenza offerte (2027-01-29) successiva alla data odierna (2026-12-27). Link documenti PVL: https://amga.acquistitelematici.it. Per accedere ai documenti serve registrarsi alla piattaforma."
    },
    "controlli_falliti": []
   },
@@ -7692,12 +7528,12 @@
    "esito": "ok",
    "prompt": "estrazione-gara 0.1",
    "modello": "claude-sonnet-5-5",
-   "data": "2026-12-23",
-   "caratteri_ingresso": 42670,
-   "sha256_ingresso": "c8d3f19e9eebcc9c17055e85a85be8f711715841ac40e16bc81973657e776a0d",
-   "costo_usd": 0.08567280000000001,
+   "data": "2026-12-27",
+   "caratteri_ingresso": 42652,
+   "sha256_ingresso": "208f333140fbda67efde533c2979e8be58fa7cb6590c3d3b6dcf5c9db9f50a4e",
+   "costo_usd": 0.0905606,
    "estrazione": {
-    "oggetto_sintetico": "Dialogo competitivo per progettazione, implementazione, configurazione, integrazione, gestione e manutenzione di una soluzione software LIMS (gestione informazioni di laboratorio).",
+    "oggetto_sintetico": "Dialogo competitivo per progettazione, implementazione, integrazione, gestione e manutenzione di una soluzione software LIMS (gestione informatizzata dei laboratori) per Innovhub SSI.",
     "tipo_acquisto": [
      "sviluppo",
      "servizi_professionali",
@@ -7722,7 +7558,7 @@
      "fonte": "Domanda di partecipazione.docx"
     },
     "pubblicazione_risposte": {
-     "dove": "pagina_gara_piattaforma",
+     "dove": "altro",
      "url": null,
      "citazione": "i chiarimenti (quesiti/risposte) resi disponibili mediante la piattaforma",
      "fonte": "Domanda di partecipazione.docx"
@@ -7742,17 +7578,16 @@
     "criterio_aggiudicazione": "offerta_economicamente_piu_vantaggiosa",
     "durata_mesi": null,
     "problemi": [
-     "scadenza offerte diversa fra PVL (14:00 UTC, cioè 15:00 ora italiana) e pagina (15:00): coerente solo se il fuso è UTC",
-     "bando, disciplinare e capitolato non forniti: sono disponibili solo domanda di partecipazione e integrazione al DGUE",
-     "regola del termine chiarimenti non indicata nei materiali, solo la data sulla pagina",
-     "canale esatto per i quesiti non descritto: nei materiali compare solo il riferimento alla piattaforma",
-     "luogo di pubblicazione delle risposte non esplicitato",
-     "durata del contratto non indicata",
-     "nessun quesito con risposta pubblicato nei materiali forniti",
-     "non indicato se serva registrazione per inviare quesiti (la pagina richiede login per partecipare)",
-     "nessun riferimento a software libero, riuso o CAD nei materiali forniti"
+     "Scadenza offerte diversa fra PVL (14:00 UTC, cioè 15:00 ora italiana) e pagina (15:00): coerenti solo se il fuso è considerato.",
+     "Bando, disciplinare e capitolato non forniti: solo i moduli Domanda di partecipazione e Integrazione al DGUE.",
+     "Modalità di invio dei quesiti non descritta nei materiali forniti; si parla solo di chiarimenti resi disponibili mediante la piattaforma.",
+     "Luogo preciso di pubblicazione delle risposte non indicato.",
+     "Nessuna risposta ai quesiti già pubblicata nei materiali.",
+     "Registrazione per inviare quesiti non indicata; la pagina riporta «Effettua il login per partecipare».",
+     "Durata del contratto non indicata nei materiali.",
+     "Nessun riferimento a software libero, riuso o CAD nei materiali."
     ],
-    "note": "Procedura a due fasi (la domanda cita Fasi I, II e III). Importo complessivo 1.127.901,26 €, di cui 604.000,00 € soggetti a ribasso (pagina). Pubblicazione 2026-12-22. Il PVL indica scadenza 2027-02-01T14:00+00:00, equivalente alle 15:00 ora italiana; si è riportata l'ora della pagina. Il canale chiarimenti e la pubblicazione delle risposte sono dedotti dalla dichiarazione di accettazione dei chiarimenti «resi disponibili mediante la piattaforma», non da un paragrafo del disciplinare. Requisiti: fatturato globale minimo 2.200.000,00 € e 5 servizi analoghi da almeno 300.000,00 € ciascuno."
+    "note": "Procedura a due fasi (la domanda cita Fasi I, II e III). Importo complessivo 1.127.901,26 € (604.000,00 € soggetti a ribasso al netto degli oneri). CIG BE63DE87FC. Pubblicazione 22/12/2026. Le date derivano dalla pagina; il PVL indica 2027-02-01T14:00 UTC. Nessuna proroga o rettifica rilevata."
    },
    "controlli_falliti": []
   },
@@ -8420,12 +8255,12 @@
    "esito": "ok",
    "prompt": "estrazione-gara 0.1",
    "modello": "claude-sonnet-5-5",
-   "data": "2026-12-23",
+   "data": "2026-12-27",
    "caratteri_ingresso": 160263,
-   "sha256_ingresso": "2b838566cf8a8d5e9b0fe952f29842910b5a48e36fc9739d8629fe7d03e5a43d",
-   "costo_usd": 0.2812308,
+   "sha256_ingresso": "7a4afb1330d9ee73e08a756f43b99601e81ffc794be2a6caa8d7bb19851a6f01",
+   "costo_usd": 0.2798028,
    "estrazione": {
-    "oggetto_sintetico": "Accordo quadro (48 mesi, 3.870.000 € ) per la fornitura di licenze software SCADA perpetue per i sistemi delle gallerie autostradali di Autostrade per l'Italia, con supporto remoto e formazione.",
+    "oggetto_sintetico": "Accordo quadro di 48 mesi per la fornitura di licenze software SCADA perpetue per i sistemi delle gallerie autostradali di Autostrade per l'Italia, con supporto remoto e formazione.",
     "tipo_acquisto": [
      "licenze",
      "servizi_professionali",
@@ -8470,73 +8305,67 @@
       "prodotto": "Windows Server (dalla versione 2019 in poi)",
       "ruolo": "ambiente_esistente",
       "o_equivalente": false,
-      "citazione": "dovrà poter operare con i sistemi operativi Windows Server dalla versione 2019 fino alla versione rilasciata da Microsoft al momento della fornitura",
+      "citazione": "dovrà poter operare con i sistemi operativi Windows Server dalla versione 2019 fino alla versione rilasciata da Microsoft al momento della",
       "fonte": "03_Capitolato Tecnico.pdf"
      },
      {
-      "prodotto": "Windows Server 2025 Standard Edition o superiore (preinstallato sui server, licenza OEM/ROK o similari)",
-      "ruolo": "richiesto",
-      "o_equivalente": false,
-      "citazione": "Il sistema Operativo Deve essere preinstallato con Windows Server 2025 Standard Edition o superiore",
-      "fonte": "03a_Allegati al CT.zip (All.A)"
-     },
-     {
-      "prodotto": "ABB AC500 V2 e V3 (PLC/RIO)",
-      "ruolo": "ambiente_esistente",
-      "o_equivalente": false,
-      "citazione": "Al momento la piattaforma gestisce impianti collegati a PLC e RIO delle seguenti famiglie: ABB – AC500 V2 e V3.",
-      "fonte": "03_Capitolato Tecnico.pdf"
-     },
-     {
-      "prodotto": "Movicon (SCADA esistente in alcune gallerie)",
+      "prodotto": "Movicon (SCADA attualmente presente in alcune gallerie)",
       "ruolo": "ambiente_esistente",
       "o_equivalente": false,
       "citazione": "Per le gallerie basate sul sistema Movicon, le licenze attuali sono espresse in Byte, secondo la logica del prodotto.",
       "fonte": "03_Capitolato Tecnico.pdf"
      },
      {
-      "prodotto": "BSG - Sinottici Gallerie (software ASPI/Movyon)",
+      "prodotto": "PLC ABB AC500 V2 e V3",
       "ruolo": "ambiente_esistente",
+      "o_equivalente": false,
+      "citazione": "Al momento la piattaforma gestisce impianti collegati a PLC e RIO delle seguenti famiglie: ABB – AC500 V2 e V3.",
+      "fonte": "03_Capitolato Tecnico.pdf"
+     },
+     {
+      "prodotto": "BSG - Sinottici Gallerie (software sviluppato da ASPI e Movyon)",
+      "ruolo": "integrazione",
       "o_equivalente": false,
       "citazione": "La gestione gerarchica è realizzata mediante il software BSG - Sinottici Gallerie, sviluppato da ASPI e dalla sua controllata tecnologica Movyon S.p.A.",
       "fonte": "03_Capitolato Tecnico.pdf"
      },
      {
-      "prodotto": "Repository GIT (di competenza ASPI)",
-      "ruolo": "integrazione",
+      "prodotto": "Windows Server 2025 Standard Edition (preinstallato sui server forniti)",
+      "ruolo": "richiesto",
       "o_equivalente": false,
-      "citazione": "Si richiede anche la possibilità di salvataggi versionati in un repository GIT di competenza Aspi.",
-      "fonte": "03_Capitolato Tecnico.pdf"
+      "citazione": "Il sistema Operativo Deve essere preinstallato con Windows Server 2025 Standard Edition o superiore",
+      "fonte": "03a_Allegati al CT.zip (All.A)"
      },
      {
-      "prodotto": "Browser Chrome ed Edge (web client)",
+      "prodotto": "Browser Chrome ed Edge per il web client",
       "ruolo": "richiesto",
       "o_equivalente": false,
       "citazione": "il supporto deve essere garantito almeno per Chrome ed Edge (senza limitazioni su versione) con interfaccia web HTTPS, HTML 5 nativo",
       "fonte": "03_Capitolato Tecnico.pdf"
      },
      {
-      "prodotto": "Active Directory (autenticazione porta di management server)",
-      "ruolo": "ambiente_esistente",
+      "prodotto": "Repository GIT",
+      "ruolo": "richiesto",
       "o_equivalente": false,
-      "citazione": "Autenticazione e autorizzazione alla porta tramite gruppi Active Directory.",
-      "fonte": "03a_Allegati al CT.zip (All.A)"
+      "citazione": "Si richiede anche la possibilità di salvataggi versionati in un repository GIT di competenza Aspi.",
+      "fonte": "03_Capitolato Tecnico.pdf"
      }
     ],
     "software_libero_riuso": [],
     "criterio_aggiudicazione": "offerta_economicamente_piu_vantaggiosa",
     "durata_mesi": 48,
     "problemi": [
-     "Nessun riferimento a art. 68/69 CAD, riuso, software libero/open source o Developers Italia nei materiali forniti.",
-     "Disciplinare e capitolato forniti solo in parte (testo troncato): punteggi OEPV e Allegati B, G non visibili.",
-     "Nessun quesito già pubblicato risulta dai materiali.",
-     "Termine chiarimenti espresso solo come regola (10 giorni prima della scadenza offerte); la data indicata è calcolata.",
-     "Il disciplinare indica 9 mesi di durata del procedimento e validità garanzia 240 giorni, il bando 8 mesi di validità offerta: valori diversi ma non necessariamente contraddittori.",
-     "Il Disciplinare ripete due volte la frase sulle richieste presentate con modalità diverse.",
-     "Il disciplinare è un file .p7m e la pagina richiede accesso/registrazione per partecipare; l'indirizzo di pubblicazione delle risposte è generico (nessun URL specifico della gara).",
-     "Il bando TED indica come criterio di aggiudicazione solo «Qualità», il disciplinare indica OEPV su miglior rapporto qualità prezzo."
+     "Nessun quesito o risposta già pubblicato nei materiali forniti.",
+     "Disciplinare fornito troncato (si ferma al paragrafo 11): il criterio OEPV e i punteggi sono nell'allegato 09, non fornito.",
+     "Allegato B del capitolato (elenco gallerie e SCADA esistenti) non presente nei materiali.",
+     "Termine chiarimenti calcolato dalla regola «10 giorni prima della scadenza»; nessuna data esplicita.",
+     "Il bando TED indica come criterio di aggiudicazione solo «Qualità», mentre il disciplinare indica l'offerta economicamente più vantaggiosa (miglior rapporto qualità prezzo).",
+     "Non è indicato un indirizzo PEC o email per i chiarimenti; il bando riporta solo la PEC generale del committente.",
+     "Il PVL indica la scadenza 2027-02-10 senza ora; pagina e bando indicano le 12:00.",
+     "Il disciplinare dice che il Capitolato Tecnico contiene richieste che citano ambienti Microsoft; nessun riferimento a software libero, riuso o CAD art. 68-69.",
+     "La pagina della gara mostra «Accedi o Registrati per partecipare»; l'accesso ai documenti sulla piattaforma può richiedere registrazione, ma il disciplinare li dichiara accessibili gratuitamente."
     ],
-    "note": "Scadenza offerte coerente fra PVL (2027-02-10), pagina e bando (12:00). Termine chiarimenti calcolato: 10 giorni prima = 2027-01-31 (ora non indicata, assunta uguale alla scadenza offerte). Risposte entro almeno 6 giorni prima della scadenza. Importo 3.870.000 € (unico lotto), garanzia provvisoria 77.400 €. Il capitolato richiede licenza perpetua, nessuna chiave hardware, formazione remota (2 sessioni sviluppatori, 5 sessioni utenti)."
+    "note": "Nessuna proroga o rettifica del termine rilevata. Il bando TED indica validità dell'offerta di 8 mesi. Nel disciplinare il paragrafo 2.2 prevede che le risposte siano fornite almeno 6 giorni prima della scadenza delle offerte. Il capitolato richiede licenza perpetua e vieta le chiavi hardware. Le fonti PVL e pagina indicano 3.870.000 euro di base d'asta."
    },
    "controlli_falliti": []
   },
@@ -8611,12 +8440,12 @@
    "esito": "ok",
    "prompt": "estrazione-gara 0.1",
    "modello": "claude-sonnet-5-5",
-   "data": "2026-12-24",
+   "data": "2026-12-27",
    "caratteri_ingresso": 160161,
-   "sha256_ingresso": "e726072038f647985050db887f6a53555067f390e88d484d2f13bcc235bdaa35",
-   "costo_usd": 0.24871479999999999,
+   "sha256_ingresso": "d30e932f73f885c239857a01a70624f01687e882b8f0bf7454425200db422278",
+   "costo_usd": 0.2500628,
    "estrazione": {
-    "oggetto_sintetico": "Upgrade di tre applicativi field services (Highway Quality Excellence, Rapportino, Gestione Viabilità) da Salesforce a Geocall-NextGen, con migrazione dati, AMS ed evolutive; accordo quadro.",
+    "oggetto_sintetico": "Upgrade di tre applicativi Field Service (Highway Quality Excellence, Rapportino, Gestione Viabilità) da Salesforce a Geocall-NextGen, con migrazione dati, integrazioni, AMS ed evolutive; Accordo Quadro.",
     "tipo_acquisto": [
      "sviluppo",
      "servizi_professionali",
@@ -8625,12 +8454,12 @@
     "stato_procedura": "in_corso",
     "termine_offerte": {
      "data": "2027-02-10T12:00",
-     "citazione": "Scadenza gara/avviso 10/02/2027 12:00",
+     "citazione": "Scadenza gara/avviso\n10/02/2027 12:00",
      "fonte": "pagina"
     },
     "termine_chiarimenti": {
-     "data": "2027-01-31",
-     "regola": "almeno 10 giorni prima della scadenza del termine fissato per la presentazione delle offerte",
+     "data": "2027-01-31T12:00",
+     "regola": "almeno 10 giorni prima della scadenza del termine per la presentazione delle offerte",
      "citazione": "da inoltrare almeno 10 (dieci) giorni prima della scadenza del termine fissato per la presentazione delle offerte",
      "fonte": "DisciplinarediGara.pdf (1).p7m"
     },
@@ -8658,66 +8487,74 @@
     },
     "prodotti_indicati": [
      {
-      "prodotto": "Geocall-NextGen (piattaforma target)",
-      "ruolo": "richiesto",
-      "o_equivalente": false,
-      "citazione": "soluzione target basata su framework NextGen, con architettura modulare e orientata ai servizi;",
-      "fonte": "CAPITOLATO TECNICO_Geocall-NextGen.pdf"
-     },
-     {
-      "prodotto": "Salesforce (Field Service, SaaS)",
+      "prodotto": "Salesforce (Field Service, Field Service Mobile App)",
       "ruolo": "ambiente_esistente",
       "o_equivalente": false,
       "citazione": "Il perimetro AS-IS è costituito dagli applicativi di cui di seguito si riporta una descrizione di alto livello, attualmente realizzati su piattaforma Salesforce SaaS.",
       "fonte": "CAPITOLATO TECNICO_Geocall-NextGen.pdf"
      },
      {
+      "prodotto": "Geocall-NextGen (NextGen)",
+      "ruolo": "richiesto",
+      "o_equivalente": false,
+      "citazione": "soluzione target basata su framework NextGen, con architettura modulare e orientata ai servizi;",
+      "fonte": "CAPITOLATO TECNICO_Geocall-NextGen.pdf"
+     },
+     {
       "prodotto": "SAP",
-      "ruolo": "integrazione",
+      "ruolo": "ambiente_esistente",
       "o_equivalente": false,
       "citazione": "SAP per contratti, fornitori, ODL, prestazioni, veicoli, consuntivazione, magazzini/giacenze e altri flussi necessari;",
       "fonte": "CAPITOLATO TECNICO_Geocall-NextGen.pdf"
      },
      {
-      "prodotto": "Oracle DB (Tabelle AUTOST)",
-      "ruolo": "integrazione",
+      "prodotto": "OnBase",
+      "ruolo": "ambiente_esistente",
       "o_equivalente": false,
-      "citazione": "DB Oracle / Tabelle AUTOST per tratte e sedi tecniche;",
+      "citazione": "OnBase per i flussi documentali;",
       "fonte": "CAPITOLATO TECNICO_Geocall-NextGen.pdf"
      },
      {
-      "prodotto": "OnBase",
-      "ruolo": "integrazione",
+      "prodotto": "DB Oracle",
+      "ruolo": "ambiente_esistente",
       "o_equivalente": false,
-      "citazione": "OnBase per i flussi documentali;",
+      "citazione": "DB Oracle / Tabelle AUTOST per tratte e sedi tecniche;",
       "fonte": "CAPITOLATO TECNICO_Geocall-NextGen.pdf"
      },
      {
       "prodotto": "IBM API Connect (APIC)",
       "ruolo": "ambiente_esistente",
       "o_equivalente": false,
-      "citazione": "Non è implementato meccanismo di mutual Authentication tra Salesforce e IBM APIC.",
+      "citazione": "APIC               API Connect / API Gateway utilizzato per esporre e proteggere le integrazioni.",
       "fonte": "Allegati al Capitolato Tecnico (3).zip"
+     },
+     {
+      "prodotto": "ISAM (SSO/provisioning utenti)",
+      "ruolo": "ambiente_esistente",
+      "o_equivalente": false,
+      "citazione": "SSO/User Provisioning ISAM Salesforce No AS – IS Flusso integrato con ISAM per il Login e Provisioning JIT degli utenti",
+      "fonte": "Allegati al Capitolato Tecnico (3).zip",
+      "citazione_non_trovata": true
      }
     ],
     "software_libero_riuso": [],
     "criterio_aggiudicazione": "offerta_economicamente_piu_vantaggiosa",
     "durata_mesi": 30,
     "problemi": [
-     "Termine chiarimenti non indicato come data: solo regola dei 10 giorni prima della scadenza",
-     "Per i chiarimenti serve registrazione alla PAD",
-     "Nessun quesito già pubblicato nei materiali",
-     "Disciplinare con testo troncato: criteri, offerta tecnica ed economica non leggibili per intero",
-     "Capitolato troncato al par. 9.4: manca la parte su AMS, proprietà intellettuale e penali",
-     "Allegato E (sicurezza) citato ma non fornito",
-     "Gli allegati della pagina sono elencati ma non tutti forniti (es. Criteri OEPV, Schema di AQ)",
-     "Durata AQ 30 mesi, ma il capitolato prevede Go-live a T20 e garanzia fino a fine contratto: relazione non chiarita",
-     "Licenze e ambiente NextGen a carico della Committente (Cloud PaaS)",
-     "Nessun riferimento a CAD art. 68/69, riuso o software libero"
+     "Disciplinare in formato .p7m, testo troncato al par. 10: parti successive non lette",
+     "Capitolato troncato al par. 9.4: AMS, penali e altri paragrafi non letti",
+     "Zip degli allegati al capitolato letto solo in parte (Rapportino e Allegato E non visibili)",
+     "Non risultano rettifiche né quesiti già pubblicati nei materiali",
+     "Pagina gara: il contatto del buyer (email) non è indicato",
+     "Il capitolato esclude licenze e ambiente NextGen, messi a disposizione dalla committente in Cloud PaaS",
+     "Il disciplinare indica sede della pubblicazione risposte sulla PAD senza URL specifico della sezione",
+     "Termine chiarimenti calcolato: 10 giorni prima del 2027-02-10; ora non indicata per la data, assunta come quella della scadenza offerte"
     ],
-    "note": "Data di scadenza coerente tra PVL (2027-02-10), pagina (10/02/2027 12:00). Termine chiarimenti calcolato: 10 giorni prima del 2027-02-10, cioè 2027-01-31 (ora non indicata). Risposte pubblicate almeno 6 giorni prima della scadenza. Importo a base di gara 1.800.000 € (oltre IVA), lotto unico, accordo quadro con opzione di proroga di 12 mesi. Il CAD è citato solo per la firma digitale e le comunicazioni, non per software libero o riuso."
+    "note": "Importo a base di gara 1.800.000 € (IVA esclusa), lotto unico. Scadenza offerte coerente fra PVL (2027-02-10) e pagina (10/02/2027 12:00). Accordo Quadro di 30 mesi con possibile proroga di 12 mesi (par. 4.3). Le risposte ai chiarimenti sono previste almeno 6 giorni prima della scadenza. Nessun riferimento a software libero, riuso, CAD artt. 68/69 o Developers Italia nei testi disponibili (il CAD è citato solo per la piattaforma). Codice sorgente fra i deliverable richiesti."
    },
-   "controlli_falliti": []
+   "controlli_falliti": [
+    "citazione_non_trovata:prodotti_indicati[6]"
+   ]
   },
   {
    "id_avviso": "915d2828-783c-4688-a37e-549d534a3fd2",
@@ -9137,136 +8974,8 @@
   },
   {
    "id_avviso": "59c294c4-53f6-440f-968f-a3b50a159644",
-   "esito": "ok",
-   "prompt": "estrazione-gara 0.1",
-   "modello": "claude-sonnet-5-5",
-   "data": "2026-12-23",
-   "caratteri_ingresso": 160261,
-   "sha256_ingresso": "11a6079798d5368e1ae5a0432297193a58a25631d0fe1a54354fece27f053f96",
-   "costo_usd": 0.3265728,
-   "estrazione": {
-    "oggetto_sintetico": "Sviluppo dei sistemi informativi per la sala operativa unica di FERROVIENORD: TMS, Infopax, piattaforma di manutenzione e piattaforma gestione turni (opzione).",
-    "tipo_acquisto": [
-     "sviluppo",
-     "saas_cloud",
-     "manutenzione_assistenza",
-     "licenze",
-     "servizi_professionali"
-    ],
-    "stato_procedura": "in_corso",
-    "termine_offerte": {
-     "data": "2027-03-26T09:00",
-     "citazione": "Data scadenza :\n26/03/2027\n\t\t\t\n\t\t\t\tentro le 09:00",
-     "fonte": "pagina"
-    },
-    "termine_chiarimenti": {
-     "data": null,
-     "regola": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "canale_chiarimenti": {
-     "canale": "piattaforma",
-     "indirizzo": null,
-     "citazione": "Questa funzionalità permette di visualizzare i dati della procedura selezionata, compresi i documenti relativi al bando",
-     "fonte": "pagina"
-    },
-    "pubblicazione_risposte": {
-     "dove": "pagina_gara_piattaforma",
-     "url": "https://appalti.fnmgroup.it/PortaleAppalti/it/procedure/codice/0379-2026",
-     "citazione": "Chiarimenti 0514-0708\n(Pubblicato il 18/12/2026)",
-     "fonte": "pagina"
-    },
-    "quesiti_gia_pubblicati": {
-     "presenti": true,
-     "numero": 708,
-     "fonte": "pagina"
-    },
-    "registrazione_necessaria": {
-     "valore": "non_indicato",
-     "citazione": null,
-     "fonte": null
-    },
-    "prodotti_indicati": [
-     {
-      "prodotto": "VMware (infrastruttura virtuale di FN)",
-      "ruolo": "ambiente_esistente",
-      "o_equivalente": false,
-      "citazione": "l'infrastruttura virtuale VMware di FN è dimensionata e mantenuta in coerenza con i carichi operativi attuali",
-      "fonte": "0379-2026-Chiarimenti pacchetto 98-129 rev DA 1_rev1 signed.pdf"
-     },
-     {
-      "prodotto": "RabbitMQ (broker di messaggistica)",
-      "ruolo": "ambiente_esistente",
-      "o_equivalente": false,
-      "citazione": "Il broker RabbitMQ sarà gestito da FN sulla propria infrastruttura, sarà utilizzato come broker comune. Non si intende migrare ad Artemis ActiveMQ.",
-      "fonte": "0379-2026-Chiarimenti 001-018.pdf"
-     },
-     {
-      "prodotto": "Azure Entra ID",
-      "ruolo": "ambiente_esistente",
-      "o_equivalente": false,
-      "citazione": "Si conferma che saranno rese disponibili due app registration, una di test e una di produzione/integrazione.",
-      "fonte": "0379-2026 chiarimenti 130-271 signed.pdf"
-     },
-     {
-      "prodotto": "SAP (SAP PM, SAP PO, transazione ZPM_TURNI)",
-      "ruolo": "ambiente_esistente",
-      "o_equivalente": false,
-      "citazione": "Nordcom S.p.A. è l'unico soggetto autorizzato ad operare sul sistema SAP aziendale.",
-      "fonte": "0379-2026-Chiarimenti da 019-097 rev01 DEF signed.pdf"
-     },
-     {
-      "prodotto": "TrenoLive (piattaforma di circolazione)",
-      "ruolo": "ambiente_esistente",
-      "o_equivalente": false,
-      "citazione": "Trenolive costituisce la piattaforma informativa adottata da Ferrovienord a supporto delle attività di pianificazione e gestione operativa della circolazione ferroviaria",
-      "fonte": "0379-2026-Chiarimenti da 019-097 rev01 DEF signed.pdf"
-     },
-     {
-      "prodotto": "Browser Edge, Chrome, Firefox",
-      "ruolo": "richiesto",
-      "o_equivalente": false,
-      "citazione": "I browser supportati nelle loro versioni più recenti dovranno essere: Edge, Chrome, Firefox.",
-      "fonte": "0379-2026-Chiarimenti 001-018.pdf"
-     },
-     {
-      "prodotto": "Sistemi ACC/ACC-M (Mermec, Progress Rail) e TE (Siemens)",
-      "ruolo": "ambiente_esistente",
-      "o_equivalente": false,
-      "citazione": "I costruttori degli apparati ACC/ACC-M installati sono le società Mermec e Progress Rail.",
-      "fonte": "0379-2026-Chiarimenti pacchetto 98-129 rev DA 1_rev1 signed.pdf"
-     }
-    ],
-    "software_libero_riuso": [
-     {
-      "tema": "software_libero_open_source",
-      "citazione": "software di terzi e/o software open source - di seguito, “Asset di Terzi”) eventualmente incorporati nei / necessari ai predetti risultati e deliverables, fermo restando che i relativi costi di licenza e oneri saranno a carico esclusivo dell’Appaltatore",
-      "fonte": "0379-2026-Chiarimenti da 019-097 rev01 DEF signed.pdf"
-     },
-     {
-      "tema": "riuso",
-      "citazione": "non è previsto alcun diritto di riuso, in qualsivoglia forma - anche anonima o parametrizzata - da parte dell’Appaltatore su componenti sviluppate",
-      "fonte": "0379-2026-Chiarimenti pacchetto 98-129 rev DA 1_rev1 signed.pdf"
-     }
-    ],
-    "criterio_aggiudicazione": "offerta_economicamente_piu_vantaggiosa",
-    "durata_mesi": null,
-    "problemi": [
-     "termine per i chiarimenti non indicato nei materiali forniti (disciplinare non fornito)",
-     "disciplinare, capitolati e avviso di rettifica del 18/12/2026 non presenti nei materiali: testo dei chiarimenti 514-708 non fornito",
-     "documenti forniti troncati (chiarimenti 77, 128, 148)",
-     "data pubblicazione diversa: PVL 2026-12-18, pagina 07/04/2026 (la PVL è probabilmente la rettifica)",
-     "scadenza offerte prorogata più volte; ultima 26/03/2027 ore 09:00 dopo rettifica del 18/12/2026",
-     "durata del contratto non indicata nei materiali",
-     "registrazione necessaria per i quesiti non indicata",
-     "canale per i quesiti non indicato esplicitamente",
-     "chiarimenti 001-018 su criterio 'sezione comunicazioni' ma pagina riporta 'Nessuna comunicazione della stazione appaltante'",
-     "la pagina riporta importo a base di gara 12.652.108,56 € e valore complessivo 15.000.000,00 €; la PVL indica 15.000.000"
-    ],
-    "note": "Scadenza offerte più recente 26/03/2027 ore 09:00 (rettifica e riapertura termini del 18/12/2026); scadenze precedenti: 05/06/2026, 28/12/2026, 05/08/2026, 16/10/2026, 27/11/2026. Importo a base di gara 12.652.108,56 €; valore complessivo 15.000.000,00 €. CIG BB20CC0E64. Procedura aperta, settori speciali (eForm 17). I chiarimenti 001-0513 sono stati ripubblicati in versione rettificata e 0514-0708 sono nuovi (18/12/2026): quesiti con risposta almeno 708 secondo i titoli dei file. Le risposte sono pubblicate come documenti nella pagina della gara."
-   },
-   "controlli_falliti": []
+   "esito": "nessun materiale oltre la PVL",
+   "sha256_ingresso": "9194e6d2d5813e512ac71bf406d20e3289f275d42f73654e4cf529d6e38cd0d4"
   },
   {
    "id_avviso": "78601266-aeed-475a-a96a-0b3a84f56ee3",
