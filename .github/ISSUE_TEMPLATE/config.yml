@@ -6,3 +6,6 @@ contact_links:
   - name: Come aderire
     url: https://preferiamosoftwarelibero.it/aderisci.html
     about: Istruzioni passo per passo per imprese e associazioni.
+  - name: Stanza Matrix di Preferiamo Software Libero
+    url: https://matrix.to/#/#preferiamo-software-libero:matrix.opencloud.lu
+    about: La stessa comunità del gruppo Telegram, su Matrix.

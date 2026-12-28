@@ -6,7 +6,7 @@ Quando una pubblica amministrazione compra software, la legge le chiede di prefe
 
 > **Stato (14/12/2026): progetto in avvio. Nessuna richiesta è stata inviata.** Prima servono lo schema giuridico della richiesta e della procura ([#4](https://github.com/hermescenter/preferiamosoftwarelibero/issues/4)) e le prime adesioni ([#6](https://github.com/hermescenter/preferiamosoftwarelibero/issues/6)).
 
-Sito: <https://preferiamosoftwarelibero.it/> · Bot Telegram: [@PreferiamoSoftwareLiberoBot](https://t.me/PreferiamoSoftwareLiberoBot) · Gruppo Telegram: <https://t.me/+SdcTp7CGa_FmOGY0>
+Sito: <https://preferiamosoftwarelibero.it/> · Bot Telegram: [@PreferiamoSoftwareLiberoBot](https://t.me/PreferiamoSoftwareLiberoBot) · Gruppo Telegram: <https://t.me/+SdcTp7CGa_FmOGY0> · Stanza Matrix: [#preferiamo-software-libero:matrix.opencloud.lu](https://matrix.to/#/#preferiamo-software-libero:matrix.opencloud.lu)
 
 ## Versioni
 
