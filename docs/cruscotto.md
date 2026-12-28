@@ -12,7 +12,8 @@ funzionerà il cruscotto e discutere gli indicatori prima delle campagne. Genera
 <p class="lead">Che cosa misuriamo: se gli enti rispondono e pubblicano le risposte, se ammettono soluzioni equivalenti libere o in riuso,
 se le gare cambiano e chi le vince, e quanto costa ottenere un risultato. Passa il mouse (o tocca) sul nome di un indicatore per vedere il calcolo.</p>
 <div class="vc-azioni">
-<a class="btn btn-primary" href="{{ site.telegram }}">Suggerisci indicatori</a>
+<a class="btn btn-primary" href="{{ site.telegram }}">Suggerisci indicatori su Telegram</a>
+<a class="btn btn-primary" href="{{ site.matrix }}">…o su Matrix</a>
 <a class="btn btn-outline-primary" href="https://github.com/hermescenter/preferiamosoftwarelibero/issues/new?labels=indicatori&title=Indicatore%3A%20&body=%2A%2AIndicatore%20proposto%3A%2A%2A%0A%0A%2A%2AFamiglia%3A%2A%2A%20risultato%20/%20misurazione%20/%20efficienza%0A%0A%2A%2AChe%20cosa%20misura%20e%20perch%C3%A9%3A%2A%2A%0A%0A%2A%2ACalcolo%2A%2A%20%28numeratore%2C%20denominatore%2C%20gruppi%29%3A%0A%0A%2A%2AFonte%20dei%20dati%3A%2A%2A%0A%0AVisto%20nel%20cruscotto%20di%20misurazione%20%28%2319%29.">Aggiungi un indicatore all'analisi</a>
 <span class="vc-azioni-t">Il primo pulsante apre la chat del gruppo Telegram, il secondo una proposta su GitHub, già impostata.</span></div>
 <h2 id="risultato">Risultato</h2>
@@ -192,7 +193,8 @@ Con le campagne vere qui ci sarà una riga per ogni richiesta, con la gara, l'en
 <h2 id="proponi">Manca un indicatore?</h2>
 <p>Gli indicatori sono una proposta (versione 0.3 del 14/12/2026): si scelgono prima delle campagne, non dopo aver visto i risultati.</p>
 <div class="vc-azioni">
-<a class="btn btn-primary" href="{{ site.telegram }}">Suggerisci indicatori</a>
+<a class="btn btn-primary" href="{{ site.telegram }}">Suggerisci indicatori su Telegram</a>
+<a class="btn btn-primary" href="{{ site.matrix }}">…o su Matrix</a>
 <a class="btn btn-outline-primary" href="https://github.com/hermescenter/preferiamosoftwarelibero/issues/new?labels=indicatori&title=Indicatore%3A%20&body=%2A%2AIndicatore%20proposto%3A%2A%2A%0A%0A%2A%2AFamiglia%3A%2A%2A%20risultato%20/%20misurazione%20/%20efficienza%0A%0A%2A%2AChe%20cosa%20misura%20e%20perch%C3%A9%3A%2A%2A%0A%0A%2A%2ACalcolo%2A%2A%20%28numeratore%2C%20denominatore%2C%20gruppi%29%3A%0A%0A%2A%2AFonte%20dei%20dati%3A%2A%2A%0A%0AVisto%20nel%20cruscotto%20di%20misurazione%20%28%2319%29.">Aggiungi un indicatore all'analisi</a>
 <span class="vc-azioni-t">Il primo pulsante apre la chat del gruppo Telegram, il secondo una proposta su GitHub, già impostata.</span></div>
 <script src="{{ '/assets/cruscotto.js' | relative_url }}" defer></script>

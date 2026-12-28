@@ -63,6 +63,7 @@ body{font-family:"Titillium Web",system-ui,-apple-system,"Segoe UI",sans-serif;b
 .vc-tg{display:inline-flex;align-items:center;gap:.45rem;background:#229ED9;color:#fff!important;font-weight:700;font-size:.95rem;padding:.45rem .9rem;border-radius:6px;text-decoration:none;flex-shrink:0;line-height:1.2;white-space:nowrap;box-shadow:0 1px 2px rgba(0,0,0,.15)}
 .vc-tg:hover,.vc-tg:focus{background:#1b87ba;color:#fff;text-decoration:none}
 .vc-tg:focus-visible{outline:3px solid #ffbf47;outline-offset:2px}
+.vc-mx{background:#17324d}.vc-mx:hover,.vc-mx:focus{background:#0e2236}
 .vc-tg-grande{font-size:1.05rem;padding:.65rem 1.2rem;margin-bottom:.5rem}
 @media (max-width:575.98px){.vc-brand .vc-tg span{display:none}.vc-brand .vc-tg{padding:.55rem}.vc-brand .vc-tg svg{width:22px;height:22px}}
 /* roadmap: voci fatte, in corso, da fare */

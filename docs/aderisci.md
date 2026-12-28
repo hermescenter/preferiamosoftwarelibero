@@ -10,9 +10,9 @@ Stato al **{{ p.aggiornato | date: "%d/%m/%Y" }}**: raccogliamo le manifestazion
 
 ## Come aderire: entra nella chat e scrivi un messaggio {#chat}
 
-Non serve nessun account tranne Telegram. **Entra nella chat di comunità**, presentati con un messaggio e fai lì le tue domande: ti rispondiamo noi e chi già partecipa. È anche il posto dove **candidare la tua adesione** e dire come vuoi contribuire.
+Non serve nessun account tranne Telegram o Matrix, a tua scelta: sono la stessa comunità. **Entra nella chat di comunità**, presentati con un messaggio e fai lì le tue domande: ti rispondiamo noi e chi già partecipa. È anche il posto dove **candidare la tua adesione** e dire come vuoi contribuire.
 
-<p><a class="btn btn-primary" href="{{ site.telegram }}">Entra nel gruppo Telegram</a></p>
+<p><a class="btn btn-primary" href="{{ site.telegram }}">Entra nel gruppo Telegram</a> <a class="btn btn-primary" href="{{ site.matrix }}">Entra nella stanza Matrix</a></p>
 
 **Se sei un'azienda** che vuole essere firmataria delle iniziative rivolte alla pubblica amministrazione, copia e completa:
 
@@ -54,7 +54,7 @@ Associazioni, comunità del software libero, ordini professionali e università 
 
 ## Tutti gli altri: la comunità {#comunita}
 
-Non serve essere un'impresa o un'associazione. Nel **[gruppo Telegram]({{ site.telegram }})** chiunque può seguire le gare, proporre indicatori per il [cruscotto](cruscotto.html), segnalare errori e dare una mano. Chi lavora in una pubblica amministrazione è benvenuto.
+Non serve essere un'impresa o un'associazione. Nel **[gruppo Telegram]({{ site.telegram }})** o nella **[stanza Matrix]({{ site.matrix }})** chiunque può seguire le gare, proporre indicatori per il [cruscotto](cruscotto.html), segnalare errori e dare una mano. Chi lavora in una pubblica amministrazione è benvenuto.
 
 ## Segnala una gara
 

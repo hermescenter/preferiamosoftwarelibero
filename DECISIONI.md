@@ -52,3 +52,7 @@ L'elenco aggiornato dei passi che richiedono l'account di Fabio (console dei mot
 ## Open Genova APS tra i sostenitori (#32, 22/12/2026)
 
 - **D-19 (22/12/2026, Fabio).** Open Genova APS (https://associazione.opengenova.org/) aderisce come sostenitore. Eccezione a D-03 decisa da Fabio, come D-18. La descrizione sul sito è generica ([da verificare] con l'associazione).
+
+## Comunità anche su Matrix (#34, 28/12/2026)
+
+- **D-20 (28/12/2026, Fabio).** Tutti i progetti hanno la comunità sia su Telegram sia su Matrix, e ogni pagina e bottone d'invito riporta entrambi. Per questo sito: #preferiamo-software-libero:matrix.opencloud.lu. Gli altri canali (#eu-reuse-software-catalogue, #opensource-1st, #valutazione-comparativa-opensource, tutti su matrix.opencloud.lu) spettano ai rispettivi repository.

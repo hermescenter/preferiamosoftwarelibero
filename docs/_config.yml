@@ -5,6 +5,8 @@ baseurl: ""
 lang: it_IT
 # Gruppo Telegram della comunità: lo crea Fabio (#2); finché è vuoto i bottoni portano alla pagina Comunità
 telegram: "https://t.me/+SdcTp7CGa_FmOGY0"
+matrix: "https://matrix.to/#/#preferiamo-software-libero:matrix.opencloud.lu"
+matrix_stanza: "#preferiamo-software-libero:matrix.opencloud.lu"
 repo: https://github.com/hermescenter/preferiamosoftwarelibero
 goatcounter: ""
 # Verifica delle console dei motori di ricerca (#18): token dei meta tag, vuoti finché Fabio non li dà.
