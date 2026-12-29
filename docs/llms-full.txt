@@ -1,6 +1,6 @@
 # Preferiamo Software Libero — testo completo del sito
 
-Generato il 2026-12-28 da strumenti/llms_full.py. Indice: https://preferiamosoftwarelibero.it/llms.txt · Licenza dei testi: CC BY-SA 4.0.
+Generato il 2026-12-29 da strumenti/llms_full.py. Indice: https://preferiamosoftwarelibero.it/llms.txt · Licenza dei testi: CC BY-SA 4.0.
 
 
 ---
@@ -591,9 +591,9 @@ Stato al ****: raccogliamo le manifestazioni di interesse. Le adesioni delle imp
 
 ## Come aderire: entra nella chat e scrivi un messaggio {#chat}
 
-Non serve nessun account tranne Telegram. **Entra nella chat di comunità**, presentati con un messaggio e fai lì le tue domande: ti rispondiamo noi e chi già partecipa. È anche il posto dove **candidare la tua adesione** e dire come vuoi contribuire.
+Non serve nessun account tranne Telegram o Matrix, a tua scelta: sono la stessa comunità. **Entra nella chat di comunità**, presentati con un messaggio e fai lì le tue domande: ti rispondiamo noi e chi già partecipa. È anche il posto dove **candidare la tua adesione** e dire come vuoi contribuire.
 
-<p><a class="btn btn-primary" href="">Entra nel gruppo Telegram</a></p>
+<p><a class="btn btn-primary" href="">Entra nel gruppo Telegram</a> <a class="btn btn-primary" href="">Entra nella stanza Matrix</a></p>
 
 **Se sei un'azienda** che vuole essere firmataria delle iniziative rivolte alla pubblica amministrazione, copia e completa:
 
@@ -635,7 +635,7 @@ Associazioni, comunità del software libero, ordini professionali e università 
 
 ## Tutti gli altri: la comunità {#comunita}
 
-Non serve essere un'impresa o un'associazione. Nel **[gruppo Telegram]()** chiunque può seguire le gare, proporre indicatori per il [cruscotto](cruscotto.html), segnalare errori e dare una mano. Chi lavora in una pubblica amministrazione è benvenuto.
+Non serve essere un'impresa o un'associazione. Nel **[gruppo Telegram]()** o nella **[stanza Matrix]()** chiunque può seguire le gare, proporre indicatori per il [cruscotto](cruscotto.html), segnalare errori e dare una mano. Chi lavora in una pubblica amministrazione è benvenuto.
 
 ## Segnala una gara
 
@@ -649,10 +649,10 @@ Fonte: https://preferiamosoftwarelibero.it/gare/index.html
 
 Gare aperte di software
 Stato al
-28/12/2026
+29/12/2026
 :
-140 gare
-(162 lotti) con il termine per le offerte non ancora scaduto, per 3.550 milioni di euro di valore stimato. Fonte: Pubblicità a valore legale di ANAC (PVL), scaricata fino al 27/12/2026. La pagina si aggiorna ogni mattina; le gare già viste si ricontrollano ogni 3 giorni.
+131 gare
+(157 lotti) con il termine per le offerte non ancora scaduto, per 3.744 milioni di euro di valore stimato. Fonte: Pubblicità a valore legale di ANAC (PVL), scaricata fino al 28/12/2026. La pagina si aggiorna ogni mattina; le gare già viste si ricontrollano ogni 3 giorni.
 Analisi, nessun invio.
 Questa pagina serve a preparare le richieste di chiarimento: nessuna richiesta è stata mandata agli enti. I dati estratti con l'LLM hanno sempre la citazione del documento; vanno controllati prima dell'uso.
 Backtesting dal 1/1/2026
@@ -660,21 +660,21 @@ Backtesting dal 1/1/2026
 #16
 .
 In sintesi
-28%
-pagina del bando trovata, con documenti (39 su 140)
-25%
-documenti scaricati (35)
-28%
-chiarimenti citati o pubblicati nella pagina (39); risposte già pubblicate in 6
+31%
+pagina del bando trovata, con documenti (40 su 131)
+26%
+documenti scaricati (34)
 29%
-termine dei chiarimenti trovato dall'LLM (35 su 120 gare analizzate)
+chiarimenti citati o pubblicati nella pagina (38); risposte già pubblicate in 8
+29%
+termine dei chiarimenti trovato dall'LLM (33 su 112 gare analizzate)
 Come si chiedono i chiarimenti
-(estrazione LLM su 120 gare): non indicato 88, tramite la piattaforma 32.
+(estrazione LLM su 112 gare): non indicato 83, tramite la piattaforma 29.
 Dove si pubblicano le risposte
-: non indicato 89, pagina della gara sulla piattaforma 20, altro 7, sezione comunicazioni 4.
+: non indicato 83, pagina della gara sulla piattaforma 17, altro 7, sezione comunicazioni 5.
 Prodotti di un produttore indicati
-nei documenti: 109, di cui 4 con «o equivalente». Citano software libero, riuso o art. 68 CAD: 7 gare.
-Lotti di software per CPV 48/72: 142; solo per parole dell'oggetto (da controllare): 20.
+nei documenti: 93, di cui 3 con «o equivalente». Citano software libero, riuso o art. 68 CAD: 7 gare.
+Lotti di software per CPV 48/72: 136; solo per parole dell'oggetto (da controllare): 21.
 Per piattaforma
 piattaforma
 gare
@@ -683,61 +683,61 @@ documenti scaricati
 chiarimenti nella pagina
 termine chiarimenti (LLM)
 sito dell'ente o altra piattaforma
-28
-7
-5
-7
+27
+8
+4
+9
 3
 PortaleAppalti (Maggioli)
-20
+21
+6
+6
 5
-5
-4
-5
-MEPA / Acquisti in rete (Consip)
-17
-0
-0
-1
-1
+6
 Jaggaer / BravoSolution
-15
-5
-5
+17
+6
+6
 2
 4
-DigitalPA acquistitelematici
-13
-7
-7
-5
-5
+MEPA / Acquisti in rete (Consip)
+14
+0
+0
+1
+1
 Traspare
-13
+12
+4
 3
+4
 2
-5
-2
-TuttoGare / Asmecomm
+DigitalPA acquistitelematici
 11
+6
+6
+4
+4
+TuttoGare / Asmecomm
 9
-8
-9
-9
+7
+6
+7
+7
 Albofornitori.it
-9
+8
 1
 1
 1
 1
 Sintel / ARIA (Lombardia)
-8
+7
 0
 0
 0
 0
 START (Toscana)
-4
+3
 0
 0
 3
@@ -949,7 +949,8 @@ funzionerà il cruscotto e discutere gli indicatori prima delle campagne. Genera
 <p class="lead">Che cosa misuriamo: se gli enti rispondono e pubblicano le risposte, se ammettono soluzioni equivalenti libere o in riuso,
 se le gare cambiano e chi le vince, e quanto costa ottenere un risultato. Passa il mouse (o tocca) sul nome di un indicatore per vedere il calcolo.</p>
 <div class="vc-azioni">
-<a class="btn btn-primary" href="">Suggerisci indicatori</a>
+<a class="btn btn-primary" href="">Suggerisci indicatori su Telegram</a>
+<a class="btn btn-primary" href="">…o su Matrix</a>
 <a class="btn btn-outline-primary" href="https://github.com/hermescenter/preferiamosoftwarelibero/issues/new?labels=indicatori&title=Indicatore%3A%20&body=%2A%2AIndicatore%20proposto%3A%2A%2A%0A%0A%2A%2AFamiglia%3A%2A%2A%20risultato%20/%20misurazione%20/%20efficienza%0A%0A%2A%2AChe%20cosa%20misura%20e%20perch%C3%A9%3A%2A%2A%0A%0A%2A%2ACalcolo%2A%2A%20%28numeratore%2C%20denominatore%2C%20gruppi%29%3A%0A%0A%2A%2AFonte%20dei%20dati%3A%2A%2A%0A%0AVisto%20nel%20cruscotto%20di%20misurazione%20%28%2319%29.">Aggiungi un indicatore all'analisi</a>
 <span class="vc-azioni-t">Il primo pulsante apre la chat del gruppo Telegram, il secondo una proposta su GitHub, già impostata.</span></div>
 <h2 id="risultato">Risultato</h2>
@@ -1129,7 +1130,8 @@ Con le campagne vere qui ci sarà una riga per ogni richiesta, con la gara, l'en
 <h2 id="proponi">Manca un indicatore?</h2>
 <p>Gli indicatori sono una proposta (versione 0.3 del 14/12/2026): si scelgono prima delle campagne, non dopo aver visto i risultati.</p>
 <div class="vc-azioni">
-<a class="btn btn-primary" href="">Suggerisci indicatori</a>
+<a class="btn btn-primary" href="">Suggerisci indicatori su Telegram</a>
+<a class="btn btn-primary" href="">…o su Matrix</a>
 <a class="btn btn-outline-primary" href="https://github.com/hermescenter/preferiamosoftwarelibero/issues/new?labels=indicatori&title=Indicatore%3A%20&body=%2A%2AIndicatore%20proposto%3A%2A%2A%0A%0A%2A%2AFamiglia%3A%2A%2A%20risultato%20/%20misurazione%20/%20efficienza%0A%0A%2A%2AChe%20cosa%20misura%20e%20perch%C3%A9%3A%2A%2A%0A%0A%2A%2ACalcolo%2A%2A%20%28numeratore%2C%20denominatore%2C%20gruppi%29%3A%0A%0A%2A%2AFonte%20dei%20dati%3A%2A%2A%0A%0AVisto%20nel%20cruscotto%20di%20misurazione%20%28%2319%29.">Aggiungi un indicatore all'analisi</a>
 <span class="vc-azioni-t">Il primo pulsante apre la chat del gruppo Telegram, il secondo una proposta su GitHub, già impostata.</span></div>
 <script src="https://preferiamosoftwarelibero.it/assets/cruscotto.js" defer></script>
@@ -1300,9 +1302,9 @@ Possono aderire le imprese la cui attività è **in prevalenza orientata al soft
 Chiunque può partecipare: imprese, associazioni, sviluppatori, giornalisti, chi lavora nella pubblica amministrazione, cittadini.
 
 - **Sei un'associazione** e vuoi sostenere l'iniziativa ed esserne visibile, o **un'azienda** che vuole firmare le iniziative rivolte alla pubblica amministrazione? [scrivi un messaggio nella chat](https://preferiamosoftwarelibero.it/aderisci.html#chat): non serve un account GitHub.
-- **Entra nella chat di comunità.** Ti invitiamo caldamente: nel **gruppo Telegram** si discutono le gare, gli indicatori e le prossime campagne, e lì puoi dire subito come vuoi contribuire.
+- **Entra nella chat di comunità.** Ti invitiamo caldamente: nel **gruppo Telegram** o nella **stanza Matrix** (la stessa comunità) si discutono le gare, gli indicatori e le prossime campagne, e lì puoi dire subito come vuoi contribuire.
 
-<p><a class="btn btn-primary" href="">Entra nel gruppo Telegram</a> <a class="btn btn-outline-primary" href="https://preferiamosoftwarelibero.it/aderisci.html">Come aderire</a> <a class="btn btn-outline-primary" href="comunita.html">Tutti i canali</a></p>
+<p><a class="btn btn-primary" href="">Entra nel gruppo Telegram</a> <a class="btn btn-primary" href="">Entra su Matrix</a> <a class="btn btn-outline-primary" href="https://preferiamosoftwarelibero.it/aderisci.html">Come aderire</a> <a class="btn btn-outline-primary" href="comunita.html">Tutti i canali</a></p>
 
 ## Avvio tecnico
 
@@ -1324,6 +1326,7 @@ Fonte: https://preferiamosoftwarelibero.it/comunita.html
 
 - **Gruppo Telegram**: [entra nel gruppo](). Annunci, aggiornamenti e discussione.
 - **Gruppo Telegram**: in arrivo ([#2](https://github.com/hermescenter/preferiamosoftwarelibero/issues/2)). Lo annunceremo qui e su GitHub.
+- **Stanza Matrix**: [entra in ](). Stessa comunità del gruppo Telegram, per chi preferisce Matrix (server matrix.opencloud.lu).
 - **GitHub**: [ticket e proposte](https://github.com/hermescenter/preferiamosoftwarelibero/issues). Ogni lavoro ha il suo ticket.
 - **Bot [@PreferiamoSoftwareLiberoBot](https://t.me/PreferiamoSoftwareLiberoBot)**: pubblica nel gruppo la **sintesi settimanale** del progetto, il lunedì. Gli aggiornamenti uno per uno non arrivano nel gruppo: li trovi su @osservatoriops. Nessun secondo registro.
 - **Registro delle attività**: gli aggiornamenti del progetto vanno anche nel registro dell'[Osservatorio nazionale sulla sovranità digitale](https://osservatorio.mxmap.it/) e nel suo canale Telegram [@osservatoriops](https://t.me/osservatoriops) ([#13](https://github.com/hermescenter/preferiamosoftwarelibero/issues/13)).

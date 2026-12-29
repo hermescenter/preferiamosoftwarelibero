@@ -1,1020 +1,21 @@
 {
  "avvisi": [
   {
-   "id_avviso": "033c5f6f-01ae-4bf6-ba79-bb0124033aa0",
-   "esito": "ok",
-   "prompt": "estrazione-gara 0.1",
-   "modello": "claude-sonnet-5-5",
-   "data": "2026-12-26",
-   "caratteri_ingresso": 49879,
-   "sha256_ingresso": "8db574b925afc34a1b4ce533df60bfe59e088113f0eca2d48a238cb8a5d49506",
-   "costo_usd": 0.09871479999999999,
-   "estrazione": {
-    "oggetto_sintetico": "Acquisto di credito Azure (cloud Microsoft) per 36 mesi da parte di CAP Holding S.p.A., importo 1.653.942,91 euro.",
-    "tipo_acquisto": [
-     "saas_cloud"
-    ],
-    "stato_procedura": "in_corso",
-    "termine_offerte": {
-     "data": "2026-12-28",
-     "citazione": "\"termine_offerte\": \"2026-12-28+01:00\"",
-     "fonte": "PVL"
-    },
-    "termine_chiarimenti": {
-     "data": null,
-     "regola": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "canale_chiarimenti": {
-     "canale": "piattaforma",
-     "indirizzo": null,
-     "citazione": "deve effettuare le proprie comunicazioni avvalendosi dello strumento “Messaggistica” di cui il Portale è dotato.",
-     "fonte": "Condizioni_uso_portale_acquisti.pdf"
-    },
-    "pubblicazione_risposte": {
-     "dove": "non_indicato",
-     "url": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "quesiti_gia_pubblicati": {
-     "presenti": false,
-     "numero": null,
-     "fonte": null
-    },
-    "registrazione_necessaria": {
-     "valore": "si",
-     "citazione": "La “registrazione” sul Portale costituisce per gli Operatori Economici interessati condizione necessaria per la partecipazione alle gare on-line e per la registrazione all’albo fornitori.",
-     "fonte": "Condizioni_uso_portale_acquisti.pdf"
-    },
-    "prodotti_indicati": [
-     {
-      "prodotto": "Azure (credito)",
-      "ruolo": "richiesto",
-      "o_equivalente": false,
-      "citazione": "2600905 - ACQUISTO CREDITO AZURE PER 36 MESI",
-      "fonte": "PVL"
-     }
-    ],
-    "software_libero_riuso": [],
-    "criterio_aggiudicazione": "non_indicato",
-    "durata_mesi": 36,
-    "problemi": [
-     "Bando, disciplinare e capitolato non forniti: ricevuti solo documenti generici del portale (privacy, cookie, condizioni d'uso).",
-     "La pagina fornita è la pagina di login del portale, non la pagina della gara.",
-     "Termine per i chiarimenti non indicato.",
-     "Orario di scadenza delle offerte non indicato: il PVL riporta solo la data.",
-     "Criterio di aggiudicazione non indicato.",
-     "Luogo di pubblicazione delle risposte ai quesiti non indicato.",
-     "Nessun quesito già pubblicato visibile.",
-     "Il documento di gara non è accessibile senza registrazione al portale.",
-     "Il canale per i chiarimenti è desunto dalle condizioni d'uso generali del portale, non dagli atti della gara."
-    ],
-    "note": "Termine offerte preso dal PVL (2026-12-28, fuso +01:00) e non verificato su atti di gara. Nessuna proroga o rettifica nei materiali. Lo stato 'in_corso' si basa sulla data odierna (2026-12-26) e sul termine del PVL. Il link ai documenti nel PVL punta alla home del portale (https://acquisti.gruppocap.it/)."
-   },
-   "controlli_falliti": []
-  },
-  {
-   "id_avviso": "769a80f1-9125-4a25-afd0-60519efcbdad",
-   "esito": "ok",
-   "prompt": "estrazione-gara 0.1",
-   "modello": "claude-sonnet-5-5",
-   "data": "2026-12-14",
-   "caratteri_ingresso": 160314,
-   "sha256_ingresso": "749956f0cd9b9d1566daf1cea68c6ebfbbd99934d805e29d506a4010f8147ccd",
-   "costo_usd": 0.2569548,
-   "estrazione": {
-    "oggetto_sintetico": "Fornitura in modalità SaaS di un sistema informativo e gestionale integrato per i servizi di igiene urbana, con acquisizione dei dati dai dispositivi di campo.",
-    "tipo_acquisto": [
-     "saas_cloud",
-     "servizi_professionali",
-     "manutenzione_assistenza"
-    ],
-    "stato_procedura": "in_corso",
-    "termine_offerte": {
-     "data": "2026-12-28T12:00",
-     "citazione": "entro le ore 12:00 del giorno 28.12.2026",
-     "fonte": "pagina"
-    },
-    "termine_chiarimenti": {
-     "data": "2026-12-18T17:00",
-     "regola": null,
-     "citazione": "Termine ultimo per la presentazione di quesiti: 18 dicembre 2026 17:00:00",
-     "fonte": "pagina"
-    },
-    "canale_chiarimenti": {
-     "canale": "piattaforma",
-     "indirizzo": null,
-     "citazione": "i chiarimenti (quesiti/risposte) resi disponibili mediante la piattaforma",
-     "fonte": "Domanda di partecipazione.docx"
-    },
-    "pubblicazione_risposte": {
-     "dove": "pagina_gara_piattaforma",
-     "url": "https://ambientespa.acquistitelematici.it/tender/1429",
-     "citazione": "Prima della proposizione di nuovi quesiti, si invitano gli Operatori Economici a prendere visione dei chiarimenti già pubblicati.",
-     "fonte": "pagina"
-    },
-    "quesiti_gia_pubblicati": {
-     "presenti": true,
-     "numero": 10,
-     "fonte": "pagina"
-    },
-    "registrazione_necessaria": {
-     "valore": "non_indicato",
-     "citazione": null,
-     "fonte": null
-    },
-    "prodotti_indicati": [
-     {
-      "prodotto": "Android Enterprise (sistema MDM indicato dalla SA)",
-      "ruolo": "ambiente_esistente",
-      "o_equivalente": false,
-      "citazione": "anche tramite il sistema di gestione centralizzata dei dispositivi (MDM Android Enterprise) indicato dalla SA",
-      "fonte": "pagina"
-     }
-    ],
-    "software_libero_riuso": [],
-    "criterio_aggiudicazione": "offerta_economicamente_piu_vantaggiosa",
-    "durata_mesi": 12,
-    "problemi": [
-     "Registrazione alla piattaforma per inviare quesiti non indicata; la pagina mostra «Effettua il login per partecipare».",
-     "Il testo del Chiarimento n. 10 è troncato (Q17 incompleto), quindi la risposta non è visibile.",
-     "Disciplinare, Capitolato, Allegati A e B e Relazione tecnica non sono tra i materiali forniti: durata, criteri e prodotti richiesti sono verificabili solo in modo indiretto.",
-     "Importo diverso fra PVL (580.000,00 €) e pagina (578.500,00 € totale, 580.000,00 € soggetto a ribasso, oneri 1.500,00 €).",
-     "Date di pubblicazione diverse: PVL 30/11/2026, pagina 27/11/2026.",
-     "Scadenza offerte PVL indicata solo come data (2026-12-28), la pagina indica le ore 12:00.",
-     "Durata: il Disciplinare indica «36 mesi» per i canoni, ma il chiarimento n. 3 lo dichiara refuso (12 mesi).",
-     "Il Disciplinare è stato rettificato (avviso del 27.11.2026), ma l'avviso non è tra i materiali.",
-     "Il modello «Dichiarazioni integrative DGUE» originale riportava CIG e CUP di un'altra procedura (chiarimento n. 7); il testo fornito riporta quelli corretti.",
-     "Il Chiarimento n. 1 respinge la richiesta di proroga: nessuna proroga prevista.",
-     "Il Disciplinare contiene incoerenze (punteggi 46/23/11 contro 55/19/6, numerazione sub-criteri, parametro X), segnalate nei chiarimenti n. 5 e 10.",
-     "Il criterio di aggiudicazione OEPV è scritto nella pagina, non in un documento di gara fornito."
-    ],
-    "note": "Termine offerte: 28/12/2026 ore 12:00 (pagina); nessuna proroga (chiarimento n. 1 del 01/12/2026). Il termine quesiti (18/12/2026 17:00) è dato dalla pagina; si calcola come data esplicita, nessuna regola in giorni. Durata di 12 mesi dall'avvio in esercizio ricavata dal chiarimento n. 3 (canone annuo, 12 mesi); non è un termine totale del contratto. Il chiarimento n. 3 è inserito nella pagina, non è una citazione letterale qui riportata. Al 14/12/2026 il termine quesiti non è ancora scaduto. Importo stimato PVL 580.000,00 €. Finanziamento PR Abruzzo FESR 2021-2027. I dispositivi di campo sono oggetto di una distinta procedura (CIG BDFE440F47). Nessun richiamo a CAD, riuso o software libero nei materiali forniti."
-   },
-   "controlli_falliti": []
-  },
-  {
-   "id_avviso": "7579548f-2f7e-4597-9220-758220516613",
-   "esito": "ok",
-   "prompt": "estrazione-gara 0.1",
-   "modello": "claude-sonnet-5-5",
-   "data": "2026-12-26",
-   "caratteri_ingresso": 160204,
-   "sha256_ingresso": "49dbd9abf05778b817978613f2e56c60724bb7f36128b62547b17284646ab73a",
-   "costo_usd": 0.3119,
-   "estrazione": {
-    "oggetto_sintetico": "Gestione del procedimento sanzionatorio del Codice della Strada per la Polizia Locale di Sperlonga: software gestionale cloud, stampa, notifica (PEC/SEND/posta) e supporto al contenzioso, 5 anni.",
-    "tipo_acquisto": [
-     "saas_cloud",
-     "servizi_professionali",
-     "manutenzione_assistenza",
-     "hardware_con_software",
-     "altro"
-    ],
-    "stato_procedura": "in_corso",
-    "termine_offerte": {
-     "data": "2026-12-28T12:00",
-     "citazione": "Scadenza presentazione 28/12/2026 12:00",
-     "fonte": "pagina"
-    },
-    "termine_chiarimenti": {
-     "data": "2026-12-14T12:00",
-     "regola": "Data fissa indicata nel timing di gara; le risposte sono fornite almeno 6 giorni prima della scadenza delle offerte",
-     "citazione": "Richiesta chiarimenti 14/12/2026 12:00",
-     "fonte": "pagina"
-    },
-    "canale_chiarimenti": {
-     "canale": "piattaforma",
-     "indirizzo": null,
-     "citazione": "attraverso la sezione della PAD riservata alle richieste di chiarimenti alla procedura “SEZIONE CHIARIMENTI”, previa registrazione alla PAD stessa",
-     "fonte": "disciplinare.di.gara.signed.pdf"
-    },
-    "pubblicazione_risposte": {
-     "dove": "pagina_gara_piattaforma",
-     "url": "https://piattaforma.asmecomm.it/",
-     "citazione": "mediante pubblicazione delle richieste in forma anonima e delle relative risposte sulla PAD https://piattaforma.asmecomm.it/ - “SEZIONE CHIARIMENTI”",
-     "fonte": "disciplinare.di.gara.signed.pdf"
-    },
-    "quesiti_gia_pubblicati": {
-     "presenti": true,
-     "numero": 5,
-     "fonte": "pagina"
-    },
-    "registrazione_necessaria": {
-     "valore": "si",
-     "citazione": "attraverso la sezione della PAD riservata alle richieste di chiarimenti alla procedura “SEZIONE CHIARIMENTI”, previa registrazione alla PAD stessa",
-     "fonte": "disciplinare.di.gara.signed.pdf"
-    },
-    "prodotti_indicati": [
-     {
-      "prodotto": "Piemme Grandi Utenti (Sapidata S.p.A.) – procedura software gestionale in uso al Comando",
-      "ruolo": "ambiente_esistente",
-      "o_equivalente": true,
-      "citazione": "è attualmente dotato di una procedura software, fornita dalla Ditta Sapidata S.p.A. e denominata Piemme Grandi Utenti.",
-      "fonte": "capitolato.speciale.d.appalto.pdf"
-     },
-     {
-      "prodotto": "Apparecchi ENGINE S.R.L. EnVES EVO MVD 1605 (red semaforico) e EnVES EVO 1812 (varchi ZTL)",
-      "ruolo": "ambiente_esistente",
-      "o_equivalente": false,
-      "citazione": "compatibilità con le apparecchiature Engine attualmente in uso e con future strumentazioni",
-      "fonte": "capitolato.speciale.d.appalto.pdf"
-     },
-     {
-      "prodotto": "Piattaforma SEND (PagoPA) / PND",
-      "ruolo": "richiesto",
-      "o_equivalente": false,
-      "citazione": "interfacciamento completo e automatico, senza costi aggiuntivi, con la Piattaforma di Notifiche Digitali (PND, art. 26 D.L. 75/2020, misura 1.4.5 PNRR) e con la piattaforma SEND",
-      "fonte": "capitolato.speciale.d.appalto.pdf"
-     }
-    ],
-    "software_libero_riuso": [],
-    "criterio_aggiudicazione": "offerta_economicamente_piu_vantaggiosa",
-    "durata_mesi": 60,
-    "problemi": [
-     "Scadenza offerte diversa fra bando (21/12/2026 ore 12:00) e pagina/PVL (28/12/2026): vale la più recente, per la modifica dei termini del 18/12/2026",
-     "Il termine chiarimenti (14/12/2026) è già scaduto alla data odierna",
-     "Numero della gara diverso: PVL rinvia al codice 124779, la pagina riporta «Gara #124687»",
-     "CPV diverso: PVL 72300000-8, bando 72322000-8 (anche per la secondaria, indicata come consulenza giuridica)",
-     "Capitolato (artt. 1 e 7) esclude il contenzioso, mentre disciplinare e bando lo includono come prestazione secondaria; chiarito nella risposta al quesito 3",
-     "Durata del capitolato: 60 mesi con avvio presunto dal 01/04/2026 e rinnovo di 60 mesi, mentre il disciplinare prevede 5 anni e un'opzione di proroga",
-     "Importo base diverso: pagina 1.668.500 con costi di sicurezza 125.000, disciplinare 1.668.500 più 125.000 di compenso contenzioso e sicurezza 0",
-     "Il documento «Allegato Stima costi» è citato nel disciplinare ma non fra gli allegati elencati",
-     "Disciplinare e testo di alcuni documenti troncati nei materiali; ultima risposta (quesito 5) e quesito 6 incompleti",
-     "Per inviare quesiti serve la registrazione alla piattaforma",
-     "Nessun riferimento a software libero, riuso, art. 68/69 CAD o Developers Italia nei materiali forniti"
-    ],
-    "note": "Scadenza offerte più recente: 2026-12-28T12:00 (pagina, dopo «Modifica termini di gara» del 18/12/2026); il bando riporta 21/12/2026. Valore globale stimato 3.945.700 € (base 1.793.500 € + proroga 1.793.500 € + quinto 358.700 €). Offerta tecnica 80 punti, economica 20. Il capitolato richiede il gestionale in modalità cloud conforme ACN (SaaS) e 10 smartphone e 2 tablet a noleggio. Il software in uso può essere sostituito da uno equivalente proposto dal concorrente. Enti: Comune di Sperlonga, con Comunità Montana Tanagro-Alto e Medio Sele come stazione appaltante qualificata; piattaforma ASMECOMM."
-   },
-   "controlli_falliti": []
-  },
-  {
-   "id_avviso": "fc8d1d4d-dcfc-4430-a834-2471bd36dd83",
-   "esito": "ok",
-   "prompt": "estrazione-gara 0.1",
-   "modello": "claude-sonnet-5-5",
-   "data": "2026-12-26",
-   "caratteri_ingresso": 7497,
-   "sha256_ingresso": "6d176df54157969efd4ed1878cb793bafa677318e90b42532a18043df9d709d3",
-   "costo_usd": 0.10525000000000001,
-   "estrazione": {
-    "oggetto_sintetico": "Fornitura di subscription WSO2 e relativa assistenza per il 2027 (indagine di mercato sopra soglia, Liguria Digitale).",
-    "tipo_acquisto": [
-     "licenze",
-     "manutenzione_assistenza"
-    ],
-    "stato_procedura": "in_corso",
-    "termine_offerte": {
-     "data": "2026-12-28",
-     "citazione": "\"termine_offerte\": \"2026-12-28T00:00:00.000+00:00\"",
-     "fonte": "PVL"
-    },
-    "termine_chiarimenti": {
-     "data": null,
-     "regola": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "canale_chiarimenti": {
-     "canale": "non_indicato",
-     "indirizzo": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "pubblicazione_risposte": {
-     "dove": "non_indicato",
-     "url": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "quesiti_gia_pubblicati": {
-     "presenti": false,
-     "numero": null,
-     "fonte": null
-    },
-    "registrazione_necessaria": {
-     "valore": "non_indicato",
-     "citazione": null,
-     "fonte": null
-    },
-    "prodotti_indicati": [
-     {
-      "prodotto": "WSO2 (subscription e assistenza)",
-      "ruolo": "richiesto",
-      "o_equivalente": false,
-      "citazione": "Fornitura Subscription WSO2 e Assistenza 2027",
-      "fonte": "PVL"
-     }
-    ],
-    "software_libero_riuso": [],
-    "criterio_aggiudicazione": "non_indicato",
-    "durata_mesi": null,
-    "problemi": [
-     "La pagina fornita è la home di ARIA, non la pagina della gara: nessun dato sulla procedura.",
-     "Nessun documento di gara fornito (bando, disciplinare, capitolato, quesiti).",
-     "Il link ai documenti nella PVL punta alla home di ARIA, non ai documenti.",
-     "Termine chiarimenti non indicato.",
-     "Canale per i chiarimenti non indicato.",
-     "Luogo di pubblicazione delle risposte non indicato.",
-     "Criterio di aggiudicazione e durata non indicati.",
-     "Tipologia PVL «indagini di mercato»: non è chiaro se sia una gara con offerte o una consultazione preliminare.",
-     "Procedura vuota nella PVL.",
-     "Il termine offerte nella PVL ha ora 00:00 e il fuso +00:00: l'orario effettivo non è chiaro.",
-     "Stazione appaltante (Liguria Digitale) e piattaforma indicata (ARIA) non coincidono."
-    ],
-    "note": "Dati ricavati solo dalla scheda PVL (CIG BE39BA1994, importo 170900.0, CPV 72500000-0, pubblicazione 2026-12-11). Alla data odierna (2026-12-26) la scadenza del 2026-12-28 è vicina. Nessuna proroga o rettifica nei materiali."
-   },
-   "controlli_falliti": []
-  },
-  {
-   "id_avviso": "debbe41e-c201-45a1-be91-70649a977434",
-   "esito": "ok",
-   "prompt": "estrazione-gara 0.1",
-   "modello": "claude-sonnet-5-5",
-   "data": "2026-12-18",
-   "caratteri_ingresso": 771,
-   "sha256_ingresso": "b1988dc51db2a2f244d298b1c0587748e052b6284a71e598a2cf3b09a2c02d90",
-   "costo_usd": 0.0269708,
-   "estrazione": {
-    "oggetto_sintetico": "Acquisizione di un sistema di intelligenza artificiale a supporto della refertazione per l'Ospedale Policlinico San Martino, per conto di Liguria Digitale.",
-    "tipo_acquisto": [
-     "licenze"
-    ],
-    "stato_procedura": "in_corso",
-    "termine_offerte": {
-     "data": "2026-12-28",
-     "citazione": "\"termine_offerte\": \"2026-12-28T00:00:00.000+00:00\"",
-     "fonte": "PVL"
-    },
-    "termine_chiarimenti": {
-     "data": null,
-     "regola": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "canale_chiarimenti": {
-     "canale": "non_indicato",
-     "indirizzo": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "pubblicazione_risposte": {
-     "dove": "non_indicato",
-     "url": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "quesiti_gia_pubblicati": {
-     "presenti": false,
-     "numero": null,
-     "fonte": null
-    },
-    "registrazione_necessaria": {
-     "valore": "non_indicato",
-     "citazione": null,
-     "fonte": null
-    },
-    "prodotti_indicati": [],
-    "software_libero_riuso": [],
-    "criterio_aggiudicazione": "non_indicato",
-    "durata_mesi": null,
-    "problemi": [
-     "Testo della pagina della piattaforma non fornito (vuoto).",
-     "Nessun documento di gara fornito (bando, disciplinare, capitolato).",
-     "Termine per i chiarimenti non indicato.",
-     "Canale per i chiarimenti non indicato.",
-     "Luogo di pubblicazione delle risposte non indicato.",
-     "Procedura non indicata nella PVL (campo vuoto).",
-     "Criterio di aggiudicazione e durata non indicati.",
-     "Tipologia PVL «indagini di mercato pari o sopra soglia»: non è chiaro se si tratti di una gara con offerte.",
-     "Il link ai documenti di gara punta solo alla home di Sintel, senza l'indirizzo della procedura.",
-     "Ora del termine offerte indicata come 00:00 nella PVL, da verificare nei documenti."
-    ],
-    "note": "Dati ricavati solo dalla scheda PVL (CIG BE4110F189, importo 550000.0, CPV 48180000-3 Pacchetti software medici, pubblicazione 2026-12-14). Termine offerte con orario 00:00 come da PVL; nessuna proroga o rettifica presente nei materiali. Il tipo di acquisto «licenze» è dedotto dal CPV, non da un testo esplicito."
-   },
-   "controlli_falliti": []
-  },
-  {
-   "id_avviso": "9c51c735-6889-4a0f-ac43-28cc323a50ae",
-   "esito": "ok",
-   "prompt": "estrazione-gara 0.1",
-   "modello": "claude-sonnet-5-5",
-   "data": "2026-12-26",
-   "caratteri_ingresso": 88866,
-   "sha256_ingresso": "9e5a698d5ec5b688e8f7a11f3bd5c8b73226c3563d95f117e9800183a2587b83",
-   "costo_usd": 0.1966,
-   "estrazione": {
-    "oggetto_sintetico": "Indagine di mercato per la fornitura in SaaS della suite Sicr@Web EVO (hosting, manutenzione, assistenza, formazione) per il triennio 2027–2029, con successiva negoziata.",
-    "tipo_acquisto": [
-     "saas_cloud",
-     "manutenzione_assistenza",
-     "servizi_professionali"
-    ],
-    "stato_procedura": "in_corso",
-    "termine_offerte": {
-     "data": "2026-12-28T10:00",
-     "citazione": "Scadenza presentazione\n28/12/2026 10:00",
-     "fonte": "pagina"
-    },
-    "termine_chiarimenti": {
-     "data": "2026-12-22T10:00",
-     "regola": "data fissata sulla piattaforma",
-     "citazione": "Richiesta chiarimenti\n22/12/2026 10:00",
-     "fonte": "pagina"
-    },
-    "canale_chiarimenti": {
-     "canale": "piattaforma",
-     "indirizzo": null,
-     "citazione": "I chiarimenti sono richiesti tramite la piattaforma entro ora e data pubblicate sulla piattaforma",
-     "fonte": "avviso.indagine.mercato.signed.pdf"
-    },
-    "pubblicazione_risposte": {
-     "dove": "pagina_gara_piattaforma",
-     "url": null,
-     "citazione": "le risposte sono pubblicate due giorni dalla richiesta, accessibili a tutti senza dati identificativi del richiedente",
-     "fonte": "avviso.indagine.mercato.signed.pdf"
-    },
-    "quesiti_gia_pubblicati": {
-     "presenti": false,
-     "numero": null,
-     "fonte": null
-    },
-    "registrazione_necessaria": {
-     "valore": "non_indicato",
-     "citazione": null,
-     "fonte": null
-    },
-    "prodotti_indicati": [
-     {
-      "prodotto": "Sicr@Web EVO (suite gestionale, con moduli DemosEVO, SerfinEVO, TribEVO, IrideEVO, PersEVO, IcaroEVO, ecc.)",
-      "ruolo": "ambiente_esistente",
-      "o_equivalente": false,
-      "citazione": "L’Ente ha necessità di mantenere la suite software gestionale attualmente in uso Sicr@Web nella versione EVO e non ne richiede la sostituzione",
-      "fonte": "capitolato.tecnico.signed.pdf"
-     },
-     {
-      "prodotto": "App Municipium con modulo MAC (Municipium Alert Center)",
-      "ruolo": "ambiente_esistente",
-      "o_equivalente": false,
-      "citazione": "App Municipium con modulo MAC (Municipium Alert Center).",
-      "fonte": "capitolato.tecnico.signed.pdf"
-     }
-    ],
-    "software_libero_riuso": [],
-    "criterio_aggiudicazione": "minor_prezzo",
-    "durata_mesi": 36,
-    "problemi": [
-     "scadenza offerte diversa fra PVL (09:00 UTC, cioè 10:00 locale) e pagina: da verificare, qui usata l'ora della pagina",
-     "CPV diverso: PVL 72267000-4, avviso e determina 72267100-0",
-     "si tratta di un'indagine di mercato (manifestazioni di interesse), non di una gara con offerte economiche",
-     "importi: la pagina indica base € 157.173,90 e valore complessivo € 183.369,55; il quadro economico in determina ha totali diversi (223.710,85 vs 227.104,33)",
-     "costi della manodopera € 62.869,56 sulla pagina, ma l'avviso dice che saranno quantificati in seguito",
-     "l'avviso dice che le risposte ai chiarimenti sono pubblicate 'due giorni dalla richiesta': formulazione ambigua",
-     "termine chiarimenti (22/12/2026) già scaduto alla data odierna (26/12/2026)",
-     "URL di pubblicazione delle risposte non indicato; nessun quesito pubblicato visibile",
-     "requisito tecnico di esperienza su Sicr@Web presso tre Comuni con almeno 15.000 abitanti, nonostante l'avviso dica che la partecipazione non è riservata al produttore",
-     "necessità di registrazione per inviare quesiti non indicata, ma la pagina chiede accesso/registrazione per interagire",
-     "nessun riferimento ad art. 68/69 CAD, riuso o software libero",
-     "il capitolato cita il documento come 'capitolato tecnico' mentre la pagina elenca file con nomi diversi (det-00988 .p7m)"
-    ],
-    "note": "Termine offerte: la pagina riporta 28/12/2026 10:00, il PVL 28/12/2026T09:00 UTC (equivalente a 10:00 ora italiana). Nessuna proroga o rettifica presente. Il termine per l'istanza di manifestazione di interesse è rinviato nell'avviso a 'ora e data pubblicate sulla piattaforma'. Procedura negoziata successiva ex art. 50, c. 1, lett. e), con prezzo più basso (unico ribasso percentuale). Durata 36 mesi dal 1/1/2027 al 31/12/2029, più opzione fino a 6 mesi."
-   },
-   "controlli_falliti": []
-  },
-  {
-   "id_avviso": "936069a7-9b07-4993-ac4d-1f5ddda47a40",
-   "esito": "ok",
-   "prompt": "estrazione-gara 0.1",
-   "modello": "claude-sonnet-5-5",
-   "data": "2026-12-18",
-   "caratteri_ingresso": 783,
-   "sha256_ingresso": "a694704df22faf89644717b4d1269b6e2ed0bcf8167f3c5bd769b861573d1305",
-   "costo_usd": 0.0273768,
-   "estrazione": {
-    "oggetto_sintetico": "Concessione del servizio di conservazione e digitalizzazione on demand delle pratiche edilizie del Comune di San Giuliano Terme (Provincia di Pisa).",
-    "tipo_acquisto": [
-     "servizi_professionali"
-    ],
-    "stato_procedura": "in_corso",
-    "termine_offerte": {
-     "data": "2026-12-28T09:00",
-     "citazione": "\"termine_offerte\": \"2026-12-28T09:00:00Z\"",
-     "fonte": "PVL"
-    },
-    "termine_chiarimenti": {
-     "data": null,
-     "regola": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "canale_chiarimenti": {
-     "canale": "non_indicato",
-     "indirizzo": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "pubblicazione_risposte": {
-     "dove": "non_indicato",
-     "url": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "quesiti_gia_pubblicati": {
-     "presenti": false,
-     "numero": null,
-     "fonte": null
-    },
-    "registrazione_necessaria": {
-     "valore": "non_indicato",
-     "citazione": null,
-     "fonte": null
-    },
-    "prodotti_indicati": [],
-    "software_libero_riuso": [],
-    "criterio_aggiudicazione": "non_indicato",
-    "durata_mesi": null,
-    "problemi": [
-     "Testo della pagina della gara sulla piattaforma non fornito (vuoto).",
-     "Nessun documento di gara fornito: bando, disciplinare e capitolato mancanti.",
-     "Termine per i chiarimenti non indicato.",
-     "Canale per i chiarimenti non indicato.",
-     "Luogo di pubblicazione delle risposte non indicato.",
-     "Criterio di aggiudicazione non indicato.",
-     "Durata della concessione non indicata.",
-     "Prodotti richiesti o ambiente esistente non verificabili senza i documenti.",
-     "Riferimenti a software libero, riuso, art. 68/69 CAD non verificabili senza i documenti."
-    ],
-    "note": "Analisi basata solo sulla scheda PVL: la pagina della piattaforma e i documenti di gara non sono stati forniti. Dalla PVL: CIG BDEE9F2075, procedura aperta, importo 656068.0, CPV 72512000-7, pubblicazione 2026-11-24. Il tipo di acquisto è dedotto dall'oggetto (servizio di conservazione e digitalizzazione). Stato «in_corso» dedotto dal termine offerte (2026-12-28) successivo alla data odierna (2026-12-18). Link ai documenti nella PVL: https://start.toscana.it/tendering/tenders/033131-2026/view/detail/1"
-   },
-   "controlli_falliti": []
-  },
-  {
-   "id_avviso": "835a28f9-31eb-4703-aea9-9e700d73e15d",
-   "esito": "ok",
-   "prompt": "estrazione-gara 0.1",
-   "modello": "claude-sonnet-5-5",
-   "data": "2026-12-26",
-   "caratteri_ingresso": 10715,
-   "sha256_ingresso": "fc7bcd0dfd5cfd7849b27743e81c2a598bd7ce159fcfa9198e76c40a526a81a8",
-   "costo_usd": 0.054406600000000006,
-   "estrazione": {
-    "oggetto_sintetico": "Servizi SaaS Sicraweb EVO con assistenza, manutenzione e accesso diretto alle basi dati per il Comune di Capannori (Lotto 1)",
-    "tipo_acquisto": [
-     "saas_cloud",
-     "manutenzione_assistenza"
-    ],
-    "stato_procedura": "in_corso",
-    "termine_offerte": {
-     "data": "2026-12-28T11:00",
-     "citazione": "2026-12-28T11:00:00.000+00:00",
-     "fonte": "PVL"
-    },
-    "termine_chiarimenti": {
-     "data": null,
-     "regola": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "canale_chiarimenti": {
-     "canale": "non_indicato",
-     "indirizzo": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "pubblicazione_risposte": {
-     "dove": "non_indicato",
-     "url": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "quesiti_gia_pubblicati": {
-     "presenti": false,
-     "numero": null,
-     "fonte": null
-    },
-    "registrazione_necessaria": {
-     "valore": "non_indicato",
-     "citazione": null,
-     "fonte": null
-    },
-    "prodotti_indicati": [
-     {
-      "prodotto": "Sicraweb EVO",
-      "ruolo": "richiesto",
-      "o_equivalente": false,
-      "citazione": "Servizi SaaS Sicraweb EVO comprensivi di assistenza, manutenzione e accesso diretto alle basi dati",
-      "fonte": "PVL"
-     }
-    ],
-    "software_libero_riuso": [],
-    "criterio_aggiudicazione": "non_indicato",
-    "durata_mesi": null,
-    "problemi": [
-     "La pagina fornita è la homepage generica di Acquisti in rete, senza dati della gara.",
-     "Nessun documento di gara fornito (bando, disciplinare, capitolato).",
-     "Termine per i chiarimenti non indicato.",
-     "Canale per i chiarimenti non indicato.",
-     "Luogo di pubblicazione delle risposte non indicato.",
-     "Criterio di aggiudicazione non indicato.",
-     "Durata del contratto non indicata.",
-     "Procedura non indicata nella PVL (campo vuoto); tipologia: indagine di mercato sotto soglia.",
-     "Nessun riferimento a software libero, riuso o artt. 68-69 CAD nei materiali.",
-     "Il termine delle offerte in PVL è alle 11:00 con fuso +00:00; non è confermato da altri documenti.",
-     "La scadenza delle offerte (2026-12-28) è a due giorni dalla data odierna (2026-12-26)."
-    ],
-    "note": "Dati ricavati solo dalla scheda PVL (CIG BE3B334DD0, importo 168000.0, CPV 72267100-0, pubblicazione 2026-12-14). Il testo della pagina è la homepage del portale e non contiene informazioni sulla gara. Il prodotto Sicraweb EVO è indicato nell'oggetto; i materiali non dicono se sia ambiente esistente o richiesto, né se sia ammesso un equivalente. Stato «in_corso» dedotto dalla scadenza 2026-12-28, successiva alla data odierna."
-   },
-   "controlli_falliti": []
-  },
-  {
-   "id_avviso": "c0a7c7f1-5acc-433f-bfcd-16880473cb24",
-   "esito": "ok",
-   "prompt": "estrazione-gara 0.1",
-   "modello": "claude-sonnet-5-5",
-   "data": "2026-12-26",
-   "caratteri_ingresso": 10719,
-   "sha256_ingresso": "bcd065460f08da7ca024bcbbd5a859dbf75e5d5696c1834a5fe3197aac51797e",
-   "costo_usd": 0.054262599999999994,
-   "estrazione": {
-    "oggetto_sintetico": "Servizi SaaS Sicraweb EVO con assistenza, manutenzione e accesso diretto alle basi dati per il Comune di Capannori (Lotto 1).",
-    "tipo_acquisto": [
-     "saas_cloud",
-     "manutenzione_assistenza"
-    ],
-    "stato_procedura": "in_corso",
-    "termine_offerte": {
-     "data": "2026-12-28T11:00",
-     "citazione": "2026-12-28T11:00:00.000+00:00",
-     "fonte": "PVL"
-    },
-    "termine_chiarimenti": {
-     "data": null,
-     "regola": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "canale_chiarimenti": {
-     "canale": "non_indicato",
-     "indirizzo": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "pubblicazione_risposte": {
-     "dove": "non_indicato",
-     "url": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "quesiti_gia_pubblicati": {
-     "presenti": false,
-     "numero": null,
-     "fonte": null
-    },
-    "registrazione_necessaria": {
-     "valore": "non_indicato",
-     "citazione": null,
-     "fonte": null
-    },
-    "prodotti_indicati": [
-     {
-      "prodotto": "Sicraweb EVO",
-      "ruolo": "richiesto",
-      "o_equivalente": false,
-      "citazione": "NEW Servizi SaaS Sicraweb EVO comprensivi di assistenza, manutenzione e accesso diretto alle basi dati",
-      "fonte": "PVL"
-     }
-    ],
-    "software_libero_riuso": [],
-    "criterio_aggiudicazione": "non_indicato",
-    "durata_mesi": null,
-    "problemi": [
-     "La pagina fornita è la homepage generica di Acquisti in rete, non la pagina della gara (richiesto login/reindirizzamento).",
-     "Nessun documento di gara fornito (bando, disciplinare, capitolato).",
-     "Termine per i chiarimenti non indicato.",
-     "Canale per i chiarimenti non indicato.",
-     "Luogo di pubblicazione delle risposte non indicato.",
-     "Criterio di aggiudicazione non indicato.",
-     "Durata del contratto non indicata.",
-     "Procedura non indicata nella PVL (campo vuoto); tipologia: indagine di mercato sotto soglia.",
-     "Scadenza offerte (28/12/2026) molto vicina: due giorni dalla data odierna.",
-     "Nessun riferimento a software libero, riuso o art. 68-69 CAD nei materiali."
-    ],
-    "note": "Dati ricavati solo dalla scheda PVL (CIG BE3FFFFCEF, importo 168000.0, CPV 72267100-0, tipologia INDAGINI_DI_MERCATO_SOTTO_SOGLIA, pubblicata il 2026-12-14). Link documenti: https://www.acquistinretepa.it/bandi/negoziata/adi/6c1245b97d3a4263. Stato «in_corso» dedotto dalla scadenza offerte non ancora trascorsa rispetto alla data odierna (2026-12-26). La PVL riporta l'orario con offset +00:00."
-   },
-   "controlli_falliti": []
-  },
-  {
-   "id_avviso": "6da25288-6682-4edb-97fd-b906c430688d",
-   "esito": "ok",
-   "prompt": "estrazione-gara 0.1",
-   "modello": "claude-sonnet-5-5",
-   "data": "2026-12-26",
-   "caratteri_ingresso": 10715,
-   "sha256_ingresso": "6002c5450596aad950ee762f3fa34f1f73f74626b68736905018eacdbf720cb1",
-   "costo_usd": 0.046834799999999996,
-   "estrazione": {
-    "oggetto_sintetico": "Servizi SaaS Sicraweb EVO con assistenza, manutenzione e accesso alle basi dati per il Comune di Capannori (Lotto 1).",
-    "tipo_acquisto": [
-     "saas_cloud",
-     "manutenzione_assistenza"
-    ],
-    "stato_procedura": "in_corso",
-    "termine_offerte": {
-     "data": "2026-12-28T11:00",
-     "citazione": "\"termine_offerte\": \"2026-12-28T11:00:00.000+00:00\"",
-     "fonte": "PVL"
-    },
-    "termine_chiarimenti": {
-     "data": null,
-     "regola": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "canale_chiarimenti": {
-     "canale": "non_indicato",
-     "indirizzo": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "pubblicazione_risposte": {
-     "dove": "non_indicato",
-     "url": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "quesiti_gia_pubblicati": {
-     "presenti": false,
-     "numero": null,
-     "fonte": null
-    },
-    "registrazione_necessaria": {
-     "valore": "non_indicato",
-     "citazione": null,
-     "fonte": null
-    },
-    "prodotti_indicati": [
-     {
-      "prodotto": "Sicraweb EVO",
-      "ruolo": "richiesto",
-      "o_equivalente": false,
-      "citazione": "Servizi SaaS Sicraweb EVO comprensivi di assistenza, manutenzione e accesso diretto alle basi dati",
-      "fonte": "PVL"
-     }
-    ],
-    "software_libero_riuso": [],
-    "criterio_aggiudicazione": "non_indicato",
-    "durata_mesi": null,
-    "problemi": [
-     "La pagina web fornita è la homepage generica di Acquisti in rete, senza dati della gara.",
-     "Nessun documento di gara fornito (bando, disciplinare, capitolato).",
-     "Termine per i chiarimenti non indicato.",
-     "Canale per i chiarimenti non indicato.",
-     "Luogo di pubblicazione delle risposte non indicato.",
-     "Criterio di aggiudicazione e durata non indicati.",
-     "Procedura non indicata nella PVL (campo vuoto).",
-     "Nessun riferimento a software libero, riuso o artt. 68-69 CAD nei materiali.",
-     "Scadenza delle offerte (28/12/2026) molto vicina rispetto alla data odierna (26/12/2026)."
-    ],
-    "note": "Dati ricavati solo dalla scheda PVL. Tipologia PVL: indagini di mercato sotto soglia; importo 168000.0; CIG BE4051C52A; CPV 72267100-0. Link ai documenti: https://www.acquistinretepa.it/bandi/negoziata/adi/d3b1d496744601a0. Orario scadenza offerte come riportato in PVL (offset +00:00), non verificato su altri documenti."
-   },
-   "controlli_falliti": []
-  },
-  {
-   "id_avviso": "1e954166-35c1-4463-a974-ad7ed1e5d134",
-   "esito": "errore: claude -p non ha prodotto un'estrazione valida: ",
-   "sha256_ingresso": "c81a912ea51aa75bee0f598920f7b3940a6ba6c0005d90c5f95347675c0af5aa"
-  },
-  {
-   "id_avviso": "59e8cf09-2748-41b3-a0f8-3d4492b9b727",
-   "esito": "ok",
-   "prompt": "estrazione-gara 0.1",
-   "modello": "claude-sonnet-5-5",
-   "data": "2026-12-18",
-   "caratteri_ingresso": 863,
-   "sha256_ingresso": "4f96d8a4524e484097f872a20c515050750c73c00ab36602cafc4ec3404fb4b4",
-   "costo_usd": 0.0269808,
-   "estrazione": {
-    "oggetto_sintetico": "Servizi di supporto gestionale ed operativo per procedimenti amministrativi e gestionali del Comune di Positano (CPV servizi informatici).",
-    "tipo_acquisto": [
-     "servizi_professionali"
-    ],
-    "stato_procedura": "in_corso",
-    "termine_offerte": {
-     "data": "2026-12-28T12:00",
-     "citazione": "\"termine_offerte\": \"2026-12-28T12:00:00+01:00\"",
-     "fonte": "PVL"
-    },
-    "termine_chiarimenti": {
-     "data": null,
-     "regola": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "canale_chiarimenti": {
-     "canale": "non_indicato",
-     "indirizzo": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "pubblicazione_risposte": {
-     "dove": "non_indicato",
-     "url": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "quesiti_gia_pubblicati": {
-     "presenti": false,
-     "numero": null,
-     "fonte": null
-    },
-    "registrazione_necessaria": {
-     "valore": "non_indicato",
-     "citazione": null,
-     "fonte": null
-    },
-    "prodotti_indicati": [],
-    "software_libero_riuso": [],
-    "criterio_aggiudicazione": "non_indicato",
-    "durata_mesi": null,
-    "problemi": [
-     "Documenti di gara (bando, disciplinare, capitolato) non forniti",
-     "La pagina della piattaforma (Net4market) mostra solo un avviso su JavaScript: nessun contenuto leggibile",
-     "Termine chiarimenti non indicato",
-     "Canale per i chiarimenti non indicato",
-     "Luogo di pubblicazione delle risposte non indicato",
-     "Criterio di aggiudicazione non indicato",
-     "Durata del contratto non indicata",
-     "Non è chiaro se serva registrarsi alla piattaforma",
-     "Prodotti, marchi e riferimenti a software libero/riuso non verificabili senza i documenti"
-    ],
-    "note": "Dati ricavati solo dalla scheda PVL: CIG BE0A363A6C, procedura aperta, importo 129730.0, pubblicazione 2026-12-17, CPV 72000000-5. Stato «in_corso» dedotto dal termine offerte (2026-12-28) successivo alla data odierna (2026-12-18); nessuna proroga o rettifica presente nei materiali. Link ai documenti: https://app.albofornitori.it/alboeproc/albo_comunepositano"
-   },
-   "controlli_falliti": []
-  },
-  {
-   "id_avviso": "25d2103c-72fb-438d-a5f3-58217a4815bc",
-   "esito": "ok",
-   "prompt": "estrazione-gara 0.1",
-   "modello": "claude-sonnet-5-5",
-   "data": "2026-12-27",
-   "caratteri_ingresso": 10733,
-   "sha256_ingresso": "2834cbe29883429633655efc57ae48891085b9d9226cff8bcd449a528b459ddd",
-   "costo_usd": 0.065798,
-   "estrazione": {
-    "oggetto_sintetico": "Fornitura di licenze software Veeam Data Cloud for M365 Advanced (cod. VDC-M365-ADV-2Y) per le strutture dell'ASL TO4, per 24 mesi.",
-    "tipo_acquisto": [
-     "licenze",
-     "saas_cloud"
-    ],
-    "stato_procedura": "in_corso",
-    "termine_offerte": {
-     "data": "2026-12-28T12:00",
-     "citazione": "\"termine_offerte\": \"2026-12-28T12:00:00.000+00:00\"",
-     "fonte": "PVL"
-    },
-    "termine_chiarimenti": {
-     "data": null,
-     "regola": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "canale_chiarimenti": {
-     "canale": "non_indicato",
-     "indirizzo": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "pubblicazione_risposte": {
-     "dove": "non_indicato",
-     "url": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "quesiti_gia_pubblicati": {
-     "presenti": false,
-     "numero": null,
-     "fonte": null
-    },
-    "registrazione_necessaria": {
-     "valore": "non_indicato",
-     "citazione": null,
-     "fonte": null
-    },
-    "prodotti_indicati": [
-     {
-      "prodotto": "Veeam Data Cloud for M365 Advanced (cod. VDC-M365-ADV-2Y)",
-      "ruolo": "richiesto",
-      "o_equivalente": false,
-      "citazione": "LICENZE SOFTWARE \"VEEAM DATA CLOUD FOR M365 ADVANCED\" (COD. VDC-M365-ADV-2Y) DESTINATE ALLE STRUTTURE DELL'ASL TO4 PER UN PERIODO DI 24 MESI",
-      "fonte": "PVL",
-      "citazione_non_trovata": true
-     }
-    ],
-    "software_libero_riuso": [],
-    "criterio_aggiudicazione": "non_indicato",
-    "durata_mesi": 24,
-    "problemi": [
-     "La pagina della gara non è stata acquisita: il testo ottenuto è la homepage di Acquisti in rete (pagina di login), senza contenuti della gara.",
-     "Nessun documento di gara (bando, disciplinare, capitolato) fornito.",
-     "Termine per i chiarimenti non indicato.",
-     "Canale e luogo di pubblicazione delle risposte non indicati.",
-     "Criterio di aggiudicazione non indicato.",
-     "Procedura non indicata nella PVL (campo vuoto); tipologia: indagine di mercato sotto soglia.",
-     "Non è indicato se sia ammesso un prodotto equivalente.",
-     "Non è indicato se serva registrazione alla piattaforma per inviare quesiti.",
-     "Termine offerte molto ravvicinato (2026-12-28) rispetto alla data odierna (2026-12-27)."
-    ],
-    "note": "Dati ricavati solo dalla scheda PVL (CIG BE65868652, importo 200000.0, CPV 48517000-5, pubblicazione 2026-12-22, lotto 1). Link ai documenti: https://www.acquistinretepa.it/bandi/negoziata/adi/6feae7f6d97f7caa. L'orario del termine offerte è riportato nella PVL con offset +00:00."
-   },
-   "controlli_falliti": [
-    "citazione_non_trovata:prodotti_indicati[0]"
-   ]
-  },
-  {
-   "id_avviso": "e63c669d-6692-4f09-b536-00b8c75197f2",
-   "esito": "ok",
-   "prompt": "estrazione-gara 0.1",
-   "modello": "claude-sonnet-5-5",
-   "data": "2026-12-26",
-   "caratteri_ingresso": 2383,
-   "sha256_ingresso": "424a8051fedf6a1319edd8bba95c641ccc357c03bf6cf3bfa08687f495df9073",
-   "costo_usd": 0.0299168,
-   "estrazione": {
-    "oggetto_sintetico": "Servizio di connettività con sistema di interconnessione dedicato per le sedi dell'A.S.P. Firenze Montedomini.",
-    "tipo_acquisto": [
-     "infrastruttura_rete"
-    ],
-    "stato_procedura": "in_corso",
-    "termine_offerte": {
-     "data": "2026-12-28T17:00",
-     "citazione": "\"termine_offerte\": \"2026-12-28T17:00:00Z\"",
-     "fonte": "PVL"
-    },
-    "termine_chiarimenti": {
-     "data": null,
-     "regola": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "canale_chiarimenti": {
-     "canale": "non_indicato",
-     "indirizzo": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "pubblicazione_risposte": {
-     "dove": "non_indicato",
-     "url": null,
-     "citazione": null,
-     "fonte": null
-    },
-    "quesiti_gia_pubblicati": {
-     "presenti": false,
-     "numero": null,
-     "fonte": null
-    },
-    "registrazione_necessaria": {
-     "valore": "non_indicato",
-     "citazione": null,
-     "fonte": null
-    },
-    "prodotti_indicati": [],
-    "software_libero_riuso": [],
-    "criterio_aggiudicazione": "non_indicato",
-    "durata_mesi": null,
-    "problemi": [
-     "La pagina della gara sulla piattaforma restituisce «Pagina non trovata»: il link del PVL non funziona.",
-     "Nessun documento di gara fornito (bando, disciplinare, capitolato).",
-     "Termine per i chiarimenti non indicato.",
-     "Canale per i chiarimenti non indicato.",
-     "Luogo di pubblicazione delle risposte non indicato.",
-     "Criterio di aggiudicazione non indicato.",
-     "Durata del contratto non indicata.",
-     "Il PVL indica l'ora con suffisso Z (UTC): l'ora locale potrebbe differire, da verificare nel disciplinare.",
-     "Procedura indicata nel PVL come «Altra procedura a più fasi»: non è chiaro se la scadenza riguardi la sola prima fase."
-    ],
-    "note": "Dati ricavati solo dalla scheda PVL (CIG BDF65F788D, importo 165600.0, CPV 72410000-7, pubblicazione 2026-11-25). Scadenza offerte non confermata da altri documenti. Alla data odierna (2026-12-26) mancano due giorni alla scadenza indicata."
-   },
-   "controlli_falliti": []
-  },
-  {
    "id_avviso": "e4c73f8c-88e9-4f87-a4da-797dc80493d8",
    "esito": "ok",
    "prompt": "estrazione-gara 0.1",
    "modello": "claude-sonnet-5-5",
-   "data": "2026-12-18",
-   "caratteri_ingresso": 890,
-   "sha256_ingresso": "c7ef12c73dc912533ba37e45aef13306609a42121f604f4b014820b91d8d49d5",
-   "costo_usd": 0.0290848,
+   "data": "2026-12-29",
+   "caratteri_ingresso": 1808,
+   "sha256_ingresso": "8fe62931b4820fa1bdfd25ff8e10815a2b723e2f1dc3d7a389bd611bdb7b0ae2",
+   "costo_usd": 0.048322,
    "estrazione": {
-    "oggetto_sintetico": "Manutenzione delle licenze Master Data Management 360 e nuove subscription per CDP SpA.",
+    "oggetto_sintetico": "Manutenzione delle licenze Master Data Management 360 e nuove subscriptions per CDP SpA (procedura aperta, art. 71 D.Lgs 36/2023).",
     "tipo_acquisto": [
      "licenze",
      "manutenzione_assistenza"
     ],
-    "stato_procedura": "in_corso",
+    "stato_procedura": "non_indicato",
     "termine_offerte": {
      "data": "2026-12-29",
      "citazione": "\"termine_offerte\": \"2026-12-29+01:00\"",
@@ -1050,10 +51,10 @@
     },
     "prodotti_indicati": [
      {
-      "prodotto": "Master Data Management 360",
-      "ruolo": "ambiente_esistente",
+      "prodotto": "Master Data Management 360 (licenze e subscriptions)",
+      "ruolo": "richiesto",
       "o_equivalente": false,
-      "citazione": "PROCEDURA APERTA AI SENSI DELL’ART. 71 DEL D.LGS N. 36/2023 PER L’AFFIDAMENTO DELLA FORNITURA DELLA MANUTENZIONE DELLE LICENZE MASTER DATA MANAGEMENT 360 E NUOVE SUBSCRIPTIONS PER CDP SPA",
+      "citazione": "PER L’AFFIDAMENTO DELLA FORNITURA DELLA MANUTENZIONE DELLE LICENZE MASTER DATA MANAGEMENT 360 E NUOVE SUBSCRIPTIONS PER CDP SPA",
       "fonte": "PVL"
      }
     ],
@@ -1061,18 +62,18 @@
     "criterio_aggiudicazione": "non_indicato",
     "durata_mesi": null,
     "problemi": [
-     "Testo della pagina web della gara vuoto: nessun contenuto fornito oltre al link al portale.",
-     "Documenti di gara (bando, disciplinare, capitolato) non forniti.",
+     "Documenti di gara non forniti: solo la scheda PVL e la home del portale.",
+     "La pagina del portale è la home generica e non riguarda la gara specifica.",
      "Termine per i chiarimenti non indicato.",
      "Canale per i chiarimenti non indicato.",
      "Luogo di pubblicazione delle risposte non indicato.",
-     "Ora di scadenza delle offerte non indicata.",
-     "Criterio di aggiudicazione non indicato.",
-     "Durata del contratto non indicata.",
-     "Nessun riferimento a software libero, riuso o CAD nei materiali.",
-     "Non è chiaro se il prodotto sia indicato con la formula «o equivalente»."
+     "Nessun quesito già pubblicato visibile.",
+     "Criterio di aggiudicazione e durata non indicati.",
+     "Ora di scadenza delle offerte non indicata nella PVL.",
+     "Il produttore del prodotto «Master Data Management 360» non è indicato nei materiali; non si sa se sia ammesso «o equivalente».",
+     "Stato della procedura non indicato; la scadenza delle offerte coincide con la data odierna (2026-12-29)."
     ],
-    "note": "Importo a base di gara nella PVL: 268000.0 euro. CIG BDFE321274. CPV 48000000-8. Data di pubblicazione 2026-11-30. La PVL indica «Altra procedura a fase unica». Il link ai documenti rimanda alla home di portaleacquisti.cdp.it. Lo stato «in_corso» deriva dalla scadenza del 2026-12-29, successiva alla data odierna (2026-12-18), e non da una dichiarazione esplicita."
+    "note": "Importo a base di gara in PVL: 268000.0 euro. CIG BDFE321274. Pubblicazione 2026-11-30. Il link ai documenti di gara in PVL rimanda alla home di https://portaleacquisti.cdp.it/. La scadenza è presa dalla sola PVL, senza ora né rettifiche."
    },
    "controlli_falliti": []
   },
@@ -3854,73 +2855,87 @@
    "esito": "ok",
    "prompt": "estrazione-gara 0.1",
    "modello": "claude-sonnet-5-5",
-   "data": "2026-12-26",
-   "caratteri_ingresso": 3794,
-   "sha256_ingresso": "22290129064871734e757b6079ad0094839dea4fa39855551570600947ca7343",
-   "costo_usd": 0.0336788,
+   "data": "2026-12-29",
+   "caratteri_ingresso": 152728,
+   "sha256_ingresso": "97183ce9d4e2ab66d71cf755d0c9ef2b37b1d33b4b9128baf006e2b8d9600566",
+   "costo_usd": 0.289012,
    "estrazione": {
-    "oggetto_sintetico": "Rinnovo delle sottoscrizioni del software Adlib (GE2628) per InfoCamere SCpA; importo indicato 332.000 euro.",
+    "oggetto_sintetico": "Rinnovo di 36 mesi di una sottoscrizione software Adlib Transform Enterprise (1 unità, Elite Support), in continuità con quella in uso, per InfoCamere.",
     "tipo_acquisto": [
      "licenze"
     ],
     "stato_procedura": "in_corso",
     "termine_offerte": {
-     "data": "2027-01-18",
-     "citazione": "\"termine_offerte\": \"2027-01-18+01:00\"",
-     "fonte": "PVL"
+     "data": "2027-01-18T15:00",
+     "citazione": "L’offerta deve pervenire entro e non oltre le ore 15:00 del giorno 18/01/2027 a pena di irricevibilità.",
+     "fonte": "GE2628 - 1 - Disciplinare MP-signed.pdf"
     },
     "termine_chiarimenti": {
-     "data": null,
-     "regola": null,
-     "citazione": null,
-     "fonte": null
+     "data": "2027-01-08",
+     "regola": "quesiti da inoltrare almeno dieci giorni prima della scadenza del termine per la presentazione delle offerte",
+     "citazione": "Data termine richiesta chiarimenti : 08/01/2027",
+     "fonte": "pagina"
     },
     "canale_chiarimenti": {
-     "canale": "non_indicato",
+     "canale": "piattaforma",
      "indirizzo": null,
-     "citazione": null,
-     "fonte": null
+     "citazione": "attraverso la sezione della PAD riservata alle richieste di chiarimenti (Sezione “Comunicazioni” della procedura), previa registrazione alla PAD stessa.",
+     "fonte": "GE2628 - 1 - Disciplinare MP-signed.pdf"
     },
     "pubblicazione_risposte": {
-     "dove": "non_indicato",
+     "dove": "sezione_comunicazioni",
      "url": null,
-     "citazione": null,
-     "fonte": null
+     "citazione": "mediante pubblicazione delle richieste in forma anonima e delle relative risposte sulla PAD (Sezione “Comunicazioni” della stazione appaltante).",
+     "fonte": "GE2628 - 1 - Disciplinare MP-signed.pdf"
     },
     "quesiti_gia_pubblicati": {
      "presenti": false,
      "numero": null,
-     "fonte": null
+     "fonte": "pagina"
     },
     "registrazione_necessaria": {
-     "valore": "non_indicato",
-     "citazione": null,
-     "fonte": null
+     "valore": "si",
+     "citazione": "previa registrazione alla PAD stessa.",
+     "fonte": "GE2628 - 1 - Disciplinare MP-signed.pdf"
     },
     "prodotti_indicati": [
      {
-      "prodotto": "Adlib (sottoscrizioni)",
+      "prodotto": "Adlib Transform Enterprise (ADL-TRAXX-ENT), sottoscrizioni Adlib",
       "ruolo": "richiesto",
       "o_equivalente": false,
-      "citazione": "GE2628 - Rinnovo sottoscrizioni Adlib",
-      "fonte": "PVL"
+      "citazione": "ADL-TRAXX-ENT                Adlib Transform Enterprise                  1          36      Elite Support",
+      "fonte": "GE2628 - 2 - Capitolato tecnico.pdf"
+     },
+     {
+      "prodotto": "Adlib (sottoscrizioni in uso, in continuità)",
+      "ruolo": "ambiente_esistente",
+      "o_equivalente": false,
+      "citazione": "la fornitura di sottoscrizioni software Adlib, in continuità con quelle attualmente utilizzate.",
+      "fonte": "GE2628 - 2 - Capitolato tecnico.pdf"
+     },
+     {
+      "prodotto": "Qualifica di Partner del vendor Adlib (o il vendor stesso)",
+      "ruolo": "richiesto",
+      "o_equivalente": false,
+      "citazione": "è richiesto il possesso della qualifica di Partner del vendor Adlib autorizzato alla rivendita dei beni/servizi oggetto di affidamento, ovvero essere il vendor stesso.",
+      "fonte": "GE2628 - 1 - Disciplinare MP-signed.pdf"
      }
     ],
     "software_libero_riuso": [],
-    "criterio_aggiudicazione": "non_indicato",
-    "durata_mesi": null,
+    "criterio_aggiudicazione": "minor_prezzo",
+    "durata_mesi": 36,
     "problemi": [
-     "Documenti di gara (bando, disciplinare, capitolato) non forniti: solo scheda PVL e pagina generica.",
-     "La pagina della piattaforma contiene solo menu e navigazione, senza dati della procedura.",
-     "Termine per i chiarimenti non indicato.",
-     "Canale per i chiarimenti non indicato.",
-     "Luogo di pubblicazione delle risposte non indicato.",
-     "Criterio di aggiudicazione non indicato.",
-     "Durata del contratto non indicata.",
-     "Non è indicata la necessità di registrarsi per inviare quesiti; la pagina mostra solo «Accedi - Registrati» nel menu.",
-     "Ora di scadenza delle offerte non indicata nella PVL."
+     "Nessuna menzione di art. 68/69 CAD, riuso, software libero o valutazione comparativa nei materiali.",
+     "Nessun «o equivalente» per Adlib; richiesta qualifica di Partner/vendor Adlib.",
+     "Criterio descritto in modo diverso: disciplinare e schema di contratto parlano di «offerta economicamente più vantaggiosa individuata sulla base del minor prezzo»; pagina e bando indicano prezzo più basso/prezzo 100.",
+     "Il disciplinare riporta la scadenza offerte in 18/01/2027 ore 15:00; la PVL indica solo la data 2027-01-18.",
+     "Il disciplinare (testo fornito) è troncato dopo il paragrafo 13: il testo fornito non include i paragrafi 14-27.",
+     "Il paragrafo 2.2 fissa il termine quesiti a dieci giorni prima della scadenza (08/01/2027); le risposte entro sei giorni prima (12/01/2027): coerente con la pagina.",
+     "Nessuna comunicazione o quesito pubblicato al momento; l'invio dei quesiti richiede registrazione alla piattaforma.",
+     "Il capitolato rinvia a paragrafi 5.2.3 e al paragrafo 8 della sicurezza che non esistono nel documento.",
+     "Pagina della gara: URL dei documenti non accessibili senza registrazione non verificato."
     ],
-    "note": "Il link ai documenti di gara indicato nella PVL è https://eprocurement.infocamere.it/PortaleAppalti/it/procedure/codice/GE2628, ma il suo contenuto non è stato fornito. Procedura aperta, pubblicata il 2026-12-02, CPV 48300000-1. Lo stato «in_corso» è dedotto dalla data di scadenza (2027-01-18) successiva alla data odierna (2026-12-26). Nessuna proroga o rettifica nei materiali."
+    "note": "Importo a base di gara 332.000,00 € IVA esclusa, lotto unico, CIG BE087B855A. Durata 36 mesi dal 31/03/2027. Nessuna proroga o rettifica rilevata; stato «In corso» sulla pagina (aggiornata al 02/12/2026). Termine risposte ai chiarimenti: 12/01/2027 (pagina). Apertura pubblica delle offerte 20/01/2027 ore 10:00 (bando GUUE)."
    },
    "controlli_falliti": []
   },
@@ -4656,12 +3671,12 @@
    "esito": "ok",
    "prompt": "estrazione-gara 0.1",
    "modello": "claude-sonnet-5-5",
-   "data": "2026-12-18",
-   "caratteri_ingresso": 1284,
-   "sha256_ingresso": "d4ee512efd17aba1538e8945c5f379fe34d00c7ea3082ca79ef949a7a526221c",
-   "costo_usd": 0.0281068,
+   "data": "2026-12-29",
+   "caratteri_ingresso": 160265,
+   "sha256_ingresso": "a6decf74aa7b58a1366e0c7ca033c87f4aa402d404deba1744b5c6b013b41e19",
+   "costo_usd": 0.28434600000000004,
    "estrazione": {
-    "oggetto_sintetico": "Sistema ERP con licenze, implementazione, migrazione dati, formazione, assistenza e manutenzione pluriennale per Insiel S.p.A. (procedura ristretta).",
+    "oggetto_sintetico": "Sistema ERP con licenze, implementazione, migrazione dati, formazione, assistenza post-avviamento e manutenzione pluriennale per Insiel S.p.A. (procedura ristretta).",
     "tipo_acquisto": [
      "licenze",
      "servizi_professionali",
@@ -4670,7 +3685,7 @@
     "stato_procedura": "in_corso",
     "termine_offerte": {
      "data": "2027-01-20T11:00",
-     "citazione": "\"termine_offerte\": \"2027-01-20T11:00:00.000+00:00\"",
+     "citazione": "termine_offerte\": \"2027-01-20T11:00:00.000+00:00",
      "fonte": "PVL"
     },
     "termine_chiarimenti": {
@@ -4706,17 +3721,18 @@
     "criterio_aggiudicazione": "non_indicato",
     "durata_mesi": null,
     "problemi": [
-     "Pagina della gara non utile: contiene solo testo di avviso del sito (browser, JavaScript), senza dati della procedura.",
-     "Documenti di gara (bando, disciplinare, capitolato) non forniti: solo il link nella scheda PVL.",
+     "Bando, disciplinare, capitolato e lettera d'invito non presenti nei materiali: i documenti scaricati sono solo allegati generici (Codice etico, Modello 231, modulo D.Lgs. 231/2001, politiche aziendali).",
      "Termine per i chiarimenti non indicato.",
      "Canale per i chiarimenti non indicato.",
      "Luogo di pubblicazione delle risposte non indicato.",
      "Criterio di aggiudicazione non indicato.",
      "Durata del contratto non indicata (si parla solo di «manutenzione pluriennale»).",
-     "Procedura ristretta: la scadenza del 2027-01-20 nella PVL potrebbe riferirsi alle domande di partecipazione, non alle offerte; non verificabile.",
-     "Non è indicato se serva registrazione alla piattaforma."
+     "Nessun prodotto o marchio specifico indicato.",
+     "Procedura ristretta: il termine del 2027-01-20T11:00 compare solo nella scheda PVL e non è confermato da altri documenti; non è chiaro se sia il termine per le domande di partecipazione o per le offerte.",
+     "La pagina della piattaforma mostra solo ID, CIG, oggetto e tipo di procedura, senza date né documenti.",
+     "Il collegamento ai documenti di gara (trasparenza.insiel.it) non risulta tra i materiali analizzati."
     ],
-    "note": "Procedura ristretta (art. 72 D.Lgs. 36/2023), CIG BDCE320B90, importo 2.070.000 euro, pubblicata il 2026-11-18. Documenti di gara indicati al link https://trasparenza.insiel.it/procedure?p=7948, non forniti. Il termine del 2027-01-20T11:00 viene dalla PVL come «termine_offerte»."
+    "note": "Il materiale è quasi tutto estraneo alla gara: dei documenti forniti nessuno è un atto di gara. Importo a base indicato in PVL: 2.070.000 euro; CUP B91C26000210002; CPV 72263000-6. Pubblicazione 2026-11-18. Pagina aggiornata al 29/12/2026. Nessuna proroga o rettifica trovata."
    },
    "controlli_falliti": []
   },
@@ -7807,10 +6823,10 @@
    "esito": "ok",
    "prompt": "estrazione-gara 0.1",
    "modello": "claude-sonnet-5-5",
-   "data": "2026-12-25",
-   "caratteri_ingresso": 997,
-   "sha256_ingresso": "7384d57642c73151898007cc3fcb370df5b3057ce4f3a75faf7abe51443b214f",
-   "costo_usd": 0.027194799999999998,
+   "data": "2026-12-29",
+   "caratteri_ingresso": 1915,
+   "sha256_ingresso": "795aa38ec66e4f86ff637608046aa4bbc96514d0398c398b20cc5a378b4e4c07",
+   "costo_usd": 0.047508,
    "estrazione": {
     "oggetto_sintetico": "Fornitura di una piattaforma SaaS per gestire preonboarding e onboarding dei dipendenti del Gruppo CDP, con servizi professionali di integrazione con i sistemi del Gruppo.",
     "tipo_acquisto": [
@@ -7856,18 +6872,17 @@
     "criterio_aggiudicazione": "non_indicato",
     "durata_mesi": null,
     "problemi": [
-     "Testo della pagina della gara non fornito (vuoto).",
-     "Documenti di gara (bando, disciplinare, capitolato) non forniti.",
+     "Documenti di gara (bando, disciplinare, capitolato) non forniti: solo la scheda PVL e la home del portale.",
+     "La pagina del portale è la home generica e non contiene la scheda della gara.",
      "Termine per i chiarimenti non indicato.",
      "Canale per i chiarimenti non indicato.",
      "Luogo di pubblicazione delle risposte non indicato.",
      "Criterio di aggiudicazione non indicato.",
      "Durata del contratto non indicata.",
-     "Ora di scadenza delle offerte non indicata nella PVL.",
-     "Non è possibile verificare se serva registrazione alla piattaforma.",
-     "Prodotti o marchi richiesti e ambiente esistente non verificabili senza i documenti."
+     "Non è chiaro se serva registrazione al portale per accedere ai documenti o inviare quesiti.",
+     "Orario di scadenza delle offerte non indicato nella PVL."
     ],
-    "note": "Dati ricavati solo dalla scheda PVL: CIG BE6F65F1A5, procedura aperta ex art. 71 D.Lgs. 36/2023, importo 663600.0, CPV 72210000-0, pubblicazione 2026-12-24. Link documenti: https://portaleacquisti.cdp.it. Nessuna proroga o rettifica nei materiali."
+    "note": "Dati dalla sola scheda PVL: CIG BE6F65F1A5, procedura aperta ex art. 71 D.Lgs. 36/2023, importo 663600.0, CPV 72210000-0, pubblicazione 2026-12-24. Link ai documenti: https://portaleacquisti.cdp.it. La scadenza delle offerte (2027-02-03) è certa solo per la data; nessuna proroga o rettifica nei materiali. Stato «in_corso» dedotto dalla data odierna (2026-12-29) rispetto alla scadenza."
    },
    "controlli_falliti": []
   },
@@ -7881,12 +6896,12 @@
    "esito": "ok",
    "prompt": "estrazione-gara 0.1",
    "modello": "claude-sonnet-5-5",
-   "data": "2026-12-25",
+   "data": "2026-12-29",
    "caratteri_ingresso": 160211,
-   "sha256_ingresso": "310085ab05bc983d7151b4ee4429f0fbf1acc6bf567692780242d33d071843e2",
-   "costo_usd": 0.3091288,
+   "sha256_ingresso": "1a0567af79389b514875c7cee9594b1f1c2924514e5f93aaa711d378dae6c6e6",
+   "costo_usd": 0.29686460000000003,
    "estrazione": {
-    "oggetto_sintetico": "Fornitura in SaaS e servizi collegati di una piattaforma integrata per gestire entrate tributarie ed extratributarie, riscossione ordinaria e coattiva e autorizzazioni, per Ancona Entrate Srl.",
+    "oggetto_sintetico": "Fornitura in modalità SaaS e servizi collegati di una piattaforma integrata per gestire entrate tributarie ed extratributarie, riscossione ordinaria e coattiva e autorizzazioni per Ancona Entrate Srl.",
     "tipo_acquisto": [
      "saas_cloud",
      "servizi_professionali",
@@ -7895,12 +6910,12 @@
     "stato_procedura": "in_corso",
     "termine_offerte": {
      "data": "2027-02-05T12:00",
-     "citazione": "Scadenza presentazione",
+     "citazione": "Scadenza presentazione\n05/02/2027 12:00",
      "fonte": "pagina"
     },
     "termine_chiarimenti": {
      "data": "2027-01-26T12:00",
-     "regola": "quesiti da inoltrare almeno 10 giorni prima della scadenza del termine per la presentazione delle offerte (la pagina indica 26/01/2027 12:00)",
+     "regola": "quesiti da inoltrare almeno 10 giorni prima della scadenza del termine fissato per la presentazione delle offerte",
      "citazione": "quesiti scritti da inoltrare almeno 10 giorni prima della scadenza del termine fissato per la presentazione delle offerte",
      "fonte": "disciplinare.di.gara.software.2026.pdf"
     },
@@ -7912,7 +6927,7 @@
     },
     "pubblicazione_risposte": {
      "dove": "pagina_gara_piattaforma",
-     "url": null,
+     "url": "https://anconaentrate.tuttogare.it",
      "citazione": "mediante pubblicazione delle richieste in forma anonima e delle relative risposte sulla PAD nell’apposita sezione “Chiarimenti” e sul sito istituzionale di Ancona Entrate Srl",
      "fonte": "disciplinare.di.gara.software.2026.pdf"
     },
@@ -7923,135 +6938,80 @@
     },
     "registrazione_necessaria": {
      "valore": "si",
-     "citazione": "previa registrazione alla Piattaforma stessa",
+     "citazione": "attraverso la sezione della PAD riservata alle richieste di chiarimenti, previa registrazione alla Piattaforma stessa",
      "fonte": "disciplinare.di.gara.software.2026.pdf"
     },
     "prodotti_indicati": [
      {
-      "prodotto": "Applicativi Advanced Systems S.p.A. (sistema informativo uscente)",
+      "prodotto": "Microsoft Word / Excel (MS Word, MS Excel)",
       "ruolo": "ambiente_esistente",
       "o_equivalente": false,
-      "citazione": "l'attuale ecosistema software utilizzato da Ancona Entrate S.r.l. è basato sulle soluzioni di Advanced Systems S.p.A.",
+      "citazione": "interoperabile con gli strumenti di produttività individuale presenti in azienda (MS Word, MS Excel, suite Open Source)",
       "fonte": "capitolato.tecnico.pdf"
      },
      {
-      "prodotto": "IMU++",
+      "prodotto": "Suite Open Source (strumenti di produttività)",
       "ruolo": "ambiente_esistente",
       "o_equivalente": false,
-      "citazione": "IMU++ (gestione IMU);",
+      "citazione": "interoperabile con gli strumenti di produttività individuale presenti in azienda (MS Word, MS Excel, suite Open Source)",
       "fonte": "capitolato.tecnico.pdf"
      },
      {
-      "prodotto": "TARI++",
+      "prodotto": "Applicativi Advanced Systems S.p.A. (IMU++, TARI++, CUP++, Prunes, Nodo, Tourist tax, Webcat++, Persone, LinkMate (Core), IUC++)",
       "ruolo": "ambiente_esistente",
       "o_equivalente": false,
-      "citazione": "TARI++ (gestione TARI);",
+      "citazione": "l'attuale ecosistema software utilizzato da Ancona Entrate S.r.l. è basato sulle soluzioni di Advanced Systems S.p.A. e comprende i seguenti applicativi: IMU++ (gestione IMU); TARI++ (gestione TARI);",
       "fonte": "capitolato.tecnico.pdf"
      },
      {
-      "prodotto": "CUP++",
-      "ruolo": "ambiente_esistente",
-      "o_equivalente": false,
-      "citazione": "CUP++ (gestione Canone Unico Patrimoniale);",
-      "fonte": "capitolato.tecnico.pdf"
-     },
-     {
-      "prodotto": "Prunes",
-      "ruolo": "ambiente_esistente",
-      "o_equivalente": false,
-      "citazione": "Prunes (gestione pratiche/autorizzazioni);",
-      "fonte": "capitolato.tecnico.pdf"
-     },
-     {
-      "prodotto": "Nodo",
-      "ruolo": "ambiente_esistente",
-      "o_equivalente": false,
-      "citazione": "Nodo (interconnessione PagoPA);",
-      "fonte": "capitolato.tecnico.pdf"
-     },
-     {
-      "prodotto": "Tourist tax",
-      "ruolo": "ambiente_esistente",
-      "o_equivalente": false,
-      "citazione": "Tourist tax (gestione Imposta di Soggiorno);",
-      "fonte": "capitolato.tecnico.pdf"
-     },
-     {
-      "prodotto": "Webcat++",
-      "ruolo": "ambiente_esistente",
-      "o_equivalente": false,
-      "citazione": "Webcat++ (gestione banche dati catastali);",
-      "fonte": "capitolato.tecnico.pdf"
-     },
-     {
-      "prodotto": "Persone",
-      "ruolo": "ambiente_esistente",
-      "o_equivalente": false,
-      "citazione": "Persone (anagrafe soggetti);",
-      "fonte": "capitolato.tecnico.pdf"
-     },
-     {
-      "prodotto": "LinkMate (Core)",
-      "ruolo": "ambiente_esistente",
-      "o_equivalente": false,
-      "citazione": "LinkMate (Core) (sportello telematico del contribuente);",
-      "fonte": "capitolato.tecnico.pdf"
-     },
-     {
-      "prodotto": "IUC++",
-      "ruolo": "ambiente_esistente",
-      "o_equivalente": false,
-      "citazione": "IUC++ (archivio storico IUC/TASI).",
-      "fonte": "capitolato.tecnico.pdf"
-     },
-     {
-      "prodotto": "EntraNext (Next Step Solution S.r.l.)",
+      "prodotto": "EntraNext di Next Step Solution S.r.l.",
       "ruolo": "integrazione",
       "o_equivalente": false,
       "citazione": "EntraNext di Next Step Solution S.r.l. – gestione servizi a domanda individuale (mense, asili nido e trasporti scolastici);",
       "fonte": "capitolato.tecnico.pdf"
      },
      {
-      "prodotto": "Babylon / Ishtar (GIES S.r.l.)",
+      "prodotto": "Babylon / Ishtar di GIES S.r.l.",
       "ruolo": "integrazione",
       "o_equivalente": false,
       "citazione": "Babylon / Ishtar di GIES S.r.l. (Gruppo Informatica e Servizi) – gestione patrimonio comunale.",
       "fonte": "capitolato.tecnico.pdf"
      },
      {
-      "prodotto": "MS Word, MS Excel (e suite Open Source)",
-      "ruolo": "ambiente_esistente",
+      "prodotto": "Browser Microsoft Edge, Mozilla Firefox, Google Chrome, Apple Safari",
+      "ruolo": "richiesto",
       "o_equivalente": false,
-      "citazione": "interoperabile con gli strumenti di produttività individuale presenti in azienda (MS Word, MS Excel, suite Open Source)",
+      "citazione": "piena compatibilità con i principali browser aggiornati (Microsoft Edge, Mozilla Firefox, Google Chrome, Apple Safari)",
       "fonte": "capitolato.tecnico.pdf"
      }
     ],
     "software_libero_riuso": [
      {
-      "tema": "software_libero_open_source",
-      "citazione": "interoperabile con gli strumenti di produttività individuale presenti in azienda (MS Word, MS Excel, suite Open Source), esponendo i dati e le informazioni in formati aperti e standard (ODF, Open XML, CSV, JSON, XML)",
+      "tema": "riuso",
+      "citazione": "Gli sviluppi software, le personalizzazioni verticali e le interfacce applicative realizzate su specifica richiesta e a spese di Ancona Entrate S.r.l. sono di esclusiva proprietà della Stazione appaltante, che ne acquisisce ogni diritto di utilizzo, modifica e riuso.",
       "fonte": "capitolato.tecnico.pdf"
      },
      {
-      "tema": "riuso",
-      "citazione": "sono di esclusiva proprietà della Stazione appaltante, che ne acquisisce ogni diritto di utilizzo, modifica e riuso.",
+      "tema": "software_libero_open_source",
+      "citazione": "interoperabile con gli strumenti di produttività individuale presenti in azienda (MS Word, MS Excel, suite Open Source), esponendo i dati e le informazioni in formati aperti e standard (ODF, Open XML, CSV, JSON, XML)",
       "fonte": "capitolato.tecnico.pdf"
      }
     ],
     "criterio_aggiudicazione": "offerta_economicamente_piu_vantaggiosa",
     "durata_mesi": 60,
     "problemi": [
-     "Nei materiali non risultano art. 68/69 CAD, valutazione comparativa o Developers Italia.",
-     "Il bando di gara non è fra i documenti forniti, benché elencato fra i documenti di gara.",
-     "Il testo del disciplinare è troncato (si ferma al paragrafo 7), quindi criteri di valutazione e altre parti non sono verificabili.",
-     "La PVL indica la scadenza offerte senza ora (2027-02-05); la pagina indica le 12:00.",
-     "Data di pubblicazione diversa: 2026-12-24 in PVL, 23/12/2026 sulla pagina.",
-     "Importo in PVL (747.500 €) è il valore globale stimato; la base di gara è 525.000 €.",
-     "Per inviare quesiti serve registrarsi alla piattaforma; la pagina mostra «Accedi o registrati per interagire».",
-     "URL specifico della sezione «Chiarimenti» non indicato; nessun quesito già pubblicato visibile.",
-     "Il capitolato fissa 90 giorni per la messa a regime e il contratto vigente scade l'08/02/2027, pochi giorni dopo l'apertura offerte (09/02/2027)."
+     "Nessun quesito già pubblicato nei materiali forniti",
+     "Il testo del disciplinare è troncato al paragrafo 7: criteri di valutazione e resto del documento non disponibili",
+     "Il bando di gara non è tra i documenti forniti",
+     "Date di pubblicazione diverse: 24/12/2026 nella PVL, 23/12/2026 nella pagina",
+     "Termine offerte in PVL senza ora (2027-02-05); la pagina indica 12:00",
+     "Il termine chiarimenti è espresso come «almeno 10 giorni prima» nel disciplinare; la pagina indica 26/01/2027 12:00",
+     "Capitolato troncato al requisito RF29: requisiti funzionali successivi non letti",
+     "Nessun riferimento ad art. 68/69 CAD o Developers Italia nei materiali letti",
+     "Pubblicazione risposte: l'URL del sito istituzionale non è indicato, solo quello della PAD",
+     "Il valore PVL (747.500) include opzioni; la base di gara è 525.000"
     ],
-    "note": "Scadenza offerte 05/02/2027 ore 12:00, apertura offerte 09/02/2027 ore 10:00 (pagina). Nessuna proroga o rettifica presente nei materiali. Il disciplinare prevede risposte ai quesiti almeno 6 giorni prima della scadenza offerte. Valore globale stimato 747.500 € (base 525.000 € per 5 anni, più opzioni). Pubblicazione risposte anche sul sito istituzionale di Ancona Entrate Srl."
+    "note": "Scadenza offerte 2027-02-05 ore 12:00, apertura offerte 2027-02-09 ore 10:00 (pagina). Termine chiarimenti 2027-01-26T12:00 dalla pagina, coerente con la regola dei 10 giorni (data calcolata sul termine offerte certo). Risposte previste almeno 6 giorni prima della scadenza. Valore globale stimato 747.500 € IVA esclusa; base di gara 525.000 €. Opzione di proroga 6 mesi. Piattaforma: Tuttogare; assistenza assistenza@tuttogare.it. Il capitolato richiede qualificazione SaaS nel Catalogo cloud ACN. Contratto in scadenza con il fornitore uscente l'08/02/2027. Materiali parzialmente troncati."
    },
    "controlli_falliti": []
   },
@@ -8565,6 +7525,72 @@
    ]
   },
   {
+   "id_avviso": "0b13dd53-1786-4c2b-bf0f-8890c9027df9",
+   "esito": "ok",
+   "prompt": "estrazione-gara 0.1",
+   "modello": "claude-sonnet-5-5",
+   "data": "2026-12-29",
+   "caratteri_ingresso": 10503,
+   "sha256_ingresso": "8ec064859b426b79125f8aeeda244c680da7901355e494a2bb8e48db15ee2dad",
+   "costo_usd": 0.0540206,
+   "estrazione": {
+    "oggetto_sintetico": "Acquisizione di una soluzione di data governance per la piattaforma Acquisti in rete (servizi connessi al software), gara aperta Consip.",
+    "tipo_acquisto": [
+     "servizi_professionali"
+    ],
+    "stato_procedura": "in_corso",
+    "termine_offerte": {
+     "data": "2027-02-10",
+     "citazione": "\"termine_offerte\": \"2027-02-10+01:00\"",
+     "fonte": "PVL"
+    },
+    "termine_chiarimenti": {
+     "data": null,
+     "regola": null,
+     "citazione": null,
+     "fonte": null
+    },
+    "canale_chiarimenti": {
+     "canale": "non_indicato",
+     "indirizzo": null,
+     "citazione": null,
+     "fonte": null
+    },
+    "pubblicazione_risposte": {
+     "dove": "non_indicato",
+     "url": null,
+     "citazione": null,
+     "fonte": null
+    },
+    "quesiti_gia_pubblicati": {
+     "presenti": false,
+     "numero": null,
+     "fonte": null
+    },
+    "registrazione_necessaria": {
+     "valore": "non_indicato",
+     "citazione": null,
+     "fonte": null
+    },
+    "prodotti_indicati": [],
+    "software_libero_riuso": [],
+    "criterio_aggiudicazione": "non_indicato",
+    "durata_mesi": null,
+    "problemi": [
+     "Documenti di gara (bando, disciplinare, capitolato) non forniti: solo la scheda PVL e una pagina web con segnaposto non compilati.",
+     "Termine per i chiarimenti non indicato.",
+     "Canale per i chiarimenti non indicato.",
+     "Luogo di pubblicazione delle risposte non indicato.",
+     "Criterio di aggiudicazione non leggibile (campo vuoto nella pagina).",
+     "Durata del contratto non indicata.",
+     "Prodotti, marchi e riferimenti a software libero/riuso non verificabili senza i documenti.",
+     "Orario della scadenza offerte non indicato."
+    ],
+    "note": "Stato 'in_corso' dedotto dalle date: pubblicazione 2026-12-28, scadenza offerte 2027-02-10, oggi 2026-12-29. Importo PVL 2.400.000 euro, CIG BE77FD1E09, procedura aperta. Link documenti di gara in PVL: https://www.acquistinretepa.it/bandi/aperta/gara-delega/c3a933c9da0eaf7f. Il tipo di acquisto è stimato dal CPV 72260000-5 (Servizi connessi al software) e va verificato sui documenti."
+   },
+   "controlli_falliti": []
+  },
+  {
    "id_avviso": "915d2828-783c-4688-a37e-549d534a3fd2",
    "esito": "ok",
    "prompt": "estrazione-gara 0.1",
@@ -8709,16 +7735,169 @@
    "controlli_falliti": []
   },
   {
+   "id_avviso": "c429fa6d-2e2c-48e6-adb8-579381d8aa43",
+   "esito": "ok",
+   "prompt": "estrazione-gara 0.1",
+   "modello": "claude-sonnet-5-5",
+   "data": "2026-12-29",
+   "caratteri_ingresso": 160355,
+   "sha256_ingresso": "cccbdc263b500044df2629644cfc7d18b5457997cabe361f43901a286a563c01",
+   "costo_usd": 0.2571388,
+   "estrazione": {
+    "oggetto_sintetico": "Soluzione SaaS in public cloud per determinare IRES e IRAP della Banca d'Italia (progetto RADICI), con configurazione, integrazione con SAP, formazione, assistenza specialistica; 5 anni.",
+    "tipo_acquisto": [
+     "saas_cloud",
+     "servizi_professionali",
+     "manutenzione_assistenza"
+    ],
+    "stato_procedura": "in_corso",
+    "termine_offerte": {
+     "data": "2027-02-15T15:00",
+     "citazione": "Termine per la presentazione delle offerte/domande di partecipazione 15/02/2027 15:00",
+     "fonte": "pagina"
+    },
+    "termine_chiarimenti": {
+     "data": null,
+     "regola": null,
+     "citazione": null,
+     "fonte": null
+    },
+    "canale_chiarimenti": {
+     "canale": "non_indicato",
+     "indirizzo": null,
+     "citazione": null,
+     "fonte": null
+    },
+    "pubblicazione_risposte": {
+     "dove": "non_indicato",
+     "url": null,
+     "citazione": null,
+     "fonte": null
+    },
+    "quesiti_gia_pubblicati": {
+     "presenti": false,
+     "numero": null,
+     "fonte": null
+    },
+    "registrazione_necessaria": {
+     "valore": "non_indicato",
+     "citazione": null,
+     "fonte": null
+    },
+    "prodotti_indicati": [
+     {
+      "prodotto": "Microsoft Excel (prospetti di calcolo attuali delle imposte)",
+      "ruolo": "ambiente_esistente",
+      "o_equivalente": false,
+      "citazione": "un articolato e complesso insieme di prospetti realizzati in informatica d’utente e basati su Microsoft Excel",
+      "fonte": "Allegato 1 - Capitolato tecnico.pdf"
+     },
+     {
+      "prodotto": "SAP (ECC/BW, moduli CFM e cespiti; procedure PROFIS e SIPROS)",
+      "ruolo": "ambiente_esistente",
+      "o_equivalente": false,
+      "citazione": "procedura informatica residente sulla piattaforma ERP dell’Istituto (sistemi SAP ECC/BW) che supporta la Banca nell’assolvimento degli adempimenti fiscali",
+      "fonte": "Allegato 1 - Capitolato tecnico.pdf"
+     }
+    ],
+    "software_libero_riuso": [],
+    "criterio_aggiudicazione": "non_indicato",
+    "durata_mesi": 60,
+    "problemi": [
+     "termine chiarimenti non indicato nei materiali forniti (manca il disciplinare)",
+     "canale per i chiarimenti non indicato (la pagina riporta solo un indirizzo PEC di contatto per le procedure)",
+     "luogo di pubblicazione delle risposte non indicato",
+     "disciplinare e bando non presenti fra i materiali",
+     "criterio di aggiudicazione non esplicito, anche se il capitolato cita punteggi e Commissione giudicatrice",
+     "capitolato troncato a metà (pagina 19 di 60)",
+     "nessun quesito già pubblicato fra i materiali",
+     "registrazione alla piattaforma per inviare quesiti non indicata; la pagina riporta «Accedi o Registrati per partecipare»",
+     "scadenza offerte PVL (2027-02-15) coerente con la pagina (15/02/2027 15:00)",
+     "l'allegato A.3 e l'allegato B.2 risultano modificati il 28/12/2026, dopo gli altri documenti"
+    ],
+    "note": "Importo PVL 824.000 euro, CIG BE77C952C3. Opzioni: estensione di 12 mesi e fino a 60 giorni/persona aggiuntivi; assistenza specialistica fino a 150 giorni/persona. La pagina indica come contatto l'email dain.procedure@pec.bancaditalia.it, non esplicitamente per i chiarimenti. Lo schema di contratto cita i «chiarimenti pubblicati in pendenza del termine di presentazione delle offerte». Non sono presenti citazioni su software libero, riuso o CAD, ma il capitolato nomina «community Open-source» in un passo generico sulle componenti software."
+   },
+   "controlli_falliti": []
+  },
+  {
+   "id_avviso": "792ee8e4-8669-46dd-94ec-e01bb5062503",
+   "esito": "ok",
+   "prompt": "estrazione-gara 0.1",
+   "modello": "claude-sonnet-5-5",
+   "data": "2026-12-29",
+   "caratteri_ingresso": 1346,
+   "sha256_ingresso": "e298a6d26e3cbea1e9e586f026ddd3723215cba91617acc4497732b82d7d962c",
+   "costo_usd": 0.027684800000000002,
+   "estrazione": {
+    "oggetto_sintetico": "Servizio di gestione digitale delle collezioni dei Musei del Comune di Udine (Museo Friulano di Storia Naturale e Civici Musei).",
+    "tipo_acquisto": [
+     "servizi_professionali"
+    ],
+    "stato_procedura": "in_corso",
+    "termine_offerte": {
+     "data": "2027-02-16",
+     "citazione": "\"termine_offerte\": \"2027-02-16+01:00\"",
+     "fonte": "PVL"
+    },
+    "termine_chiarimenti": {
+     "data": null,
+     "regola": null,
+     "citazione": null,
+     "fonte": null
+    },
+    "canale_chiarimenti": {
+     "canale": "non_indicato",
+     "indirizzo": null,
+     "citazione": null,
+     "fonte": null
+    },
+    "pubblicazione_risposte": {
+     "dove": "non_indicato",
+     "url": null,
+     "citazione": null,
+     "fonte": null
+    },
+    "quesiti_gia_pubblicati": {
+     "presenti": false,
+     "numero": null,
+     "fonte": null
+    },
+    "registrazione_necessaria": {
+     "valore": "non_indicato",
+     "citazione": null,
+     "fonte": null
+    },
+    "prodotti_indicati": [],
+    "software_libero_riuso": [],
+    "criterio_aggiudicazione": "non_indicato",
+    "durata_mesi": null,
+    "problemi": [
+     "Pagina della piattaforma non leggibile: sessione scaduta o non valida.",
+     "Nessun documento di gara fornito (bando, disciplinare, capitolato).",
+     "Termine chiarimenti non indicato.",
+     "Canale per i chiarimenti non indicato.",
+     "Luogo di pubblicazione delle risposte non indicato.",
+     "Criterio di aggiudicazione non indicato.",
+     "Durata del contratto non indicata.",
+     "Prodotti richiesti o ambiente esistente non verificabili senza capitolato.",
+     "Riferimenti a software libero, riuso o CAD non verificabili senza documenti.",
+     "Scadenza offerte presente solo nella scheda PVL, non confrontabile con il disciplinare."
+    ],
+    "note": "Estrazione basata solo sulla scheda PVL (CIG BE6E1ABBEF, importo 427505.0, procedura aperta, pubblicazione 2026-12-28, CPV 72512000-7). Il link ai documenti è https://eappalti.regione.fvg.it/esop/guest/go/opportunity/detail?opportunityId=26518. Intervento collegato al PR FESR 2021/27. Occorre riprovare con la pagina e i documenti accessibili."
+   },
+   "controlli_falliti": []
+  },
+  {
    "id_avviso": "631e232f-bbac-4efc-813e-675af2345bf6",
    "esito": "ok",
    "prompt": "estrazione-gara 0.1",
    "modello": "claude-sonnet-5-5",
-   "data": "2026-12-25",
-   "caratteri_ingresso": 8540,
-   "sha256_ingresso": "8c9598960a921737aa69f3886dbe6e2f60f659160f474ea1a77543c2486f162c",
-   "costo_usd": 0.0440228,
+   "data": "2026-12-29",
+   "caratteri_ingresso": 8544,
+   "sha256_ingresso": "d29bc545c8e14ead3e98642b442e4c86aed06a81ef2d8022d0b76b1c6b80fc71",
+   "costo_usd": 0.0443228,
    "estrazione": {
-    "oggetto_sintetico": "Servizi di sviluppo, manutenzione e gestione del Sistema Informativo Trasfusionale Regionale (SITR) per la Lombardia, procedura aperta monolotto di ARIA S.p.A.",
+    "oggetto_sintetico": "Servizi di sviluppo, manutenzione e gestione del Sistema Informativo Trasfusionale Regionale (SITR) per la Lombardia, procedura aperta monolotto.",
     "tipo_acquisto": [
      "sviluppo",
      "manutenzione_assistenza"
@@ -8762,18 +7941,17 @@
     "criterio_aggiudicazione": "non_indicato",
     "durata_mesi": null,
     "problemi": [
-     "Documenti di gara (bando, disciplinare, capitolato) non forniti: solo la scheda PVL e una pagina elenco di ARIA.",
+     "Documenti di gara (bando, disciplinare, capitolato) non forniti: solo la scheda PVL e un elenco generale di gare sulla piattaforma.",
      "Termine per i chiarimenti non indicato.",
      "Canale per i chiarimenti non indicato.",
      "Luogo di pubblicazione delle risposte non indicato.",
      "Criterio di aggiudicazione non indicato.",
      "Durata del contratto non indicata.",
-     "Prodotti richiesti e riferimenti a software libero/riuso non verificabili senza i documenti.",
-     "Importo diverso: 21.582.146,55 € nella PVL, 13.445.690,99 € nella pagina della piattaforma.",
-     "Data di pubblicazione/inizio diversa: 2026-12-24 nella PVL, 23/12/2026 nella pagina.",
-     "La pagina fornita è l'elenco generale dei bandi ARIA, non la pagina specifica della gara."
+     "Importo diverso fra PVL (21.582.146,55) e pagina (13.445.690,99).",
+     "La pagina è l'elenco generale dei bandi ARIA, non la pagina specifica della gara; il link PVL rimanda alla ricerca generale.",
+     "Prodotti, marchi e riferimenti a software libero/riuso non verificabili senza i documenti di gara."
     ],
-    "note": "Scadenza offerte dalla pagina elenco (16/02/2027 ore 14:00); la PVL indica solo la data 2027-02-16. Stato «Pubblicata» alla data 25/12/2026. ID Sintel 228586542, CIG BE6F3322BC. Procedura aperta ai sensi dell'art. 71 del D.Lgs. 36/2023, monolotto (dal titolo nella pagina). Nessuna proroga o rettifica nei materiali."
+    "note": "Scadenza offerte: PVL indica 2027-02-16 (senza ora), l'elenco sulla piattaforma Sintel indica 16/02/2027 14:00; si riporta quest'ultima. Nessuna proroga o rettifica rilevata. Pagina aggiornata al 29/12/2026. ID Sintel 228586542, CIG BE6F3322BC. Procedura aperta ai sensi dell'art. 71 D.Lgs. 36/2023, monolotto, pubblicata il 23/12/2026 secondo la pagina (24/12/2026 secondo la PVL). La differenza di importo può dipendere da diverse voci (es. opzioni o rinnovi), ma i materiali non lo dicono."
    },
    "controlli_falliti": []
   },
@@ -8919,12 +8097,12 @@
    "esito": "ok",
    "prompt": "estrazione-gara 0.1",
    "modello": "claude-sonnet-5-5",
-   "data": "2026-12-25",
-   "caratteri_ingresso": 10925,
-   "sha256_ingresso": "2ef1ff08f2f723f2f090f118bd2fae0b9bcc7ba429a8a32e2b10dbeda85b3596",
-   "costo_usd": 0.0496508,
+   "data": "2026-12-29",
+   "caratteri_ingresso": 976,
+   "sha256_ingresso": "26725ff1178ed15021e7ff08c6ff8c6330f926b47422a591ed2256920e69f966",
+   "costo_usd": 0.026636800000000002,
    "estrazione": {
-    "oggetto_sintetico": "Servizio di evoluzione ed estensione del Sistema ERP del Comune di Milano per reingegnerizzare sistemi applicativi obsoleti (Appalto 55/2026).",
+    "oggetto_sintetico": "Servizio di evoluzione ed estensione del sistema ERP del Comune di Milano per la reingegnerizzazione di applicativi obsoleti (sviluppo software).",
     "tipo_acquisto": [
      "sviluppo",
      "servizi_professionali"
@@ -8932,8 +8110,8 @@
     "stato_procedura": "in_corso",
     "termine_offerte": {
      "data": "2027-02-22",
-     "citazione": "Data scadenza:\n22/02/2027",
-     "fonte": "pagina"
+     "citazione": "\"termine_offerte\": \"2027-02-22+01:00\"",
+     "fonte": "PVL"
     },
     "termine_chiarimenti": {
      "data": null,
@@ -8968,19 +8146,156 @@
     "criterio_aggiudicazione": "non_indicato",
     "durata_mesi": null,
     "problemi": [
-     "Documenti di gara (bando, disciplinare, capitolato) non forniti: solo PVL e pagina elenco.",
+     "Pagina della gara non accessibile (403 Forbidden).",
+     "Nessun documento di gara fornito (bando, disciplinare, capitolato).",
      "Termine per i chiarimenti non indicato.",
-     "Canale per i chiarimenti non indicato nei materiali.",
-     "Dove saranno pubblicate le risposte non indicato.",
+     "Canale per i chiarimenti non indicato.",
+     "Luogo di pubblicazione delle risposte non indicato.",
      "Criterio di aggiudicazione non indicato.",
-     "Durata del contratto non indicata.",
-     "Prodotti o marchi dell'ERP esistente non indicati: manca il capitolato.",
-     "Nessun riferimento a software libero, riuso o artt. 68-69 CAD nei materiali.",
-     "Nella pagina elenco il testo dell'Appalto 55/2026 riporta il CIG BE6C98700D, che è quello dell'Appalto 54/2026; il campo CIG riporta BE717A56EA, come la PVL.",
-     "Il link della PVL porta alla pagina generale di ricerca bandi, non alla pagina della gara.",
-     "Ora di scadenza delle offerte non indicata."
+     "Durata dell'appalto non indicata.",
+     "Prodotti o marchi dell'ERP esistente non verificabili senza i documenti.",
+     "Orario di scadenza delle offerte non indicato nella PVL."
     ],
-    "note": "Importo PVL: 13.901.384 euro; procedura aperta; CPV 72262000-9. Pubblicazione 2026-12-24 secondo la PVL, 23/12/2026 secondo la pagina. La pagina indica che la gara si svolge sulla piattaforma Aria/Sintel della Regione Lombardia (ID 228590913): «Procedura aperta sulla piattaforma della Regione Lombardia acquisti telematici Aria/Sintel - ID: 228590913». Scadenza offerte coerente tra PVL (2027-02-22) e pagina (22/02/2027)."
+    "note": "Analisi basata solo sulla scheda PVL: CIG BE717A56EA, procedura aperta, importo 13.901.384 euro, CPV 72262000-9, pubblicazione 2026-12-24. Lo stato «in_corso» deriva dal termine offerte futuro rispetto alla data odierna (2026-12-29). Il link ai documenti nella PVL rimanda alla pagina di ricerca generale dei bandi del Comune, che ha dato 403."
+   },
+   "controlli_falliti": []
+  },
+  {
+   "id_avviso": "48ffb047-49aa-4982-a1a9-0da7728259ca",
+   "esito": "ok",
+   "prompt": "estrazione-gara 0.1",
+   "modello": "claude-sonnet-5-5",
+   "data": "2026-12-29",
+   "caratteri_ingresso": 10898,
+   "sha256_ingresso": "1f3409cb3bf24e8c9dfd87e3636c054e84598525c23c331b3459f74ad5d0c099",
+   "costo_usd": 0.0490908,
+   "estrazione": {
+    "oggetto_sintetico": "Procedura aperta multilotto ARIA S.p.A. per servizi innovativi di trasformazione digitale regionale, gestione ed evoluzione di Bandi e Servizi, SIREAL e Sistema Informativo dell'Agricoltura (5 lotti).",
+    "tipo_acquisto": [
+     "servizi_professionali",
+     "manutenzione_assistenza",
+     "sviluppo"
+    ],
+    "stato_procedura": "in_corso",
+    "termine_offerte": {
+     "data": "2027-02-26",
+     "citazione": "termine_offerte\": \"2027-02-26+01:00\"",
+     "fonte": "PVL"
+    },
+    "termine_chiarimenti": {
+     "data": null,
+     "regola": null,
+     "citazione": null,
+     "fonte": null
+    },
+    "canale_chiarimenti": {
+     "canale": "non_indicato",
+     "indirizzo": null,
+     "citazione": null,
+     "fonte": null
+    },
+    "pubblicazione_risposte": {
+     "dove": "non_indicato",
+     "url": null,
+     "citazione": null,
+     "fonte": null
+    },
+    "quesiti_gia_pubblicati": {
+     "presenti": false,
+     "numero": null,
+     "fonte": null
+    },
+    "registrazione_necessaria": {
+     "valore": "non_indicato",
+     "citazione": null,
+     "fonte": null
+    },
+    "prodotti_indicati": [],
+    "software_libero_riuso": [],
+    "criterio_aggiudicazione": "non_indicato",
+    "durata_mesi": null,
+    "problemi": [
+     "Nessun documento di gara fornito (bando, disciplinare, capitolato): solo scheda PVL e home page di ARIA.",
+     "La pagina fornita è la home di ARIA, non la pagina della gara; riporta solo il titolo e la data di pubblicazione (28 dicembre 2026).",
+     "Il link ai documenti di gara in PVL punta solo a https://www.ariaspa.it, non ai documenti.",
+     "Termine per i chiarimenti non indicato.",
+     "Canale per i chiarimenti non indicato.",
+     "Luogo di pubblicazione delle risposte non indicato.",
+     "Criterio di aggiudicazione e durata non indicati.",
+     "Orario di scadenza delle offerte non indicato in PVL (solo la data).",
+     "Non è indicato se serva registrazione alla piattaforma (nella home è citata Sintel, ma non è collegata alla gara).",
+     "Prodotti e riferimenti a software libero o riuso non verificabili senza i documenti di gara."
+    ],
+    "note": "Gara divisa in 5 lotti, tutti con scadenza offerte 2027-02-26 e pubblicazione 2026-12-28 in PVL: Governance BeS SIREAL (CIG BE7340408A, 15.780.000 €), Operations BeS SIREAL (CIG BE7340515D, 88.620.000 €), Governance Agricoltura (CIG BE73406230, 21.600.000 €), Operations Agricoltura (CIG BE73407303, 54.000.000 €), Servizi Innovativi (CIG BE734083D6, 15.600.000 €). Codice gara: ARIA_2026_620_F. Nessuna proroga o rettifica nei materiali."
+   },
+   "controlli_falliti": []
+  },
+  {
+   "id_avviso": "0be416c8-cc5f-4553-b15e-26005c0e8127",
+   "esito": "ok",
+   "prompt": "estrazione-gara 0.1",
+   "modello": "claude-sonnet-5-5",
+   "data": "2026-12-29",
+   "caratteri_ingresso": 4683,
+   "sha256_ingresso": "6687d71ac0e361398499029d677a966b43cc716b4c006700d831514007426a20",
+   "costo_usd": 0.0354868,
+   "estrazione": {
+    "oggetto_sintetico": "Concessione in finanza di progetto: progettazione esecutiva, realizzazione e gestione di impianti fotovoltaici su pensiline carport in parcheggi comunali, con manutenzione full risk.",
+    "tipo_acquisto": [
+     "infrastruttura_rete",
+     "manutenzione_assistenza",
+     "servizi_professionali"
+    ],
+    "stato_procedura": "in_corso",
+    "termine_offerte": {
+     "data": "2027-03-02",
+     "citazione": "\"termine_offerte\": \"2027-03-02+01:00\"",
+     "fonte": "PVL"
+    },
+    "termine_chiarimenti": {
+     "data": null,
+     "regola": null,
+     "citazione": null,
+     "fonte": null
+    },
+    "canale_chiarimenti": {
+     "canale": "non_indicato",
+     "indirizzo": null,
+     "citazione": null,
+     "fonte": null
+    },
+    "pubblicazione_risposte": {
+     "dove": "non_indicato",
+     "url": null,
+     "citazione": null,
+     "fonte": null
+    },
+    "quesiti_gia_pubblicati": {
+     "presenti": false,
+     "numero": null,
+     "fonte": null
+    },
+    "registrazione_necessaria": {
+     "valore": "non_indicato",
+     "citazione": null,
+     "fonte": null
+    },
+    "prodotti_indicati": [],
+    "software_libero_riuso": [],
+    "criterio_aggiudicazione": "non_indicato",
+    "durata_mesi": null,
+    "problemi": [
+     "Documenti di gara (bando, disciplinare, capitolato) non forniti: nessun dato su chiarimenti, criterio di aggiudicazione e durata.",
+     "La pagina della gara sulla piattaforma mostra «Appalto in fase di definizione o non pubblicato»: nessun dettaglio accessibile.",
+     "Termine per i chiarimenti non indicato.",
+     "Canale per i chiarimenti non indicato.",
+     "Luogo di pubblicazione delle risposte non indicato.",
+     "Obbligo di registrazione per inviare quesiti non indicato.",
+     "Criterio di aggiudicazione non indicato.",
+     "Durata della concessione non indicata.",
+     "Termine offerte presente solo nella scheda PVL, senza conferma in altri documenti."
+    ],
+    "note": "Estrazione basata solo sulla scheda PVL, perché la pagina della piattaforma non mostra contenuti e i documenti di gara mancano. CIG BE731E93BD, importo 3.520.000 euro, procedura aperta, pubblicata il 2026-12-28. Il termine offerte nella PVL ha il fuso +01:00 e nessuna ora. L'oggetto è un impianto fotovoltaico, non software, quindi la gara ha poca rilevanza per software libero e riuso."
    },
    "controlli_falliti": []
   },
