@@ -1,6 +1,6 @@
 {
  "versione": "arricchisci-0.1 (2026-12-14)",
- "generato": "2027-01-01T05:11:44+00:00",
+ "generato": "2027-01-02T05:10:18+00:00",
  "avvisi": [
   {
    "id_avviso": "bbe22d9c-da1f-4a47-85e8-840d54a9e39a",
@@ -5744,7 +5744,7 @@
    "url": "https://portaleacquisti.cdp.it",
    "piattaforma": "sito dell'ente o altra piattaforma",
    "link_generico": true,
-   "controllato": "2026-12-29T05:10:05+00:00",
+   "controllato": "2027-01-02T05:10:01+00:00",
    "stato_http": 200,
    "url_finale": "https://portaleacquisti.cdp.it/",
    "dinamica": true,
@@ -7249,10 +7249,10 @@
    "url": "https://www.sintel.regione.lombardia.it/eprocdata/arcaSearch.xhtml",
    "piattaforma": "Sintel / ARIA (Lombardia)",
    "link_generico": false,
-   "controllato": "2026-12-29T05:10:03+00:00",
+   "controllato": "2027-01-02T05:10:01+00:00",
    "stato_http": 200,
    "url_finale": "https://www.sintel.regione.lombardia.it/eprocdata/arcaSearch.xhtml",
-   "sha256_pagina": "356957d0731f931e6f1b7bc9b4fdf2b8f1241c20c71359809eea5cf1c67c7571",
+   "sha256_pagina": "c782eefbf7f5a4ba8a8cdf10e8d1b56e570e6cbf89fb7bcfd36002e3852bbac5",
    "titolo": "ARIA SpA",
    "login": false,
    "chiarimenti": {
@@ -7369,7 +7369,7 @@
    "url": "https://servizi.comune.milano.it/web/guest/ricerca-bandi-gara",
    "piattaforma": "sito dell'ente o altra piattaforma",
    "link_generico": false,
-   "controllato": "2026-12-29T05:10:05+00:00",
+   "controllato": "2027-01-02T05:10:01+00:00",
    "stato_http": 403,
    "url_finale": "https://servizi.comune.milano.it/web/guest/ricerca-bandi-gara",
    "sha256_pagina": "a7ef7c5be94813c9e0e1426d6bc6225ce5244f58a1b21e747dd36ec049db64a8",
@@ -7547,11 +7547,11 @@
    "url": "https://www.ariaspa.it",
    "piattaforma": "Sintel / ARIA (Lombardia)",
    "link_generico": true,
-   "controllato": "2026-12-29T05:10:42+00:00",
+   "controllato": "2027-01-02T05:10:01+00:00",
    "stato_http": 200,
    "url_finale": "https://www.ariaspa.it/",
    "dinamica": true,
-   "sha256_pagina": "aa06788e8a2d3c9c69df5922dacddc4124a24ab3ba4f3e12cbaa53b366d7ea4e",
+   "sha256_pagina": "7c7764bf1312738eb5b9b36ea9b5b1ebfb76b8dcd5567f26b5fa80fbd02c0561",
    "titolo": "Home - ARIA",
    "login": false,
    "chiarimenti": {
@@ -7580,23 +7580,110 @@
    "url": "https://appalti.comune.genova.it/PortaleAppalti/it/procedure/codice/G12445",
    "piattaforma": "PortaleAppalti (Maggioli)",
    "link_generico": false,
-   "controllato": "2026-12-29T05:10:05+00:00",
+   "controllato": "2027-01-02T05:10:01+00:00",
    "stato_http": 200,
    "url_finale": "https://appalti.comune.genova.it/PortaleAppalti/it/ppgare_detail.wp?actionPath=/ExtStr2/do/FrontEnd/Bandi/openProcedura.action&currentFrame=7&codice=G12445",
-   "sha256_pagina": "3997668c7887865fc6f825236636504115336efdf5b1959dcfffeffdde8167e4",
+   "sha256_pagina": "de0dedd49397b8a9af1114596d519a85a10f60ece3b2fa0976a3a570174266c4",
    "titolo": "Portale gare d'appalto|Dettaglio procedura",
    "login": false,
    "chiarimenti": {
     "documenti_pubblicati": [],
     "sezioni": [],
     "faq_piattaforma": [],
-    "frasi": []
+    "frasi": [
+     "entro le 12:00 Data termine richiesta chiarimenti : 19/02/2027 Data termine risposta chiarimenti agli operatori : 23/02/2027 Riferimento procedura : G12445 Stato : In corso Lotti Dati aperti BDNCP Altri atti e documenti Sezione Documentazione di gara Documento di gara unico europeo (DGUE) [Apri con m-dgue] Bando di gara Disciplinare di gara Bo"
+    ]
    },
    "pec_nella_pagina": [],
-   "documenti_trovati": 0,
-   "documenti": [],
-   "esito": "pagina senza documenti",
-   "chiarimenti_trovati": false,
+   "documenti_trovati": 23,
+   "documenti": [
+    {
+     "testo": "Disciplinare di gara",
+     "url": "https://appalti.comune.genova.it/PortaleAppalti/do/FrontEnd/DocDig/downloadDocumentoPubblico.action;jsessionid=89F85ED1A3F845717F1D4242FBF1CBFC?codice=G12445&id=113084&idprg=",
+     "chiarimento": false,
+     "stato_http": 200,
+     "esito": "scaricato",
+     "nome_file": "disciplinare_PPP_Solar_Shadow.pdf",
+     "bytes": 598649,
+     "sha256": "d8c7ddf102bc9e447ec947e74d33c6f6095b2cebf6e6c2500e90f2f31d9294fc",
+     "caratteri_testo": 117943
+    },
+    {
+     "testo": "Bando di gara",
+     "url": "https://appalti.comune.genova.it/PortaleAppalti/do/FrontEnd/DocDig/downloadDocumentoPubblico.action;jsessionid=89F85ED1A3F845717F1D4242FBF1CBFC?codice=G12445&id=113875&idprg=",
+     "chiarimento": false,
+     "stato_http": 200,
+     "esito": "scaricato",
+     "nome_file": "BANDO_pensiline_signed.pdf",
+     "bytes": 321871,
+     "sha256": "620963f5a948fef7f7326f4ac01663c0ec445e3beed508fd9fc8b3c838e780b8",
+     "caratteri_testo": 11945
+    },
+    {
+     "testo": "Documento di gara unico europeo (DGUE)",
+     "url": "https://appalti.comune.genova.it/PortaleAppalti/do/FrontEnd/DocDig/downloadDocumentoPubblico.action;jsessionid=89F85ED1A3F845717F1D4242FBF1CBFC?codice=G12445&id=113081&idprg=",
+     "chiarimento": false,
+     "stato_http": 200,
+     "esito": "scaricato",
+     "nome_file": "G12445_eDGUE-IT_request.xml",
+     "bytes": 375011,
+     "sha256": "df949b88520ae84ed13f5eb6d6239398927cda1164d9c40b519dd5abceb0c1fe",
+     "caratteri_testo": 0
+    },
+    {
+     "testo": "[Apri con m-dgue]",
+     "url": "https://appalti.comune.genova.it/PortaleAppalti/it/ppgare_detail.wp?actionPath=/ExtStr2/do/FrontEnd/DGUE/sendTokenToDgue.action&currentFrame=7&iddocdig=113081&codice=G12445",
+     "chiarimento": false,
+     "stato_http": 200,
+     "esito": "pagina HTML, non un documento (login o sessione?)"
+    },
+    {
+     "testo": "Bozza di convenzione",
+     "url": "https://appalti.comune.genova.it/PortaleAppalti/do/FrontEnd/DocDig/downloadDocumentoPubblico.action;jsessionid=89F85ED1A3F845717F1D4242FBF1CBFC?codice=G12445&id=113085&idprg=",
+     "chiarimento": false,
+     "stato_http": 200,
+     "esito": "scaricato",
+     "nome_file": "12_Bozza Convenzione.pdf",
+     "bytes": 2252405,
+     "sha256": "f144730d275164aa80fb0845a5bec344c03e047874bcf246e7cb5c925ff11ead",
+     "caratteri_testo": 186214
+    },
+    {
+     "testo": "Matrice dei rischi",
+     "url": "https://appalti.comune.genova.it/PortaleAppalti/do/FrontEnd/DocDig/downloadDocumentoPubblico.action;jsessionid=89F85ED1A3F845717F1D4242FBF1CBFC?codice=G12445&id=113086&idprg=",
+     "chiarimento": false,
+     "stato_http": 200,
+     "esito": "scaricato",
+     "nome_file": "13_Matrice Rischi.pdf",
+     "bytes": 1614233,
+     "sha256": "fdc54cb0733a9b5500e6bd87beb9e76af349acc8c1938910bd23a36dea04e5ac",
+     "caratteri_testo": 94512
+    },
+    {
+     "testo": "Specificazione della caratteristiche del servizio e della gestione",
+     "url": "https://appalti.comune.genova.it/PortaleAppalti/do/FrontEnd/DocDig/downloadDocumentoPubblico.action;jsessionid=89F85ED1A3F845717F1D4242FBF1CBFC?codice=G12445&id=113087&idprg=",
+     "chiarimento": false,
+     "stato_http": 200,
+     "esito": "scaricato",
+     "nome_file": "11_SCG.pdf",
+     "bytes": 3588091,
+     "sha256": "02953849061daf6e767b3b6d9a4effabb12859245d69bfa346eb92fc02a53558",
+     "caratteri_testo": 115860
+    },
+    {
+     "testo": "link di progetto",
+     "url": "https://appalti.comune.genova.it/PortaleAppalti/do/FrontEnd/DocDig/downloadDocumentoPubblico.action;jsessionid=89F85ED1A3F845717F1D4242FBF1CBFC?codice=G12445&id=113856&idprg=",
+     "chiarimento": false,
+     "stato_http": 200,
+     "esito": "scaricato",
+     "nome_file": "link di progetto.docx",
+     "bytes": 13628,
+     "sha256": "5f4ae530f0ae2ec428f0e7bc39b0335937f5a912281dc6b9af17c0bde9fa101b",
+     "caratteri_testo": 39
+    }
+   ],
+   "esito": "ok",
+   "chiarimenti_trovati": true,
    "cig": [
     "BE731E93BD"
    ]

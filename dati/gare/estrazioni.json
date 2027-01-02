@@ -9203,12 +9203,12 @@
    "esito": "ok",
    "prompt": "estrazione-gara 0.1",
    "modello": "claude-sonnet-5-5",
-   "data": "2026-12-29",
-   "caratteri_ingresso": 8544,
-   "sha256_ingresso": "d29bc545c8e14ead3e98642b442e4c86aed06a81ef2d8022d0b76b1c6b80fc71",
-   "costo_usd": 0.0443228,
+   "data": "2027-01-02",
+   "caratteri_ingresso": 8527,
+   "sha256_ingresso": "22fa06980496204552bd7b2a843e6919a62fc466beed80eeff63d2316cf318cb",
+   "costo_usd": 0.060778000000000006,
    "estrazione": {
-    "oggetto_sintetico": "Servizi di sviluppo, manutenzione e gestione del Sistema Informativo Trasfusionale Regionale (SITR) per la Lombardia, procedura aperta monolotto.",
+    "oggetto_sintetico": "Servizi di sviluppo, manutenzione e gestione del Sistema Informativo Trasfusionale Regionale (SITR) per la rete trasfusionale lombarda.",
     "tipo_acquisto": [
      "sviluppo",
      "manutenzione_assistenza"
@@ -9252,17 +9252,16 @@
     "criterio_aggiudicazione": "non_indicato",
     "durata_mesi": null,
     "problemi": [
-     "Documenti di gara (bando, disciplinare, capitolato) non forniti: solo la scheda PVL e un elenco generale di gare sulla piattaforma.",
-     "Termine per i chiarimenti non indicato.",
+     "Documenti di gara (bando, disciplinare, capitolato) non forniti: solo scheda PVL e pagina elenco.",
+     "La pagina è un elenco generico dei bandi ARIA, non la pagina della gara.",
+     "Termine chiarimenti non indicato.",
      "Canale per i chiarimenti non indicato.",
      "Luogo di pubblicazione delle risposte non indicato.",
-     "Criterio di aggiudicazione non indicato.",
-     "Durata del contratto non indicata.",
-     "Importo diverso fra PVL (21.582.146,55) e pagina (13.445.690,99).",
-     "La pagina è l'elenco generale dei bandi ARIA, non la pagina specifica della gara; il link PVL rimanda alla ricerca generale.",
-     "Prodotti, marchi e riferimenti a software libero/riuso non verificabili senza i documenti di gara."
+     "Criterio di aggiudicazione e durata non indicati.",
+     "Importo diverso: PVL 21.582.146,55 € contro 13.445.690,99 € della pagina (possibile differenza fra valore complessivo e base d'asta, non specificato).",
+     "Scadenza offerte: PVL indica solo la data 2027-02-16 senza ora, la pagina indica le 14:00."
     ],
-    "note": "Scadenza offerte: PVL indica 2027-02-16 (senza ora), l'elenco sulla piattaforma Sintel indica 16/02/2027 14:00; si riporta quest'ultima. Nessuna proroga o rettifica rilevata. Pagina aggiornata al 29/12/2026. ID Sintel 228586542, CIG BE6F3322BC. Procedura aperta ai sensi dell'art. 71 D.Lgs. 36/2023, monolotto, pubblicata il 23/12/2026 secondo la pagina (24/12/2026 secondo la PVL). La differenza di importo può dipendere da diverse voci (es. opzioni o rinnovi), ma i materiali non lo dicono."
+    "note": "Scadenza offerte dalla pagina elenco Sintel (16/02/2027 14:00), coerente per data con la PVL (2027-02-16). Nessuna proroga o rettifica nei materiali. Stato «Pubblicata» alla data di aggiornamento 02/01/2027. Procedura aperta ex art. 71 D.Lgs. 36/2023, monolotto, CIG BE6F3322BC, stazione appaltante ARIA S.p.A."
    },
    "controlli_falliti": []
   },
@@ -9708,10 +9707,10 @@
    "esito": "ok",
    "prompt": "estrazione-gara 0.1",
    "modello": "claude-sonnet-5-5",
-   "data": "2026-12-29",
+   "data": "2027-01-02",
    "caratteri_ingresso": 10898,
-   "sha256_ingresso": "1f3409cb3bf24e8c9dfd87e3636c054e84598525c23c331b3459f74ad5d0c099",
-   "costo_usd": 0.0490908,
+   "sha256_ingresso": "dff80c31bdfc9f390198b3fc8ccfcb781c834c37fa595b4d6851339e87464807",
+   "costo_usd": 0.06650400000000001,
    "estrazione": {
     "oggetto_sintetico": "Procedura aperta multilotto ARIA S.p.A. per servizi innovativi di trasformazione digitale regionale, gestione ed evoluzione di Bandi e Servizi, SIREAL e Sistema Informativo dell'Agricoltura (5 lotti).",
     "tipo_acquisto": [
@@ -9722,7 +9721,7 @@
     "stato_procedura": "in_corso",
     "termine_offerte": {
      "data": "2027-02-26",
-     "citazione": "termine_offerte\": \"2027-02-26+01:00\"",
+     "citazione": "\"termine_offerte\": \"2027-02-26+01:00\"",
      "fonte": "PVL"
     },
     "termine_chiarimenti": {
@@ -9758,18 +9757,17 @@
     "criterio_aggiudicazione": "non_indicato",
     "durata_mesi": null,
     "problemi": [
-     "Nessun documento di gara fornito (bando, disciplinare, capitolato): solo scheda PVL e home page di ARIA.",
-     "La pagina fornita è la home di ARIA, non la pagina della gara; riporta solo il titolo e la data di pubblicazione (28 dicembre 2026).",
-     "Il link ai documenti di gara in PVL punta solo a https://www.ariaspa.it, non ai documenti.",
+     "Nessun documento di gara fornito (bando, disciplinare, capitolato): solo PVL e home page.",
+     "La pagina fornita è la home di ARIA, non la pagina della gara; il link documenti della PVL rimanda solo a https://www.ariaspa.it.",
      "Termine per i chiarimenti non indicato.",
      "Canale per i chiarimenti non indicato.",
      "Luogo di pubblicazione delle risposte non indicato.",
-     "Criterio di aggiudicazione e durata non indicati.",
-     "Orario di scadenza delle offerte non indicato in PVL (solo la data).",
-     "Non è indicato se serva registrazione alla piattaforma (nella home è citata Sintel, ma non è collegata alla gara).",
-     "Prodotti e riferimenti a software libero o riuso non verificabili senza i documenti di gara."
+     "Criterio di aggiudicazione non indicato.",
+     "Durata del contratto non indicata.",
+     "Nessun prodotto, marchio o riferimento a software libero/riuso verificabile senza i documenti.",
+     "Ora di scadenza delle offerte non indicata nella PVL."
     ],
-    "note": "Gara divisa in 5 lotti, tutti con scadenza offerte 2027-02-26 e pubblicazione 2026-12-28 in PVL: Governance BeS SIREAL (CIG BE7340408A, 15.780.000 €), Operations BeS SIREAL (CIG BE7340515D, 88.620.000 €), Governance Agricoltura (CIG BE73406230, 21.600.000 €), Operations Agricoltura (CIG BE73407303, 54.000.000 €), Servizi Innovativi (CIG BE734083D6, 15.600.000 €). Codice gara: ARIA_2026_620_F. Nessuna proroga o rettifica nei materiali."
+    "note": "Gara in 5 lotti (CIG e importi dalla PVL): Governance BeS SIREAL BE7340408A, 15.780.000; Operations BeS SIREAL BE7340515D, 88.620.000; Governance Agricoltura BE73406230, 21.600.000; Operations Agricoltura BE73407303, 54.000.000; Servizi Innovativi BE734083D6, 15.600.000. Pubblicazione PVL 2026-12-28. La home del sito cita l'avviso del 28 dicembre 2026 come «Procedura aperta multilotto ai sensi dell'art. 71 del D.Lgs. n. 36/2023 per l'affidamento dei servizi innovativi per la trasformazione digitale regionale». Stato «in_corso» dedotto dalle date (oggi 2027-01-02, scadenza 2027-02-26). Home ARIA cita la piattaforma Sintel, ma non come canale per questa gara."
    },
    "controlli_falliti": []
   },
@@ -9778,67 +9776,67 @@
    "esito": "ok",
    "prompt": "estrazione-gara 0.1",
    "modello": "claude-sonnet-5-5",
-   "data": "2026-12-29",
-   "caratteri_ingresso": 4683,
-   "sha256_ingresso": "6687d71ac0e361398499029d677a966b43cc716b4c006700d831514007426a20",
-   "costo_usd": 0.0354868,
+   "data": "2027-01-02",
+   "caratteri_ingresso": 160176,
+   "sha256_ingresso": "0dee8da44e6a52f1fd86eabd919adddb5d108058ae5a91ea424c1e53430a9016",
+   "costo_usd": 0.300006,
    "estrazione": {
-    "oggetto_sintetico": "Concessione in finanza di progetto: progettazione esecutiva, realizzazione e gestione di impianti fotovoltaici su pensiline carport in parcheggi comunali, con manutenzione full risk.",
+    "oggetto_sintetico": "Concessione in finanza di progetto: progettazione esecutiva, realizzazione e gestione con manutenzione full risk di nove impianti fotovoltaici su pensiline carport nei parcheggi comunali di Genova.",
     "tipo_acquisto": [
-     "infrastruttura_rete",
+     "servizi_professionali",
      "manutenzione_assistenza",
-     "servizi_professionali"
+     "altro"
     ],
     "stato_procedura": "in_corso",
     "termine_offerte": {
-     "data": "2027-03-02",
-     "citazione": "\"termine_offerte\": \"2027-03-02+01:00\"",
-     "fonte": "PVL"
+     "data": "2027-03-02T12:00",
+     "citazione": "dovrà pervenire entro il termine perentorio a pena di esclusione delle ore\n12:00 del giorno 2 marzo 2027.",
+     "fonte": "BANDO_pensiline_signed.pdf"
     },
     "termine_chiarimenti": {
-     "data": null,
-     "regola": null,
-     "citazione": null,
-     "fonte": null
+     "data": "2027-02-19",
+     "regola": "Quesiti almeno 10 giorni prima della scadenza delle offerte (disciplinare); la pagina indica 19/02/2027. Risposte almeno 6 giorni prima della scadenza (pagina: 23/02/2027).",
+     "citazione": "Data termine richiesta chiarimenti :\n19/02/2027",
+     "fonte": "pagina"
     },
     "canale_chiarimenti": {
-     "canale": "non_indicato",
+     "canale": "piattaforma",
      "indirizzo": null,
-     "citazione": null,
-     "fonte": null
+     "citazione": "quesiti scritti da inoltrare almeno 10 giorni prima della scadenza del termine fissato per la presentazione delle offerte in via telematica attraverso la sezione della Piattaforma riservata alle richieste di chiarimenti, previa registrazione alla Piattaforma stessa.",
+     "fonte": "disciplinare_PPP_Solar_Shadow.pdf"
     },
     "pubblicazione_risposte": {
-     "dove": "non_indicato",
+     "dove": "pagina_gara_piattaforma",
      "url": null,
-     "citazione": null,
-     "fonte": null
+     "citazione": "mediante pubblicazione delle richieste in forma anonima e delle relative risposte sulla Piattaforma e sul sito istituzionale smart.comune.genova.it.",
+     "fonte": "disciplinare_PPP_Solar_Shadow.pdf"
     },
     "quesiti_gia_pubblicati": {
      "presenti": false,
-     "numero": null,
-     "fonte": null
+     "numero": 0,
+     "fonte": "pagina"
     },
     "registrazione_necessaria": {
-     "valore": "non_indicato",
-     "citazione": null,
-     "fonte": null
+     "valore": "si",
+     "citazione": "previa registrazione alla Piattaforma stessa.",
+     "fonte": "disciplinare_PPP_Solar_Shadow.pdf"
     },
     "prodotti_indicati": [],
     "software_libero_riuso": [],
-    "criterio_aggiudicazione": "non_indicato",
-    "durata_mesi": null,
+    "criterio_aggiudicazione": "offerta_economicamente_piu_vantaggiosa",
+    "durata_mesi": 252,
     "problemi": [
-     "Documenti di gara (bando, disciplinare, capitolato) non forniti: nessun dato su chiarimenti, criterio di aggiudicazione e durata.",
-     "La pagina della gara sulla piattaforma mostra «Appalto in fase di definizione o non pubblicato»: nessun dettaglio accessibile.",
-     "Termine per i chiarimenti non indicato.",
-     "Canale per i chiarimenti non indicato.",
-     "Luogo di pubblicazione delle risposte non indicato.",
-     "Obbligo di registrazione per inviare quesiti non indicato.",
-     "Criterio di aggiudicazione non indicato.",
-     "Durata della concessione non indicata.",
-     "Termine offerte presente solo nella scheda PVL, senza conferma in altri documenti."
+     "Nessun prodotto o marchio software indicato: appalto di impianti fotovoltaici, non informatico.",
+     "Nessun quesito né comunicazione ancora pubblicati sulla pagina.",
+     "Termine chiarimenti espresso come regola (10 giorni prima) nel disciplinare e come data (19/02/2027) sulla pagina: coerenti con la scadenza del 2 marzo solo se si contano i giorni in modo diverso (2 marzo meno 10 giorni = 20 febbraio).",
+     "Data di pubblicazione: 2026-12-28 nel PVL, 29/12/2026 sulla pagina.",
+     "Scadenza nel PVL senza ora; l'ora (12:00) è nel bando e nella pagina.",
+     "Disciplinare fornito troncato: non si leggono le parti finali.",
+     "Disciplinare: garanzia provvisoria «non richiesta, trattandosi di affidamento sotto soglia», ma il valore è 3.520.000 €.",
+     "CPV principale 51000000-9 nel PVL e nel bando, 09332000-5 nel disciplinare.",
+     "Il disciplinare dice che la documentazione è accessibile sul sito istituzionale, ma il link indicato porta alla lista bandi del portale; per la registrazione il bando la richiede per presentare offerta."
     ],
-    "note": "Estrazione basata solo sulla scheda PVL, perché la pagina della piattaforma non mostra contenuti e i documenti di gara mancano. CIG BE731E93BD, importo 3.520.000 euro, procedura aperta, pubblicata il 2026-12-28. Il termine offerte nella PVL ha il fuso +01:00 e nessuna ora. L'oggetto è un impianto fotovoltaico, non software, quindi la gara ha poca rilevanza per software libero e riuso."
+    "note": "Il disciplinare fissa durata 21 anni (12 mesi di realizzazione e 20 anni di gestione/manutenzione secondo la bozza di convenzione); durata_mesi = 21 anni. Nessuna proroga o rettifica presente nei materiali. Importo a base di gara 3.520.000 € (valore stimato concessione). Sulla pagina compare come data scadenza 02/03/2027 entro le 12:00; PVL indica 2027-03-02."
    },
    "controlli_falliti": []
   },
